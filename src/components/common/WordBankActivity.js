@@ -9,13 +9,16 @@ const WordBankActivity = ({
   questionId,
   progressManager 
 }) => {
-  const [userSelections, setUserSelections] = useState([]);
+  // Each selection remembers which bank slot it came from, so a word can only
+  // be used once (and repeated words in the bank stay separate)
+  const [picked, setPicked] = useState([]); // [{ word, bankIndex }]
+  const userSelections = picked.map((p) => p.word);
   const [feedback, setFeedback] = useState('');
   const [answered, setAnswered] = useState(false);
   const [questionHandler] = useState(() => new QuestionHandler(progressManager));
 
   useEffect(() => {
-    setUserSelections([]);
+    setPicked([]);
     setFeedback('');
     setAnswered(false);
   }, [paragraph, wordBank, correctAnswers]);
@@ -27,24 +30,27 @@ const WordBankActivity = ({
     }
   }, [questionId, progressManager, questionHandler]);
 
-  const handleWordSelect = (word) => {
-    if (answered) return;
-    setUserSelections([...userSelections, word]);
+  const usedSlots = new Set(picked.map((p) => p.bankIndex));
+
+  const handleWordSelect = (bankIndex) => {
+    if (answered || usedSlots.has(bankIndex)) return;
+    setPicked([...picked, { word: wordBank[bankIndex], bankIndex }]);
   };
 
+  // Removing a selection puts the word back in the bank
   const handleRemoveWord = (index) => {
     if (answered) return;
-    const updatedSelections = [...userSelections];
-    updatedSelections.splice(index, 1);
-    setUserSelections(updatedSelections);
+    const updated = [...picked];
+    updated.splice(index, 1);
+    setPicked(updated);
   };
 
   const moveWord = (index, direction) => {
     if (answered) return;
-    const updatedSelections = [...userSelections];
-    const [movedWord] = updatedSelections.splice(index, 1);
-    updatedSelections.splice(index + direction, 0, movedWord);
-    setUserSelections(updatedSelections);
+    const updated = [...picked];
+    const [moved] = updated.splice(index, 1);
+    updated.splice(index + direction, 0, moved);
+    setPicked(updated);
   };
 
   const handleSubmit = () => {
@@ -100,10 +106,10 @@ const WordBankActivity = ({
         justifyContent: 'center',
         opacity: answered ? 0.6 : 1 
       }}>
-        {wordBank.map((word, index) => (
+        {wordBank.map((word, index) => (usedSlots.has(index) ? null : (
           <button
             key={index}
-            onClick={() => handleWordSelect(word)}
+            onClick={() => handleWordSelect(index)}
             disabled={answered}
             className="wordbank-option"
             style={{
@@ -116,7 +122,12 @@ const WordBankActivity = ({
           >
             {word}
           </button>
-        ))}
+        )))}
+        {!answered && usedSlots.size === wordBank.length && wordBank.length > 0 && (
+          <span style={{ fontSize: '8pt', color: '#666' }}>
+            All words used. Use Remove to put one back.
+          </span>
+        )}
       </div>
       
       <div className="wordbank-operation-message" style={{ 
@@ -133,7 +144,7 @@ const WordBankActivity = ({
       }}>
         {userSelections.map((word, index) => (
           <li 
-            key={index} 
+            key={picked[index].bankIndex} 
             className={getSelectionClassName(word, index)}
             style={{ 
               marginBottom: '5px',
