@@ -16,6 +16,27 @@
       ]
     },
     {
+      "type": "click",
+      "instructions": [
+        { "text": "What does the speaker say? Click every sentence he says. Green means he says it; red means he doesn't." }
+      ],
+      "words": [
+        { "text": "He loves Iron Man.", "feedback": "Yes. He says he loves Iron Man and wishes he could fly." },
+        { "text": "Nuclear reactors haven't been invented yet.", "feedback": "No. He says we have already invented nuclear reactors. The problem is making them small." },
+        { "text": "The arc reactor is fictional.", "feedback": "Yes. He says the arc reactor isn't real." },
+        { "text": "The arc reactor works, but it's too expensive.", "feedback": "No. He never talks about money." },
+        { "text": "Fusion needs huge amounts of driver energy.", "feedback": "Yes. That's the main challenge he describes." },
+        { "text": "Scientists will make a small one very soon.", "feedback": "No. He says you could never do it in a space small enough to fit on a body." },
+        { "text": "A reactor on your chest would destroy your body.", "feedback": "Yes. Without cooling and shielding, it would." }
+      ],
+      "keyWords": [
+        "He loves Iron Man.",
+        "The arc reactor is fictional.",
+        "Fusion needs huge amounts of driver energy.",
+        "A reactor on your chest would destroy your body."
+      ]
+    },
+    {
       "type": "wordBank",
       "paragraph": "Put the speaker's points in the order he makes them.",
       "wordBank": [
@@ -47,17 +68,15 @@
       "correctAnswer": "To show he likes the film before he criticises it"
     },
     {
-      "type": "click",
-      "instructions": [
-        { "text": "Which sentence would the speaker agree with? Click one." }
+      "type": "multipleChoice",
+      "question": "Which sentence would the speaker agree with?",
+      "options": [
+        "Fusion needs too much energy in too small a space.",
+        "Nuclear reactors haven't been invented yet.",
+        "The arc reactor works, but it's too expensive.",
+        "Scientists will make a small one very soon."
       ],
-      "words": [
-        { "text": "Fusion needs too much energy in too small a space.", "feedback": "Yes. That's his main point: you can't put enough driver energy into a space small enough to wear." },
-        { "text": "Nuclear reactors haven't been invented yet.", "feedback": "No. He says we have already invented nuclear reactors. The problem is making them small." },
-        { "text": "The arc reactor works, but it's too expensive.", "feedback": "No. He never talks about money. He says the arc reactor is fictional." },
-        { "text": "Scientists will make a small one very soon.", "feedback": "No. He says you could never do it in a space small enough to fit on a body." }
-      ],
-      "keyWords": ["Fusion needs too much energy in too small a space."]
+      "correctAnswer": "Fusion needs too much energy in too small a space."
     },
     {
       "type": "matchingPairs",

@@ -12,56 +12,65 @@ const ClickActivity = ({
   progressManager 
 }) => {
   const [clickedWords, setClickedWords] = useState([]);
-  const [feedback, setFeedback] = useState('');
+  const [feedback, setFeedback] = useState(null); // { text, correct }
   const [answered, setAnswered] = useState(false);
   const [questionHandler] = useState(() => new QuestionHandler(progressManager));
 
-  // Reset state when words or instructions change
+  // Reset when a different set of choices arrives. Keyed on the text, not the
+  // array, so a parent re-rendering with an equal list doesn't reset (or loop).
+  const choicesKey = words.map((w) => (w && w.text) || '').join('\u0001');
   useEffect(() => {
     setClickedWords([]);
-    setFeedback('');
+    setFeedback(null);
     setAnswered(false);
-  }, [words, instructions]);
+  }, [choicesKey]);
 
+  // Start timing this question
   useEffect(() => {
-    // Start tracking this question
     if (questionId && progressManager && questionHandler) {
-      questionHandler.startQuestion(questionId, 'clickActivity');
+      questionHandler.startQuestion(questionId, 'click');
     }
   }, [questionId, progressManager, questionHandler]);
 
+  // The correct choices that actually appear in the list
+  const targets = keyWords.filter((k) => words.some((w) => w && w.text === k));
+
+  // Each choice can be clicked once and shows its own feedback in green or red.
+  // The question is finished when every correct choice has been found (or,
+  // with no correct choices listed, when everything has been clicked).
   const handleWordClick = (word) => {
-    if (!word || !word.text || answered) {
-      console.error('Invalid word or already answered:', word);
-      return;
-    }
+    if (!word || !word.text || answered || clickedWords.includes(word.text)) return;
 
     const isCorrect = keyWords.includes(word.text);
-    
+    const clicked = [...clickedWords, word.text];
+    setClickedWords(clicked);
+    setFeedback({
+      text: word.feedback || (isCorrect ? 'Correct!' : 'Not this one.'),
+      correct: isCorrect,
+    });
+
+    const finished = targets.length > 0
+      ? targets.every((t) => clicked.includes(t))
+      : clicked.length >= words.filter((w) => w && w.text).length;
+    if (!finished) return;
+
+    setAnswered(true);
+    // Right first time = no wrong choices clicked on the way
+    const allRight = clicked.every((t) => keyWords.includes(t));
     if (progressManager) {
-      // New progress tracking system
-      const result = questionHandler.handleAnswer(word.text, keyWords, isCorrect);
-      setFeedback(result.feedback.message || word.feedback || 'No feedback available');
-      
+      const result = questionHandler.handleAnswer(clicked, keyWords, allRight);
       if (onAnswer) {
         onAnswer({
           questionId,
-          isCorrect,
-          userAnswer: word.text,
+          isCorrect: allRight,
+          userAnswer: clicked,
           correctAnswer: keyWords,
-          progress: result.progress
+          progress: result.progress,
         });
       }
-    } else {
-      // Backward compatibility - old callback system
-      setFeedback(word.feedback || 'No feedback available');
-      if (onAnswer) {
-        onAnswer(isCorrect);
-      }
+    } else if (onAnswer) {
+      onAnswer(allRight);
     }
-
-    setClickedWords((prevClickedWords) => [...prevClickedWords, word.text]);
-    setAnswered(true);
   };
 
   const getWordClassName = (word) => {
@@ -74,10 +83,8 @@ const ClickActivity = ({
       {/* Instructions removed - ContentParser renders them separately */}
       <blockquote className={`blockquote words-container ${layout}`}>
         {words.map((word, index) => {
-          if (!word || !word.text) {
-            console.error('Invalid word in words array:', word);
-            return null;
-          }
+          if (!word || !word.text) return null;
+          const done = clickedWords.includes(word.text);
 
           return (
             <span
@@ -85,10 +92,10 @@ const ClickActivity = ({
               onClick={() => handleWordClick(word)}
               className={getWordClassName(word)}
               style={{
-                cursor: answered ? 'default' : 'pointer',
+                cursor: answered || done ? 'default' : 'pointer',
                 margin: '5px',
-                color: clickedWords.includes(word.text) ? (keyWords.includes(word.text) ? 'green' : 'red') : 'black',
-                opacity: answered && !clickedWords.includes(word.text) ? 0.5 : 1
+                color: done ? (keyWords.includes(word.text) ? 'green' : 'red') : 'black',
+                opacity: answered && !done ? 0.5 : 1
               }}
             >
               {word.text}
@@ -97,8 +104,11 @@ const ClickActivity = ({
         })}
       </blockquote>
       {feedback && (
-        <div className="feedback">
-          {feedback}
+        <div
+          className={`feedback ${feedback.correct ? 'correct' : 'incorrect'}`}
+          style={{ color: feedback.correct ? 'green' : '#b00020' }}
+        >
+          {feedback.text}
         </div>
       )}
     </div>
