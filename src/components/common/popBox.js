@@ -1,6 +1,9 @@
 // src/components/common/popBox.js
 import React, { useState, useEffect, useMemo } from 'react';
-import { DndContext, useDroppable, useDraggable, DragOverlay } from '@dnd-kit/core';
+import {
+  DndContext, useDroppable, useDraggable, DragOverlay,
+  MouseSensor, TouchSensor, KeyboardSensor, useSensor, useSensors,
+} from '@dnd-kit/core';
 import { QuestionHandler } from '../../utils/ProgressManager';
 
 // ── Token in the bank ────────────────────────────────────────────
@@ -102,6 +105,14 @@ const BoxPopActivity = ({
   }
   const questionHandler = questionHandlerRef.current;
 
+  // Mouse: drag after moving 4px. Touch: press and hold briefly, so the page
+  // can still scroll when the student just swipes past.
+  const sensors = useSensors(
+    useSensor(MouseSensor, { activationConstraint: { distance: 4 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 150, tolerance: 8 } }),
+    useSensor(KeyboardSensor)
+  );
+
   const correctMap = useMemo(() => {
     const map = {};
     rows.forEach((row, r) => {
@@ -202,6 +213,7 @@ const handleDragEnd = (event) => {
 
   return (
     <DndContext
+      sensors={sensors}
       onDragStart={handleDragStart}
       onDragEnd={handleDragEnd}
       onDragCancel={handleDragCancel}
