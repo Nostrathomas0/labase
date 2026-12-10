@@ -1,5 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
+import { linkGlossaryTerms } from '../glossary/glossaryLinker';
 
 // STATIC MAPPING - NO MORE DYNAMIC GENERATION!
 const getTextStyleClass = (textStyle) => {
@@ -13,7 +14,8 @@ const getTextStyleClass = (textStyle) => {
   }
 };
 
-const Instructions = ({ instructions = [] }) => {
+const Instructions = ({ instructions = [], glossarySeen, linkGlossary = true }) => {
+  const seen = glossarySeen || new Set();
 
   const paragraphs = [];
   let currentParagraph = [];
@@ -35,7 +37,7 @@ const Instructions = ({ instructions = [] }) => {
       <React.Fragment key={index}>
         {instruction.newLine && <br />}
         <span className={staticClassName}>
-          {instruction.text}
+          {linkGlossary ? linkGlossaryTerms(instruction.text, seen, `i${index}`) : instruction.text}
         </span>
       </React.Fragment>
     );
@@ -66,6 +68,8 @@ Instructions.propTypes = {
       newParagraph: PropTypes.bool
     })
   ).isRequired,
+  glossarySeen: PropTypes.instanceOf(Set),
+  linkGlossary: PropTypes.bool,
 };
 
 export default Instructions;

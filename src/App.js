@@ -18,6 +18,7 @@ import HomePage from './components/HomePage';
 import LoginPage from './views/LoginPage';
 import LevelPage from './views/LevelPage';
 import LessonPage from './views/LessonPage';
+import GlossaryPage from './views/GlossaryPage';
 import ExamsHomePage from './views/ExamsHomePage';
 import ExamTypePage from './views/ExamTypePage';
 import SessionPage from './views/SessionPage';
@@ -59,6 +60,7 @@ function App() {
               />
 
               {/* Grammar — /A1, /A1/nouns, etc. Unknown levels/lessons redirect home */}
+              <Route path="/glossary" element={<ProtectedRoute><GlossaryPage /></ProtectedRoute>} />
               <Route path="/:level" element={<ProtectedRoute><LevelPage /></ProtectedRoute>} />
               <Route
                 path="/:level/:slug"

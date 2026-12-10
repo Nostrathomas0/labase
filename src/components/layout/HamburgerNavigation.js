@@ -88,6 +88,14 @@ useEffect(() => {
             🏠 Home
           </Link>
 
+          <Link
+            to="/glossary"
+            className={`nav-item ${isActiveRoute('/glossary') ? 'active' : ''}`}
+            onClick={handleLinkClick}
+          >
+            📖 Glossary & verb chain
+          </Link>
+
  
           {progressManager && overallStats && (
             <div className="nav-section score-display">

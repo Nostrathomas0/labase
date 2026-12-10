@@ -1,0 +1,606 @@
+{
+  "_about": "Glossary for tap-to-define. Each term: id, term (as shown), match (words found in lesson text, first use on a page becomes tappable), definition (one or two short sentences), example (optional), chain (true = show the verb chain link). Edit freely; keep definitions short.",
+  "terms": [
+    {
+      "id": "noun",
+      "term": "noun",
+      "match": [
+        "noun",
+        "nouns"
+      ],
+      "definition": "A word for a person, place, thing or idea.",
+      "example": "teacher, Paris, chair, love"
+    },
+    {
+      "id": "proper-noun",
+      "term": "proper noun",
+      "match": [
+        "proper noun",
+        "proper nouns"
+      ],
+      "definition": "The name of one particular person, place or thing. It starts with a capital letter.",
+      "example": "Tom, Paris, The United Nations"
+    },
+    {
+      "id": "common-noun",
+      "term": "common noun",
+      "match": [
+        "common noun",
+        "common nouns"
+      ],
+      "definition": "A noun for a kind of thing, not a name.",
+      "example": "a city, the dog"
+    },
+    {
+      "id": "countable",
+      "term": "countable",
+      "match": [
+        "countable"
+      ],
+      "definition": "A countable noun has a plural and can follow a number.",
+      "example": "one apple, two apples"
+    },
+    {
+      "id": "uncountable",
+      "term": "uncountable",
+      "match": [
+        "uncountable"
+      ],
+      "definition": "An uncountable noun has no plural and doesn't follow a number. Use a quantifier instead.",
+      "example": "water, information, some advice"
+    },
+    {
+      "id": "compound-noun",
+      "term": "compound noun",
+      "match": [
+        "compound noun",
+        "compound nouns"
+      ],
+      "definition": "Two nouns used as one. The first describes the second and usually takes the stress.",
+      "example": "BUS stop, NOTEbook"
+    },
+    {
+      "id": "pronoun",
+      "term": "pronoun",
+      "match": [
+        "pronoun",
+        "pronouns"
+      ],
+      "definition": "A word that stands in for a noun so you don't repeat it.",
+      "example": "I, me, she, them"
+    },
+    {
+      "id": "determiner",
+      "term": "determiner",
+      "match": [
+        "determiner",
+        "determiners"
+      ],
+      "definition": "A word before a noun that says which one, whose or how many.",
+      "example": "the, my, this, some, two"
+    },
+    {
+      "id": "article",
+      "term": "article",
+      "match": [
+        "article",
+        "articles"
+      ],
+      "definition": "The determiners a, an and the.",
+      "example": "a cat, an egg, the moon"
+    },
+    {
+      "id": "definite-article",
+      "term": "definite article",
+      "match": [
+        "definite article"
+      ],
+      "definition": "The: for something specific, known or unique.",
+      "example": "the sun, the book I lent you"
+    },
+    {
+      "id": "indefinite-article",
+      "term": "indefinite article",
+      "match": [
+        "indefinite article",
+        "indefinite articles"
+      ],
+      "definition": "A or an: for one of many, when which one doesn't matter.",
+      "example": "a car, an hour"
+    },
+    {
+      "id": "quantifier",
+      "term": "quantifier",
+      "match": [
+        "quantifier",
+        "quantifiers"
+      ],
+      "definition": "A determiner that says how much or how many.",
+      "example": "some, many, a lot of, no"
+    },
+    {
+      "id": "demonstrative",
+      "term": "demonstrative",
+      "match": [
+        "demonstrative",
+        "demonstratives"
+      ],
+      "definition": "This, that, these and those: they point to near or far.",
+      "example": "this cup, those shoes"
+    },
+    {
+      "id": "possessive-adjective",
+      "term": "possessive adjective",
+      "match": [
+        "possessive adjective",
+        "possessive adjectives"
+      ],
+      "definition": "My, your, his, her, its, our, their: they go before a noun and replace the article.",
+      "example": "my family"
+    },
+    {
+      "id": "adjective",
+      "term": "adjective",
+      "match": [
+        "adjective",
+        "adjectives"
+      ],
+      "definition": "A word that describes a noun.",
+      "example": "a red car, the car is red"
+    },
+    {
+      "id": "attributive",
+      "term": "attributive",
+      "match": [
+        "attributive"
+      ],
+      "definition": "An adjective in front of its noun.",
+      "example": "the main problem"
+    },
+    {
+      "id": "predicative",
+      "term": "predicative",
+      "match": [
+        "predicative"
+      ],
+      "definition": "An adjective after a verb like be, seem or feel.",
+      "example": "The baby is asleep."
+    },
+    {
+      "id": "adverb",
+      "term": "adverb",
+      "match": [
+        "adverb",
+        "adverbs"
+      ],
+      "definition": "A word that adds information to a verb, an adjective, another adverb or a whole sentence: how, when, where, how often, how much.",
+      "example": "quickly, often, very, here"
+    },
+    {
+      "id": "preposition",
+      "term": "preposition",
+      "match": [
+        "preposition",
+        "prepositions"
+      ],
+      "definition": "A word that links a noun to the rest of the sentence, often for place or time.",
+      "example": "in, on, at, under"
+    },
+    {
+      "id": "particle",
+      "term": "particle",
+      "match": [
+        "particle",
+        "particles"
+      ],
+      "definition": "A small word that belongs to the verb, not to a noun. It changes the verb's meaning.",
+      "example": "give up, look it up"
+    },
+    {
+      "id": "phrasal-verb",
+      "term": "phrasal verb",
+      "match": [
+        "phrasal verb",
+        "phrasal verbs"
+      ],
+      "definition": "A verb plus a particle, with a meaning of its own.",
+      "example": "turn off, run into, put up with"
+    },
+    {
+      "id": "interjection",
+      "term": "interjection",
+      "match": [
+        "interjection",
+        "interjections"
+      ],
+      "definition": "A word that expresses a reaction on its own.",
+      "example": "Ah! Oops! Wow!"
+    },
+    {
+      "id": "verb",
+      "term": "verb",
+      "match": [
+        "verb",
+        "verbs"
+      ],
+      "definition": "A word for an action or a state. Every sentence has a main verb.",
+      "example": "run, be, think",
+      "chain": true
+    },
+    {
+      "id": "main-verb",
+      "term": "main verb",
+      "match": [
+        "main verb",
+        "main verbs"
+      ],
+      "definition": "The verb that carries the meaning: the last link in the verb chain.",
+      "example": "She has been working.",
+      "chain": true
+    },
+    {
+      "id": "auxiliary",
+      "term": "auxiliary verb",
+      "match": [
+        "auxiliary verb",
+        "auxiliary verbs",
+        "auxiliary",
+        "auxiliaries",
+        "helping verb",
+        "helping verbs"
+      ],
+      "definition": "A verb that helps the main verb: be, have, do and the modals. Each one sets the form of the next verb.",
+      "example": "She HAS BEEN working.",
+      "chain": true
+    },
+    {
+      "id": "modal",
+      "term": "modal verb",
+      "match": [
+        "modal verb",
+        "modal verbs",
+        "modal",
+        "modals"
+      ],
+      "definition": "can, could, will, would, shall, should, may, might, must: one form only, no -s, and the next verb is V0.",
+      "example": "You must go.",
+      "chain": true
+    },
+    {
+      "id": "semi-modal",
+      "term": "semi-modal",
+      "match": [
+        "semi-modal",
+        "semi-modals",
+        "half modal",
+        "half modals",
+        "half-modal",
+        "half-modals"
+      ],
+      "definition": "A phrase that works like a modal but changes form like a normal verb.",
+      "example": "have to, ought to, be going to",
+      "chain": true
+    },
+    {
+      "id": "operator",
+      "term": "operator",
+      "match": [
+        "operator",
+        "operators"
+      ],
+      "definition": "The first auxiliary in the verb chain. It carries the tense, takes n't, and moves in front of the subject in questions. With no auxiliary, do steps in.",
+      "example": "HAS she been working? She HASN'T.",
+      "chain": true
+    },
+    {
+      "id": "v0",
+      "term": "V0",
+      "match": [
+        "V0"
+      ],
+      "definition": "The root form, the bare infinitive. Used after modals and do.",
+      "example": "work, go, be",
+      "chain": true
+    },
+    {
+      "id": "v1",
+      "term": "V1",
+      "match": [
+        "V1"
+      ],
+      "definition": "The present tense form: the root, with -s for he, she and it.",
+      "example": "works, goes, is",
+      "chain": true
+    },
+    {
+      "id": "v2",
+      "term": "V2",
+      "match": [
+        "V2",
+        "verb 2"
+      ],
+      "definition": "The past tense form.",
+      "example": "worked, went, was",
+      "chain": true
+    },
+    {
+      "id": "v3",
+      "term": "V3",
+      "match": [
+        "V3",
+        "verb 3",
+        "past participle",
+        "past participles"
+      ],
+      "definition": "The past participle. Used after have (perfect) and after be (passive).",
+      "example": "worked, gone, been",
+      "chain": true
+    },
+    {
+      "id": "ving",
+      "term": "Ving",
+      "match": [
+        "Ving",
+        "present participle",
+        "present participles"
+      ],
+      "definition": "The -ing form. Used after be (continuous).",
+      "example": "working, going, being",
+      "chain": true
+    },
+    {
+      "id": "infinitive",
+      "term": "infinitive",
+      "match": [
+        "infinitive",
+        "infinitives"
+      ],
+      "definition": "The root form of a verb, with or without to.",
+      "example": "(to) work",
+      "chain": true
+    },
+    {
+      "id": "participle",
+      "term": "participle",
+      "match": [
+        "participle",
+        "participles"
+      ],
+      "definition": "V3 or Ving: verb forms that follow an auxiliary, or work as adjectives.",
+      "example": "a broken cup, a boring film",
+      "chain": true
+    },
+    {
+      "id": "gerund",
+      "term": "gerund",
+      "match": [
+        "gerund",
+        "gerunds"
+      ],
+      "definition": "A Ving form used as a noun.",
+      "example": "Swimming is good for you."
+    },
+    {
+      "id": "tense",
+      "term": "tense",
+      "match": [
+        "tense",
+        "tenses"
+      ],
+      "definition": "Present or past, shown on the first verb in the chain. English has only these two; the future uses modals and other forms.",
+      "example": "She works. She worked.",
+      "chain": true
+    },
+    {
+      "id": "aspect",
+      "term": "aspect",
+      "match": [
+        "aspect",
+        "aspects"
+      ],
+      "definition": "How an action is seen in time: continuous (in progress) or perfect (connected to a later point).",
+      "example": "is working, has worked",
+      "chain": true
+    },
+    {
+      "id": "continuous",
+      "term": "continuous",
+      "match": [
+        "continuous",
+        "progressive"
+      ],
+      "definition": "be + Ving: an action in progress, unfinished or temporary.",
+      "example": "She is working.",
+      "chain": true
+    },
+    {
+      "id": "perfect",
+      "term": "perfect",
+      "match": [
+        "perfect aspect",
+        "present perfect",
+        "past perfect",
+        "future perfect",
+        "perfect tense"
+      ],
+      "definition": "have + V3: an action connected to a later time.",
+      "example": "She has worked here for years.",
+      "chain": true
+    },
+    {
+      "id": "passive",
+      "term": "passive",
+      "match": [
+        "passive",
+        "passive voice"
+      ],
+      "definition": "be + V3: the receiver of the action becomes the subject.",
+      "example": "The window was broken.",
+      "chain": true
+    },
+    {
+      "id": "simple",
+      "term": "simple",
+      "match": [
+        "simple tense",
+        "simple tenses",
+        "present simple",
+        "past simple"
+      ],
+      "definition": "A tense with no aspect: just V1 or V2, with do for questions and negatives.",
+      "example": "She works. Did she work?",
+      "chain": true
+    },
+    {
+      "id": "transitive",
+      "term": "transitive",
+      "match": [
+        "transitive"
+      ],
+      "definition": "A transitive verb needs a direct object.",
+      "example": "She broke the window."
+    },
+    {
+      "id": "intransitive",
+      "term": "intransitive",
+      "match": [
+        "intransitive"
+      ],
+      "definition": "An intransitive verb has no direct object.",
+      "example": "The window broke."
+    },
+    {
+      "id": "state-verb",
+      "term": "state verb",
+      "match": [
+        "state verb",
+        "state verbs"
+      ],
+      "definition": "A verb for a state, not an action. It usually avoids continuous forms.",
+      "example": "know, love, belong"
+    },
+    {
+      "id": "subject",
+      "term": "subject",
+      "match": [
+        "subject pronoun",
+        "subject pronouns"
+      ],
+      "definition": "Who or what the sentence is about. It comes before the verb in statements.",
+      "example": "MY SISTER lives in Nice."
+    },
+    {
+      "id": "object",
+      "term": "object",
+      "match": [
+        "direct object",
+        "direct objects",
+        "object pronoun",
+        "object pronouns"
+      ],
+      "definition": "The person or thing that receives the action of the verb.",
+      "example": "I read THE BOOK."
+    },
+    {
+      "id": "clause",
+      "term": "clause",
+      "match": [
+        "clause",
+        "clauses"
+      ],
+      "definition": "A group of words with its own subject and verb.",
+      "example": "when I arrived"
+    },
+    {
+      "id": "relative-clause",
+      "term": "relative clause",
+      "match": [
+        "relative clause",
+        "relative clauses"
+      ],
+      "definition": "A clause that describes a noun, often starting with who, which or that.",
+      "example": "the man who lives next door"
+    },
+    {
+      "id": "conditional",
+      "term": "conditional",
+      "match": [
+        "conditional",
+        "conditionals"
+      ],
+      "definition": "A sentence with if: a condition and its result.",
+      "example": "If it rains, we'll stay in."
+    },
+    {
+      "id": "backshift",
+      "term": "backshift",
+      "match": [
+        "backshift",
+        "backshifting"
+      ],
+      "definition": "Moving a verb one step into the past to show distance: in time, from reality, or for politeness.",
+      "example": "I wish I KNEW. She said she WAS tired.",
+      "chain": true
+    },
+    {
+      "id": "contraction",
+      "term": "contraction",
+      "match": [
+        "contraction",
+        "contractions"
+      ],
+      "definition": "Two words joined with an apostrophe.",
+      "example": "I'm, won't, she's"
+    },
+    {
+      "id": "stress",
+      "term": "stress",
+      "match": [
+        "stress",
+        "stressed"
+      ],
+      "definition": "The syllable said louder and longer in a word.",
+      "example": "BAnana is wrong; baNAna is right."
+    },
+    {
+      "id": "syllable",
+      "term": "syllable",
+      "match": [
+        "syllable",
+        "syllables"
+      ],
+      "definition": "A beat in a word, built around a vowel sound.",
+      "example": "ba-na-na has three."
+    },
+    {
+      "id": "suffix",
+      "term": "suffix",
+      "match": [
+        "suffix",
+        "suffixes"
+      ],
+      "definition": "A piece added to the end of a word.",
+      "example": "-s, -ed, -ing, -ly"
+    },
+    {
+      "id": "prefix",
+      "term": "prefix",
+      "match": [
+        "prefix",
+        "prefixes"
+      ],
+      "definition": "A piece added to the start of a word.",
+      "example": "un-, im-, dis-"
+    },
+    {
+      "id": "noun-phrase",
+      "term": "noun phrase",
+      "match": [
+        "noun phrase",
+        "noun phrases"
+      ],
+      "definition": "A noun with everything that belongs to it: determiners, adjectives and more.",
+      "example": "the old red car in the garage"
+    }
+  ]
+}

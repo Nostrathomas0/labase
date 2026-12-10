@@ -2787,3 +2787,68 @@ nav ul li a:hover, .page-info:hover {
   user-select: none;
   -webkit-touch-callout: none;
 }
+
+/* ---------- Glossary: tap-to-define ---------- */
+.glossary-term-wrap { position: relative; display: inline; }
+.glossary-term {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0;
+  cursor: pointer; border-bottom: 1px dotted #007bff; line-height: inherit;
+}
+.glossary-term.open, .glossary-term:hover { color: #007bff; }
+.glossary-card {
+  position: absolute; left: 0; top: 1.6em; z-index: 50; display: block;
+  width: min(300px, 80vw); padding: 10px 12px; background: #fff; color: #222;
+  border: 1px solid #d0d7e2; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  font-size: 14px; font-weight: normal; font-style: normal; text-decoration: none; line-height: 1.4;
+}
+.glossary-card-term { display: block; font-weight: 700; margin-bottom: 4px; }
+.glossary-card-def { display: block; }
+.glossary-card-example { display: block; margin-top: 6px; color: #555; font-style: italic; }
+.glossary-card-links { display: flex; gap: 14px; margin-top: 8px; font-size: 13px; }
+.glossary-card-links a { color: #007bff; }
+@media (max-width: 768px) {
+  .glossary-card {
+    position: fixed; left: 8px; right: 8px; bottom: 8px; top: auto; width: auto;
+    font-size: 15px; padding: 14px 16px;
+  }
+}
+
+/* ---------- Glossary page ---------- */
+.glossary-page { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+.glossary-back a { color: #007bff; text-decoration: none; }
+.glossary-search { width: 100%; padding: 10px 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 12px; }
+.glossary-list { margin: 0; }
+.glossary-entry { padding: 10px 0; border-bottom: 1px solid #eee; scroll-margin-top: 70px; }
+.glossary-entry dt { font-weight: 700; }
+.glossary-entry dd { margin: 4px 0 0; }
+.glossary-chain-link { display: inline-block; margin-top: 4px; font-size: 13px; color: #007bff; }
+.glossary-flash { background: #fff6cc; transition: background 1.5s; }
+
+/* ---------- Verb chain ---------- */
+.verb-chain { border: 1px solid #d0d7e2; border-radius: 10px; padding: 14px 16px; margin: 12px 0 28px; background: #fafbfd; scroll-margin-top: 70px; }
+.verb-chain h2 { margin-top: 0; }
+.chain-intro { color: #444; margin-top: 0; }
+.chain-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 10px 0; }
+.chain-controls select { font-size: 15px; padding: 4px 6px; }
+.chain-tense { display: inline-flex; gap: 6px; }
+.chain-toggle { font-size: 15px; padding: 6px 12px; border: 1px solid #007bff; border-radius: 16px; background: #fff; color: #007bff; cursor: pointer; }
+.chain-toggle.on { background: #007bff; color: #fff; }
+.chain-note { font-size: 13px; color: #777; }
+.chain-links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 16px 0 8px; }
+.chain-link { display: flex; flex-direction: column; align-items: center; min-width: 74px; padding: 8px 10px; border-radius: 8px; background: #fff; border: 2px solid #ccc; }
+.chain-link .chain-word { font-size: 20px; font-weight: 700; }
+.chain-link .chain-form { font-size: 12px; font-weight: 700; color: #007bff; }
+.chain-link .chain-role { font-size: 11px; color: #666; text-align: center; }
+.chain-link .chain-rule { font-size: 11px; color: #999; margin-top: 2px; }
+.chain-link.subject { border-style: dashed; }
+.chain-link.modal { border-color: #8e44ad; }
+.chain-link.perfect { border-color: #e67e22; }
+.chain-link.continuous { border-color: #16a085; }
+.chain-link.passive { border-color: #c0392b; }
+.chain-link.main { border-color: #2c3e50; }
+.chain-link.operator { box-shadow: 0 0 0 3px #fff3b0; }
+.chain-name { font-weight: 700; text-transform: capitalize; margin: 6px 0; }
+.chain-sentences { list-style: none; padding: 0; margin: 0 0 8px; }
+.chain-sentences li { display: grid; grid-template-columns: 78px 1fr; align-items: baseline; padding: 2px 0; }
+.chain-sentences span { color: #777; font-size: 13px; }
+.chain-operator { font-size: 14px; color: #444; }

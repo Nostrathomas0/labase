@@ -1,5 +1,6 @@
 // ContentParser.js - Universal content parser for ALL data packet types
 import React from 'react';
+import { linkGlossaryTerms } from '../glossary/glossaryLinker';
 import ImageDisplay from './ImageDisplay';
 import Instructions from './Instructions';
 import ClickActivity from './ClickActivity';
@@ -143,6 +144,7 @@ export const parseContent = (data) => {
 // NEW: Render flowing content where image and text are siblings
 const renderFlowingContent = (items) => {
   const flowingElements = [];
+  const glossarySeen = new Set(); // each glossary term is tappable once per page
   
   items.forEach((item, index) => {
     const itemType = item.type?.toLowerCase();
@@ -179,7 +181,7 @@ const renderFlowingContent = (items) => {
             <React.Fragment key={`text-${originalIndex}-${instrIndex}`}>
               {instruction.newLine && <br />}
               <span className={textStyle}>
-                {instruction.text}
+                {linkGlossaryTerms(instruction.text, glossarySeen, `t${originalIndex}-${instrIndex}`)}
               </span>
             </React.Fragment>
           );
@@ -204,7 +206,7 @@ const renderFlowingContent = (items) => {
       if (item.instructions && Array.isArray(item.instructions)) {
         flowingElements.push(
           <div key={`click-instructions-${originalIndex}`} className="flowing-instructions">
-            <Instructions instructions={item.instructions} />
+            <Instructions instructions={item.instructions} glossarySeen={glossarySeen} />
           </div>
         );
       }
