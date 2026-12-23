@@ -1,0 +1,1030 @@
+{
+ "id": "en-grammar-g1-possessives",
+ "title": "Possessives",
+ "topic": "Possessives",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Possession is nine-tenths of the law. (English proverb, 17th century)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "English has a few ways to say who owns something. Sometimes a small ending goes on the owner's name. Other times the order is reversed: the thing comes first, then of, then the owner. Pronouns have their own possessive forms. Possessives don't change for plural nouns.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that show who owns something.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Tom's",
+       "feedback": "Yes: 's on the owner's name.",
+       "correct": true
+      },
+      {
+       "text": "sister",
+       "feedback": "The person who belongs to Tom.",
+       "correct": false
+      },
+      {
+       "text": "borrowed",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Yes: a possessive form of I.",
+       "correct": true
+      },
+      {
+       "text": "bike",
+       "feedback": "The thing owned.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two things.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "keys",
+       "feedback": "The things owned.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "Yes: the thing, then of, then the owner.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "house.",
+       "feedback": "The owner here.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Tom's",
+      "my",
+      "of"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Anna_____ dog is called Max. The name _____ the street is Elm Street. This is _____ house.",
+     "wordBank": [
+      "'s",
+      "of",
+      "my",
+      "me"
+     ],
+     "correctAnswers": [
+      "'s",
+      "of",
+      "my"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I have a sister. _____ name is Lucy.",
+     "correctAnswers": [
+      "Her"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The end _____ the film was sad.",
+     "correctAnswers": [
+      "of"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "This flat belongs to Sarah and Tom. It's ___ flat.",
+     "options": [
+      "their",
+      "theirs",
+      "her",
+      "we"
+     ],
+     "correctAnswer": "their"
+    }
+   ]
+  },
+  {
+   "title": "Possessive adjectives and pronouns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Possessive adjectives and pronouns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Property is theft! (Pierre-Joseph Proudhon, What Is Property?, 1840)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A possessive adjective goes before a noun and takes the place of an article: there is one for each personal pronoun. A possessive pronoun replaces the noun entirely, when the noun is already understood. No noun follows it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the possessive pronouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "That's",
+       "feedback": "This and is.",
+       "correct": false
+      },
+      {
+       "text": "not",
+       "feedback": "It makes the sentence negative.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive adjective: a noun follows it.",
+       "correct": false
+      },
+      {
+       "text": "coat;",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "mine",
+       "feedback": "It replaces my coat.",
+       "correct": true
+      },
+      {
+       "text": "is",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "blue.",
+       "feedback": "It describes the coat.",
+       "correct": false
+      },
+      {
+       "text": "Is",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "A pronoun, not a possessive.",
+       "correct": false
+      },
+      {
+       "text": "yours",
+       "feedback": "It replaces your coat.",
+       "correct": true
+      },
+      {
+       "text": "or",
+       "feedback": "It joins two choices.",
+       "correct": false
+      },
+      {
+       "text": "hers?",
+       "feedback": "It replaces her coat.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "hers?",
+      "mine",
+      "yours"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: Whose keys are these? Are they _____? B: No, _____ are in _____ pocket. Maybe they're Tom's. A: No, _____ are on the table.",
+     "wordBank": [
+      "yours",
+      "mine",
+      "my",
+      "his",
+      "me"
+     ],
+     "correctAnswers": [
+      "yours",
+      "mine",
+      "my",
+      "his"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"Is this your pen?\" \"No, it's not ___. I think it's Anna's.\"",
+     "options": [
+      "mine",
+      "my",
+      "me",
+      "I"
+     ],
+     "correctAnswer": "mine"
+    },
+    {
+     "type": "gapFill",
+     "template": "Label on the box: Each phone comes with _____ own charger.",
+     "correctAnswers": [
+      "its"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "'s and s'",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "'s and s'",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Eats, Shoots & Leaves (Lynne Truss's book on punctuation, 2003)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The possessive 's attaches directly to a noun to show ownership. Plural nouns that end in s just take the apostrophe. Don't confuse it with the short form of is.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the possessives.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Bob's",
+       "feedback": "Here 's is the short form of is: Bob is tired.",
+       "correct": false
+      },
+      {
+       "text": "tired",
+       "feedback": "It describes Bob.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "It gives a reason.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "students'",
+       "feedback": "Plural owners: the apostrophe after the s.",
+       "correct": true
+      },
+      {
+       "text": "party",
+       "feedback": "The thing owned.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "Bob's",
+       "feedback": "One owner: Bob's flat.",
+       "correct": true
+      },
+      {
+       "text": "flat",
+       "feedback": "The thing owned.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Part of went on.",
+       "correct": false
+      },
+      {
+       "text": "all",
+       "feedback": "It shows how much.",
+       "correct": false
+      },
+      {
+       "text": "night.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Bob's",
+      "students'"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Sign on a door: _____ Toilets",
+     "correctAnswers": [
+      "Ladies'",
+      "Women's",
+      "Men's",
+      "Gents'"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We have two kids. The ___ toys are all over the floor.",
+     "options": [
+      "childrens'",
+      "child's",
+      "child is",
+      "children's"
+     ],
+     "correctAnswer": "children's"
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "We have two boys and one girl. The _____ bikes are in the garage, and the _____ bike is in the shed. _____ coming home late tonight, so lock up.",
+     "wordBank": [
+      "boys'",
+      "girl's",
+      "Mum's",
+      "boy's",
+      "girls'"
+     ],
+     "correctAnswers": [
+      "boys'",
+      "girl's",
+      "Mum's"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "its / it's, whose / who's, your / you're",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "its / it's, whose / who's, your / you're",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Who's on first, What's on second, I Don't Know is on third. (Abbott and Costello, 1938)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some possessives sound exactly like a short form of is or are, but they're spelled without an apostrophe. Whose asks about possession; who's means who is. Its and it's, your and you're work the same way.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the short forms of is or are.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Who's",
+       "feedback": "Who is.",
+       "correct": true
+      },
+      {
+       "text": "taking",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "dog",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "out?",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "It's",
+       "feedback": "It is.",
+       "correct": true
+      },
+      {
+       "text": "raining,",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "its",
+       "feedback": "Possessive: the dog's coat.",
+       "correct": false
+      },
+      {
+       "text": "coat",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "gets",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "wet,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives a result.",
+       "correct": false
+      },
+      {
+       "text": "you're",
+       "feedback": "You are.",
+       "correct": true
+      },
+      {
+       "text": "doing",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "it,",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "not",
+       "feedback": "It makes it negative.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Possessive: whose brother.",
+       "correct": false
+      },
+      {
+       "text": "brother.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "It's",
+      "Who's",
+      "you're"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"___ phone is ringing?\" \"I think it's ___.\"",
+     "options": [
+      "Who's / your",
+      "Whose / you're",
+      "Whose / yours",
+      "Who / you"
+     ],
+     "correctAnswer": "Whose / yours"
+    },
+    {
+     "type": "gapFill",
+     "template": "Note on the fridge: The kids said _____ coming home late, so save them some pizza.",
+     "correctAnswers": [
+      "they're"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: _____ jacket is this? B: _____ mine! A: Really? _____ zip is broken. B: Yes, _____ always breaking.",
+     "wordBank": [
+      "Whose",
+      "It's",
+      "Its",
+      "it's",
+      "Who's"
+     ],
+     "correctAnswers": [
+      "Whose",
+      "It's",
+      "Its",
+      "it's"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "'s vs of",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "'s vs of",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The limits of my language mean the limits of my world. (Ludwig Wittgenstein, Tractatus, 1922)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "People and animals usually take 's. Things usually take of. Time and places can take either. Length decides too: a long owner goes after of.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ones that sound natural.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "my sister's flat",
+       "feedback": "People take 's.",
+       "correct": true
+      },
+      {
+       "text": "the flat of my sister",
+       "feedback": "Grammatical, but stiff: people take 's.",
+       "correct": false
+      },
+      {
+       "text": "the top of the page",
+       "feedback": "Things take of.",
+       "correct": true
+      },
+      {
+       "text": "the page's top",
+       "feedback": "Things usually take of.",
+       "correct": false
+      },
+      {
+       "text": "today's news",
+       "feedback": "Time can take 's.",
+       "correct": true
+      },
+      {
+       "text": "Europe's capitals",
+       "feedback": "Places can take 's.",
+       "correct": true
+      },
+      {
+       "text": "the capitals of Europe",
+       "feedback": "Places can take of too.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Europe's capitals",
+      "my sister's flat",
+      "the capitals of Europe",
+      "the top of the page",
+      "today's news"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sounds most natural?",
+     "options": [
+      "a week's holiday",
+      "a holiday of a week",
+      "a weeks holiday",
+      "a week holiday"
+     ],
+     "correctAnswer": "a week's holiday"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "my sister's flat",
+       "right": "a person is the owner"
+      },
+      {
+       "left": "the end of the film",
+       "right": "a part of a thing"
+      },
+      {
+       "left": "today's news",
+       "right": "a time"
+      },
+      {
+       "left": "the house of the man who sold me my car",
+       "right": "a long owner"
+      },
+      {
+       "left": "Europe's capitals",
+       "right": "a place: of works too"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Headline: Europe_____ oldest bridge reopens after 50 years",
+     "correctAnswers": [
+      "'s"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "We met at the end _____ the street, outside Tom_____ house, and talked about yesterday_____ game.",
+     "wordBank": [
+      "of",
+      "'s",
+      "'s",
+      "s'"
+     ],
+     "correctAnswers": [
+      "of",
+      "'s",
+      "'s"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: group genitive",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: group genitive",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Your mother was a hamster and your father smelt of elderberries! (Monty Python and the Holy Grail, 1975)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "'s doesn't attach to a word. It attaches to the end of a whole noun phrase. It gets silly fast: native speakers say it, but it's best said quickly and never written down. Two owners with one 's share one thing. Two owners with two 's have one each.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the owners.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "man",
+       "feedback": "The owner is the man next door, even though the 's lands on door.",
+       "correct": true
+      },
+      {
+       "text": "next",
+       "feedback": "Part of the owner's phrase.",
+       "correct": false
+      },
+      {
+       "text": "door's",
+       "feedback": "The 's lands here, but the door doesn't own the dog.",
+       "correct": false
+      },
+      {
+       "text": "dog",
+       "feedback": "The thing owned.",
+       "correct": false
+      },
+      {
+       "text": "barked",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "King",
+       "feedback": "The owner is the King of England.",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "feedback": "Part of the owner's phrase.",
+       "correct": false
+      },
+      {
+       "text": "England's",
+       "feedback": "The 's lands here, but England doesn't own the horse.",
+       "correct": false
+      },
+      {
+       "text": "horse.",
+       "feedback": "The thing owned.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "King",
+      "man"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Tom and Anna share a flat. It's ___ flat.",
+     "options": [
+      "Tom's and Anna's",
+      "Tom and Anna's",
+      "Tom's and Anna",
+      "Tom and Annas'"
+     ],
+     "correctAnswer": "Tom and Anna's"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Owners",
+      "One shared thing",
+      "One each"
+     ],
+     "rows": [
+      {
+       "header": "Tom + Anna",
+       "blanks": [
+        "Tom and Anna's flat",
+        "Tom's and Anna's flats"
+       ]
+      },
+      {
+       "header": "Mum + Dad",
+       "blanks": [
+        "Mum and Dad's car",
+        "Mum's and Dad's cars"
+       ]
+      },
+      {
+       "header": "Ben + Mia",
+       "blanks": [
+        "Ben and Mia's bike",
+        "Ben's and Mia's bikes"
+       ]
+      }
+     ],
+     "tokens": [
+      "Tom and Anna's flat",
+      "Tom's and Anna's flats",
+      "Mum and Dad's car",
+      "Mum's and Dad's cars",
+      "Ben and Mia's bike",
+      "Ben's and Mia's bikes"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Is this your sister's phone? B: No, it's the girl I sat next to_____ phone.",
+     "correctAnswers": [
+      "'s"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: 's attaches to a phrase",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: 's attaches to a phrase",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A language is a dialect with an army and navy. (Max Weinreich, linguist, 1945)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Because 's attaches to phrases, linguists call it a clitic, not a suffix. A suffix belongs to its word; a clitic leans on whatever comes last. English also has a double genitive, using of and a possessive at once. It means one of several.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that needs the 's.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "man",
+       "feedback": "He's the owner, but the 's goes at the end of his whole phrase.",
+       "correct": false
+      },
+      {
+       "text": "who",
+       "feedback": "Part of the owner's phrase.",
+       "correct": false
+      },
+      {
+       "text": "lives",
+       "feedback": "Part of the owner's phrase.",
+       "correct": false
+      },
+      {
+       "text": "next",
+       "feedback": "Part of the owner's phrase.",
+       "correct": false
+      },
+      {
+       "text": "door",
+       "feedback": "The end of the owner's phrase: the man who lives next door's dog.",
+       "correct": true
+      },
+      {
+       "text": "dog",
+       "feedback": "The thing owned.",
+       "correct": false
+      },
+      {
+       "text": "barks",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "all",
+       "feedback": "It shows how long.",
+       "correct": false
+      },
+      {
+       "text": "night.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "door"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence means Anna has several friends, and Leo is one of them?",
+     "options": [
+      "Leo is Anna's friend.",
+      "Leo is the friend of Anna.",
+      "Leo is Anna friend.",
+      "Leo is a friend of Anna's."
+     ],
+     "correctAnswer": "Leo is a friend of Anna's."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "the King of England's hat",
+       "right": "the king"
+      },
+      {
+       "left": "the girl next door's bike",
+       "right": "the girl"
+      },
+      {
+       "left": "Tom and Anna's flat",
+       "right": "both of them, together"
+      },
+      {
+       "left": "Tom's and Anna's flats",
+       "right": "each of them, separately"
+      },
+      {
+       "left": "someone else's problem",
+       "right": "another person"
+      }
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "father's",
+      "An",
+      "sends",
+      "old",
+      "Christmas.",
+      "us",
+      "friend",
+      "of",
+      "card",
+      "every",
+      "a",
+      "still",
+      "my"
+     ],
+     "correctOrder": [
+      "An",
+      "old",
+      "friend",
+      "of",
+      "my",
+      "father's",
+      "still",
+      "sends",
+      "us",
+      "a",
+      "card",
+      "every",
+      "Christmas."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Leo isn't my brother. He's just a friend of _____ from university.",
+     "correctAnswers": [
+      "mine",
+      "ours"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1024 @@
+{
+ "id": "en-grammar-g1-adjectives",
+ "title": "Adjectives",
+ "topic": "Adjectives",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "When you catch an adjective, kill it. (Mark Twain, letter to a young writer, 1880)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Adjectives are words that describe stuff and things’ size, age, shape, color, origin, material, purpose, or the speaker's opinion. One or more adjectives can go before a noun, usually separated by commas.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "They can also go in certain verb predicates to describe a subject. Adjectives have no plural forms, but they do have comparative and superlative forms.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The most common suffix for making an adjective is the vowel sound -y added to a noun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the adjectives.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "cold,",
+       "feedback": "Describes the night.",
+       "correct": true
+      },
+      {
+       "text": "windy",
+       "feedback": "Describes the night: wind + -y.",
+       "correct": true
+      },
+      {
+       "text": "night,",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "old",
+       "feedback": "Describes the house.",
+       "correct": true
+      },
+      {
+       "text": "house",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "felt",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "empty.",
+       "feedback": "Describes the house, after the verb.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "cold,",
+      "empty.",
+      "old",
+      "windy"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "This coffee tastes _____. Can I have some sugar?",
+     "correctAnswers": [
+      "bitter",
+      "strong",
+      "awful",
+      "bad"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "The soup tastes salty.",
+      "The soup tastes saltily.",
+      "The soup tastes salt.",
+      "The salty tastes soup."
+     ],
+     "correctAnswer": "The soup tastes salty."
+    },
+    {
+     "type": "gapFill",
+     "template": "Snow is _____.",
+     "correctAnswers": [
+      "white",
+      "cold"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Take an umbrella, it's _____ today. Yesterday was _____ and hot. This soup is too _____.",
+     "wordBank": [
+      "rainy",
+      "sunny",
+      "salty",
+      "snowy"
+     ],
+     "correctAnswers": [
+      "rainy",
+      "sunny",
+      "salty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Position and Juxtaposition",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Position and Juxtaposition",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Colorless green ideas sleep furiously. (Noam Chomsky, Syntactic Structures, 1957)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Adjectives modify nouns and stay close to them in their phrase. Determiners and articles always go before adjectives. Some pairs of adjectives carry on idioms beyond their words and not all adjectives can go anywhere.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "A group of adjectives, including those built from the prefix a- may not precede a noun and describe their subject from the predicate position after the verb.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ones that are correct.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "an asleep baby",
+       "feedback": "a- adjectives go after the verb.",
+       "correct": false
+      },
+      {
+       "text": "The baby is asleep.",
+       "feedback": "After the verb: correct.",
+       "correct": true
+      },
+      {
+       "text": "a sleeping baby",
+       "feedback": "Sleeping can go before the noun.",
+       "correct": true
+      },
+      {
+       "text": "an alive fish",
+       "feedback": "a- adjectives go after the verb.",
+       "correct": false
+      },
+      {
+       "text": "a live fish",
+       "feedback": "Live is the form that goes before the noun.",
+       "correct": true
+      },
+      {
+       "text": "my only red pants",
+       "feedback": "Determiner first, then the adjectives.",
+       "correct": true
+      },
+      {
+       "text": "red only my pants",
+       "feedback": "Determiners always go first.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "The baby is asleep.",
+      "a live fish",
+      "a sleeping baby",
+      "my only red pants"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds most natural?",
+     "options": [
+      "the big bad wolf",
+      "the bad big wolf",
+      "the big and bad wolf",
+      "the wolf big bad"
+     ],
+     "correctAnswer": "the big bad wolf"
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "The house was on fire. The roof was _____ and the windows were _____, but luckily the family was _____ and everyone is still _____.",
+     "wordBank": [
+      "ablaze",
+      "aglow",
+      "awake",
+      "alive",
+      "asleep"
+     ],
+     "correctAnswers": [
+      "ablaze",
+      "aglow",
+      "awake",
+      "alive"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "My grandfather is ninety, but he's still _____ of rock music.",
+     "correctAnswers": [
+      "fond"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opposites by prefix",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Opposites by prefix",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Many adjectives form their own opposites. Quite a few prefixes, like un-, im-, in- or dis- are able to make an adjective’s opposite. Un- usually means that something has returned to its original state. Im- and in- usually put something at the opposite end of a spectrum.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The word not makes an adjective phrase in negative but it should only be used in the predicate.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the real words.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "unhappy",
+       "feedback": "un- + happy.",
+       "correct": true
+      },
+      {
+       "text": "unpossible",
+       "feedback": "The opposite of possible takes im-: impossible.",
+       "correct": false
+      },
+      {
+       "text": "inconceivable",
+       "feedback": "in- + conceivable.",
+       "correct": true
+      },
+      {
+       "text": "disorganized",
+       "feedback": "dis- + organized.",
+       "correct": true
+      },
+      {
+       "text": "imconvenient",
+       "feedback": "It takes in-: inconvenient.",
+       "correct": false
+      },
+      {
+       "text": "dishonest",
+       "feedback": "dis- + honest.",
+       "correct": true
+      },
+      {
+       "text": "unlegal",
+       "feedback": "It takes il-: illegal.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "dishonest",
+      "disorganized",
+      "inconceivable",
+      "unhappy"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She never tells the truth. She's ___.",
+     "options": [
+      "unhonest",
+      "dishonest",
+      "inhonest",
+      "honest"
+     ],
+     "correctAnswer": "dishonest"
+    },
+    {
+     "type": "gapFill",
+     "template": "Text message: Sorry I was so _____ (polite) to your mum yesterday. I'll call her and apologise.",
+     "correctAnswers": [
+      "impolite"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "The plan was _____: it could never work. Everyone was _____ about it, and the boss was _____ that nobody told her.",
+     "wordBank": [
+      "impossible",
+      "unhappy",
+      "displeased",
+      "unpossible"
+     ],
+     "correctAnswers": [
+      "impossible",
+      "unhappy",
+      "displeased"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Participle Adjectives",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Participle Adjectives",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Boredom is the root of all evil. (Søren Kierkegaard, Either/Or, 1843)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some verbs make useful adjectives. These are action verbs that cause a state change. Their -ing form describes the actor that causes an effect, usually a feeling and the -ed form describes the experiencer, the one who has the feeling. Emotion and mood verbs work best.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the adjectives that describe the one who has the feeling.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "film",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "boring,",
+       "feedback": "-ing: the film causes the feeling.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives a result.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "bored",
+       "feedback": "-ed: the kids have the feeling.",
+       "correct": true
+      },
+      {
+       "text": "kids",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "started",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "terrifying",
+       "feedback": "-ing: the fight causes the feeling.",
+       "correct": false
+      },
+      {
+       "text": "pillow",
+       "feedback": "A noun describing fight.",
+       "correct": false
+      },
+      {
+       "text": "fight,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "their",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "parents",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "shocked.",
+       "feedback": "-ed: the parents have the feeling.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "bored",
+      "shocked."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm so ___! I didn't sleep at all last night.",
+     "options": [
+      "tired",
+      "tiring",
+      "exhausting",
+      "tire"
+     ],
+     "correctAnswer": "tired"
+    },
+    {
+     "type": "gapFill",
+     "template": "Film review: The ending was so _____ (confuse) that I watched it twice.",
+     "correctAnswers": [
+      "confusing"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Lucy was _____ about her first flight. The take-off was _____, but the view was _____, and she landed feeling _____.",
+     "wordBank": [
+      "excited",
+      "frightening",
+      "amazing",
+      "relaxed",
+      "exciting",
+      "frightened"
+     ],
+     "correctAnswers": [
+      "excited",
+      "frightening",
+      "amazing",
+      "relaxed"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjective Phrases",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Adjective Phrases",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The quick brown fox jumps over the lazy dog. (pangram: every letter of the alphabet)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Adverbs can modify adjectives. Adverbs of degree sit right before the adjective and can intensify or marginalize them. The adjective is the head of its phrase, just as the noun is the head of a noun phrase.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Beyond the textbook, a few common words reappear to show to what extent a noun has a quality. Quantifiers don't modify adjectives: the adjective phrase squeezes in between the quantifier and the noun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that change how strong the adjective is.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "really",
+       "feedback": "It makes cold stronger.",
+       "correct": true
+      },
+      {
+       "text": "cold",
+       "feedback": "The adjective itself.",
+       "correct": false
+      },
+      {
+       "text": "morning,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives a result.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "wore",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "three",
+       "feedback": "A quantifier: it goes before the whole adjective phrase.",
+       "correct": false
+      },
+      {
+       "text": "slightly",
+       "feedback": "It makes ridiculous weaker.",
+       "correct": true
+      },
+      {
+       "text": "ridiculous",
+       "feedback": "The adjective itself.",
+       "correct": false
+      },
+      {
+       "text": "hats",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two things.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "pretty",
+       "feedback": "Here pretty means quite, not beautiful.",
+       "correct": true
+      },
+      {
+       "text": "warm",
+       "feedback": "The adjective itself.",
+       "correct": false
+      },
+      {
+       "text": "coat.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "pretty",
+      "really",
+      "slightly"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Fishing story: The fish was huge! It was _____ big, as long as my arm!",
+     "correctAnswers": [
+      "this",
+      "that",
+      "so"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which phrase is in the right order?",
+     "options": [
+      "extremely three loud dogs",
+      "three loud extremely dogs",
+      "three extremely loud dogs",
+      "three loud dogs extremely"
+     ],
+     "correctAnswer": "three extremely loud dogs"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "too",
+      "coffee",
+      "The",
+      "hot",
+      "a",
+      "drink.",
+      "bit",
+      "to",
+      "is"
+     ],
+     "correctOrder": [
+      "The",
+      "coffee",
+      "is",
+      "a",
+      "bit",
+      "too",
+      "hot",
+      "to",
+      "drink."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "too hot",
+       "right": "more than you want"
+      },
+      {
+       "left": "hot enough",
+       "right": "as much as you need"
+      },
+      {
+       "left": "a bit hot",
+       "right": "only a little"
+      },
+      {
+       "left": "really hot",
+       "right": "very"
+      }
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "This box is _____ heavy to lift. It's _____ heavier than the last one, and _____ bit bigger.",
+     "wordBank": [
+      "too",
+      "much",
+      "a",
+      "very"
+     ],
+     "correctAnswers": [
+      "too",
+      "much",
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Strength: very cold vs absolutely freezing",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Strength: very cold vs absolutely freezing",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Omit needless words. (William Strunk Jr., The Elements of Style, 1918)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Adjectives with the same meaning can be weak or strong. Strong adjectives are already maxed out, so a weak adverb like very would only reduce their strength. They need an adverb of extreme degree. This points to a limit break within degree adverbs.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ones that sound natural.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "very cold",
+       "feedback": "A weak adjective takes very.",
+       "correct": true
+      },
+      {
+       "text": "very freezing",
+       "feedback": "Freezing is already maxed out.",
+       "correct": false
+      },
+      {
+       "text": "absolutely freezing",
+       "feedback": "A strong adjective takes absolutely.",
+       "correct": true
+      },
+      {
+       "text": "absolutely cold",
+       "feedback": "Cold isn't extreme: very cold.",
+       "correct": false
+      },
+      {
+       "text": "completely exhausted",
+       "feedback": "A strong adjective takes completely.",
+       "correct": true
+      },
+      {
+       "text": "extremely good",
+       "feedback": "Natural: extremely works with weak adjectives.",
+       "correct": true
+      },
+      {
+       "text": "slightly soaked",
+       "feedback": "Soaked is already extreme.",
+       "correct": false
+      },
+      {
+       "text": "really huge",
+       "feedback": "Really works with weak and strong.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "absolutely freezing",
+      "completely exhausted",
+      "extremely good",
+      "really huge",
+      "very cold"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Weather app: Tomorrow -15°C. It's going to be absolutely _____.",
+     "correctAnswers": [
+      "freezing",
+      "frozen"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Meaning",
+      "Weak",
+      "Strong"
+     ],
+     "rows": [
+      {
+       "header": "temperature",
+       "blanks": [
+        "cold",
+        "freezing"
+       ]
+      },
+      {
+       "header": "size",
+       "blanks": [
+        "big",
+        "huge"
+       ]
+      },
+      {
+       "header": "fear",
+       "blanks": [
+        "scared",
+        "terrified"
+       ]
+      },
+      {
+       "header": "tiredness",
+       "blanks": [
+        "tired",
+        "exhausted"
+       ]
+      }
+     ],
+     "tokens": [
+      "cold",
+      "freezing",
+      "big",
+      "huge",
+      "scared",
+      "terrified",
+      "tired",
+      "exhausted"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "After the marathon, I was absolutely ___.",
+     "options": [
+      "exhausted",
+      "tired",
+      "sleepy",
+      "very tired"
+     ],
+     "correctAnswer": "exhausted"
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "The pizza was so tasty it was _____, the bill was so big it was _____, and after the long walk home we were all _____.",
+     "wordBank": [
+      "delicious",
+      "huge",
+      "exhausted",
+      "tiny",
+      "boring"
+     ],
+     "correctAnswers": [
+      "delicious",
+      "huge",
+      "exhausted"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Expletive infixation",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Expletive infixation",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There are 400,000 words in the English language, and there are seven of them you can't say on television. (George Carlin)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Another way to ramp up the intensity of an adjective phrase is to jam a swear word into it. It can't go just anywhere though. It goes in the adverb of degree, right before the stressed syllable.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the stressed syllable.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "ab",
+       "feedback": "Weak.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Weak.",
+       "correct": false
+      },
+      {
+       "text": "lu",
+       "feedback": "The stress: the infix goes right before it.",
+       "correct": true
+      },
+      {
+       "text": "te",
+       "feedback": "Weak.",
+       "correct": false
+      },
+      {
+       "text": "ly",
+       "feedback": "Weak.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "lu"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "absolutely",
+       "right": "abso-bloody-lutely"
+      },
+      {
+       "left": "fantastic",
+       "right": "fan-bloody-tastic"
+      },
+      {
+       "left": "unbelievable",
+       "right": "un-bloody-believable"
+      },
+      {
+       "left": "ridiculous",
+       "right": "ri-freaking-diculous"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Put freaking inside the word fantastic.",
+     "options": [
+      "fantas-freaking-tic",
+      "fan-freaking-tastic",
+      "f-freaking-antastic",
+      "freaking-fantastic"
+     ],
+     "correctAnswer": "fan-freaking-tastic"
+    },
+    {
+     "type": "gapFill",
+     "template": "Text: That concert was in-_____-credible!",
+     "correctAnswers": [
+      "bloody",
+      "freaking",
+      "flipping",
+      "f*cking"
+     ]
+    }
+   ]
+  }
+ ]
+}

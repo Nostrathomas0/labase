@@ -601,6 +601,77 @@
       ],
       "definition": "A noun with everything that belongs to it: determiners, adjectives and more.",
       "example": "the old red car in the garage"
+    },
+    {
+      "id": "head",
+      "term": "head noun",
+      "match": [
+        "head noun",
+        "head of its phrase",
+        "head of a noun phrase"
+      ],
+      "definition": "The main noun of a phrase. Every other word in the phrase describes it.",
+      "example": "the old wooden kitchen table (table is the head)"
+    },
+    {
+      "id": "function-word",
+      "term": "function word",
+      "match": [
+        "function word",
+        "function words"
+      ],
+      "definition": "A small word that does a grammar job more than it carries meaning.",
+      "example": "the, a, of, to"
+    },
+    {
+      "id": "ordinal",
+      "term": "ordinal number",
+      "match": [
+        "ordinal numbers",
+        "ordinal number",
+        "ordinals",
+        "ordinal"
+      ],
+      "definition": "A number that gives a place in order.",
+      "example": "first, second, third"
+    },
+    {
+      "id": "reflexive-pronoun",
+      "term": "reflexive pronoun",
+      "match": [
+        "reflexive pronouns",
+        "reflexive pronoun"
+      ],
+      "definition": "A pronoun ending in -self or -selves, used when the subject and the object are the same.",
+      "example": "She taught herself."
+    },
+    {
+      "id": "predicate",
+      "term": "predicate",
+      "match": [
+        "predicate"
+      ],
+      "definition": "The part of a sentence after the subject: the verb and what follows it.",
+      "example": "The plant is alive. (is alive is the predicate)"
+    },
+    {
+      "id": "complement",
+      "term": "complement",
+      "match": [
+        "complement"
+      ],
+      "definition": "The words a word needs after it to finish its meaning.",
+      "example": "fond of jazz"
+    },
+    {
+      "id": "negative",
+      "term": "negative",
+      "match": [
+        "negative verb",
+        "negative"
+      ],
+      "definition": "A sentence or verb with not or no in it.",
+      "example": "I don't have any."
     }
   ]
 }

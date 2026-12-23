@@ -10,6 +10,7 @@
 // matches. They will be replaced when progress moves to Firestore.
 
 export const LEVELS = [
+  { id: 'G1', label: 'Group 1 - Nouns to Adjectives' },
   { id: 'A1', label: 'A1 - Beginner' },
   { id: 'A2', label: 'A2 - Elementary' },
   { id: 'B1', label: 'B1 - Pre-Intermediate' },
@@ -19,6 +20,22 @@ export const LEVELS = [
 // layout: 'standard' = split page with page turner; 'timeline' = premium timeline layout
 // aliases: old or mistyped URLs that should still open this lesson
 export const LESSONS = [
+  // ── Group 1 (new structure, staging review) ─────────
+  // Pages 1–4 use the base components; premium components start at page 5.
+  // The per-page paywall isn't built yet, so the whole topic is open for review.
+  { id: 'en-grammar-g1-nouns', level: 'G1', slug: 'nouns', title: 'Nouns & Pronouns',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'nouns' },
+    load: () => import('../data/grammar/G1/1Nouns.json') },
+  { id: 'en-grammar-g1-determiners', level: 'G1', slug: 'determiners', title: 'Determiners',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'determiners' },
+    load: () => import('../data/grammar/G1/2Determiners.json') },
+  { id: 'en-grammar-g1-possessives', level: 'G1', slug: 'possessives', title: 'Possessives',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'possessives' },
+    load: () => import('../data/grammar/G1/3Possessives.json') },
+  { id: 'en-grammar-g1-adjectives', level: 'G1', slug: 'adjectives', title: 'Adjectives',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'adjectives' },
+    load: () => import('../data/grammar/G1/4Adjectives.json') },
+
   // ── A1 ──────────────────────────────────────────────
   { id: 'en-grammar-a1-nouns', level: 'A1', slug: 'nouns', title: 'Nouns & Pronouns',
     layout: 'standard', premium: false, progress: { level: 'A1', topic: 'nouns' },

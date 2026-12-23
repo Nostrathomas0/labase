@@ -1,0 +1,1961 @@
+{
+ "id": "en-grammar-g1-determiners",
+ "title": "Determiners",
+ "topic": "Determiners",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Only a Sith deals in absolutes. (Obi-Wan Kenobi, Star Wars: Revenge of the Sith, 2005)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The only nouns that can stand alone are proper, plural or uncountable. The rest need a function word in front of them to specify, signify belonging, space, amount, order, or which one we are talking about.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The most common determiners are articles, amounting to ten percent of all written English words. Other kinds of determiners can replace the article, or join the phrase before or after them.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the determiners.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Paris",
+       "feedback": "A name: it stands alone.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article: the most common determiner.",
+       "correct": true
+      },
+      {
+       "text": "best",
+       "feedback": "It describes the bread.",
+       "correct": false
+      },
+      {
+       "text": "bread,",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "buy",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": true
+      },
+      {
+       "text": "baguette",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two nouns.",
+       "correct": false
+      },
+      {
+       "text": "some",
+       "feedback": "A determiner of amount.",
+       "correct": true
+      },
+      {
+       "text": "cheese.",
+       "feedback": "The noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "a",
+      "some",
+      "the"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "There's _____ cat in _____ garden. It's sleeping in _____ sun.",
+     "wordBank": [
+      "a",
+      "the",
+      "the",
+      "an"
+     ],
+     "correctAnswers": [
+      "a",
+      "the",
+      "the"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I'd like _____ apple, please.",
+     "correctAnswers": [
+      "an"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "I need advice.",
+      "I need an advice.",
+      "I need advices.",
+      "I need the."
+     ],
+     "correctAnswer": "I need advice."
+    },
+    {
+     "type": "gapFill",
+     "template": "Can you pass me _____ salt, please?",
+     "correctAnswers": [
+      "the"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "The",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The Tao that can be told is not the eternal Tao. (Tao Te Ching, chapter 1)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The is the most used word in English because it precedes any noun that is defined, specific, known, unique or expected. The is used with all kinds of nouns.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Names are unique too but take no article, with the exceptions of a few place names. Famous buildings, rivers, oceans, island chains and mountain ranges start with the.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ones that are correct.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "the Nile",
+       "feedback": "Rivers take the.",
+       "correct": true
+      },
+      {
+       "text": "the Paris",
+       "feedback": "Cities take no article.",
+       "correct": false
+      },
+      {
+       "text": "the Alps",
+       "feedback": "Mountain ranges take the.",
+       "correct": true
+      },
+      {
+       "text": "the Mount Everest",
+       "feedback": "A single mountain takes no article.",
+       "correct": false
+      },
+      {
+       "text": "the Bahamas",
+       "feedback": "Island chains take the.",
+       "correct": true
+      },
+      {
+       "text": "the Lake Geneva",
+       "feedback": "Most lakes take no article.",
+       "correct": false
+      },
+      {
+       "text": "the Atlantic",
+       "feedback": "Oceans take the.",
+       "correct": true
+      },
+      {
+       "text": "the Spain",
+       "feedback": "Most countries take no article.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "the Alps",
+      "the Atlantic",
+      "the Bahamas",
+      "the Nile"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "The moon was full last night.",
+      "A moon was full last night.",
+      "Moon was full last night.",
+      "The moons was full last night."
+     ],
+     "correctAnswer": "The moon was full last night."
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "We stayed in _____ hotel near _____ Danube. _____ hotel had _____ pool on _____ roof.",
+     "wordBank": [
+      "a",
+      "the",
+      "The",
+      "a",
+      "the",
+      "an"
+     ],
+     "correctAnswers": [
+      "a",
+      "the",
+      "The",
+      "a",
+      "the"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: I saw _____ fox in the garden last night! B: Really? What was the fox doing?",
+     "correctAnswers": [
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A & an: the indefinite article",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "A & an: the indefinite article",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A rose is a rose is a rose. (Gertrude Stein, Sacred Emily, 1913)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A and an introduce one countable thing that isn't specific, or isn't known yet. They mark the first mention: after that, it becomes the. They also name what something is, like a job or a kind. A and an come from the old word for one, so they never go with plurals or uncountable nouns.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the nouns that are mentioned for the first time.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "In",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "The article that marks a first mention, but not the noun.",
+       "correct": false
+      },
+      {
+       "text": "hole",
+       "feedback": "First mention: a hole, one we haven't heard of yet.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "ground",
+       "feedback": "Everyone knows which ground: it's already known, so the.",
+       "correct": false
+      },
+      {
+       "text": "there",
+       "feedback": "It introduces what comes next.",
+       "correct": false
+      },
+      {
+       "text": "lived",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "The article, not the noun.",
+       "correct": false
+      },
+      {
+       "text": "hobbit.",
+       "feedback": "First mention: a hobbit. Tolkien's first readers had never met one.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "hobbit.",
+      "hole"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My sister is ___ engineer, and she builds bridges.",
+     "options": [
+      "a",
+      "the",
+      "an",
+      "those"
+     ],
+     "correctAnswer": "an"
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Once upon a time there was _____ old king with _____ golden crown. One day _____ crown disappeared, and _____ king offered _____ reward.",
+     "wordBank": [
+      "an",
+      "a",
+      "the",
+      "the",
+      "a",
+      "some"
+     ],
+     "correctAnswers": [
+      "an",
+      "a",
+      "the",
+      "the",
+      "a"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: My dad's a pilot. B: Cool! What's _____ plane he flies like?",
+     "correctAnswers": [
+      "the"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "No article",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "No article",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There's no place like home. (Dorothy, The Wizard of Oz, 1939)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Pronouns never use articles and neither do a few very common places and activities. The names of people and most places need no article to stand alone in a sentence.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The things people prefer, general truths, and other habits are plural nouns with no article or uncountable nouns. These sentences are usually present simple.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the nouns that stand alone, with no article.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "After",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "school,",
+       "feedback": "A daily-life place: no article.",
+       "correct": true
+      },
+      {
+       "text": "Mia",
+       "feedback": "A name.",
+       "correct": true
+      },
+      {
+       "text": "goes",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "home,",
+       "feedback": "A daily-life place: no article.",
+       "correct": true
+      },
+      {
+       "text": "eats",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "dinner",
+       "feedback": "A meal: no article.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two actions.",
+       "correct": false
+      },
+      {
+       "text": "reads",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "books",
+       "feedback": "Plural and general: no article.",
+       "correct": true
+      },
+      {
+       "text": "about",
+       "feedback": "It shows the subject.",
+       "correct": false
+      },
+      {
+       "text": "history",
+       "feedback": "A school subject: no article.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "bed.",
+       "feedback": "A daily-life place: no article.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Mia",
+      "bed.",
+      "books",
+      "dinner",
+      "history",
+      "home,",
+      "school,"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm exhausted. I'm going ___ bed.",
+     "options": [
+      "to the",
+      "to",
+      "(no word)",
+      "at"
+     ],
+     "correctAnswer": "to"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's late. I'm going ___ home.",
+     "options": [
+      "to the",
+      "to",
+      "(no word)",
+      "at"
+     ],
+     "correctAnswer": "(no word)"
+    },
+    {
+     "type": "gapFill",
+     "template": "Write a common, everyday noun that doesn't need an article. We finished _____ at eight, then walked home together.",
+     "correctAnswers": [
+      "dinner",
+      "lunch",
+      "school",
+      "work",
+      "class"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "After _____, we went _____ and watched _____ on TV.",
+     "wordBank": [
+      "lunch",
+      "home",
+      "the news",
+      "the home",
+      "a lunch"
+     ],
+     "correctAnswers": [
+      "lunch",
+      "home",
+      "the news"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demonstratives",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Demonstratives",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "This is not a pipe. (René Magritte, The Treachery of Images, 1929)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "This, that, these and those point at things here and there. They can go before a noun, or stand alone when the noun is already clear. They show distance and number, but distance isn't only space, it can be time, or presence of the speaker. This and that can also measure and point at size or a distance.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "All these words can stand alone to refer to previously mentioned nouns. Some of these words have quite a few more functions, especially that which can act as an adverb of place, degree and manner, a subordinating conjunction and a relative pronoun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that point at something.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Look",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "It shows where to look.",
+       "correct": false
+      },
+      {
+       "text": "this",
+       "feedback": "Near: the photo in your hand.",
+       "correct": true
+      },
+      {
+       "text": "photo:",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "that's",
+       "feedback": "That is: pointing at you in the photo.",
+       "correct": true
+      },
+      {
+       "text": "me,",
+       "feedback": "An object pronoun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "those",
+       "feedback": "Far and plural: the people behind.",
+       "correct": true
+      },
+      {
+       "text": "people",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "behind",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "An object pronoun.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "cousins",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "from",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "Far in time: a summer long ago.",
+       "correct": true
+      },
+      {
+       "text": "summer",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "Greece.",
+       "feedback": "A name.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "that",
+      "that's",
+      "this",
+      "those"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: Are _____ your keys over there on the table? B: No, mine are right here in _____ bag. _____ ones must be Tom's. A: OK. And is _____ your coat I'm holding?",
+     "wordBank": [
+      "those",
+      "this",
+      "Those",
+      "this",
+      "these"
+     ],
+     "correctAnswers": [
+      "those",
+      "this",
+      "Those",
+      "this"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "big",
+      "me",
+      "of",
+      "please?",
+      "Can",
+      "those",
+      "potatoes,",
+      "bring",
+      "really",
+      "you",
+      "both"
+     ],
+     "correctOrder": [
+      "Can",
+      "you",
+      "bring",
+      "me",
+      "both",
+      "of",
+      "those",
+      "really",
+      "big",
+      "potatoes,",
+      "please?"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: How tall is your little brother now? B: Oh, he's about _____ tall. He comes up to my shoulder.",
+     "correctAnswers": [
+      "this",
+      "that"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ shoes I'm holding are too small. Can I try a bigger size?",
+     "options": [
+      "This",
+      "Those",
+      "That",
+      "These"
+     ],
+     "correctAnswer": "These"
+    }
+   ]
+  },
+  {
+   "title": "Quantifiers",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Quantifiers",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Never was so much owed by so many to so few. (Winston Churchill, House of Commons, 1940)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Quantifiers tell you how much or how many, and all the numbers are quantifiers. Some and enough describe a medium or acceptable amount. No describes a zero amount. Any makes a zero amount with a negative verb, and asks about something you're not sure someone has.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the quantifiers.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "some",
+       "feedback": "A medium amount.",
+       "correct": true
+      },
+      {
+       "text": "bread",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two things.",
+       "correct": false
+      },
+      {
+       "text": "a few",
+       "feedback": "A small number.",
+       "correct": true
+      },
+      {
+       "text": "eggs,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "no",
+       "feedback": "A zero amount.",
+       "correct": true
+      },
+      {
+       "text": "milk",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two things.",
+       "correct": false
+      },
+      {
+       "text": "not",
+       "feedback": "It makes enough negative.",
+       "correct": false
+      },
+      {
+       "text": "enough",
+       "feedback": "An acceptable amount.",
+       "correct": true
+      },
+      {
+       "text": "coffee",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "It shows who it's for.",
+       "correct": false
+      },
+      {
+       "text": "everyone.",
+       "feedback": "A pronoun: it already includes everybody.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "a few",
+      "enough",
+      "no",
+      "some"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Sorry, I don't have ___ cash on me. Can I pay by card?",
+     "options": [
+      "some",
+      "no",
+      "any",
+      "a few"
+     ],
+     "correctAnswer": "any"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "chairs",
+      "all",
+      "weren't",
+      "There",
+      "of",
+      "for",
+      "enough",
+      "the",
+      "guests."
+     ],
+     "correctOrder": [
+      "There",
+      "weren't",
+      "enough",
+      "chairs",
+      "for",
+      "all",
+      "of",
+      "the",
+      "guests."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "no",
+       "right": "zero"
+      },
+      {
+       "left": "a few",
+       "right": "a small number"
+      },
+      {
+       "left": "enough",
+       "right": "as much as you need"
+      },
+      {
+       "left": "most",
+       "right": "more than half"
+      },
+      {
+       "left": "all",
+       "right": "every one of them"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I asked my two sisters to help me move, but _____ of them could come, so I did it all alone.",
+     "correctAnswers": [
+      "neither",
+      "none"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "There's _____ milk at all, so no pancakes. We only have _____ eggs, two at most, but there's _____ flour for a small cake.",
+     "wordBank": [
+      "no",
+      "a few",
+      "enough",
+      "many",
+      "much"
+     ],
+     "correctAnswers": [
+      "no",
+      "a few",
+      "enough"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quantifiers 2: countable and uncountable",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Quantifiers 2: countable and uncountable",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Less is more. (Ludwig Mies van der Rohe, architect's motto)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some quantifiers go only with countable nouns, some only with uncountable nouns, and some with both. Many, few, several, each, every and the numbers count things. Much and little measure stuff. Some, any, no, all, enough, most and a lot of work with either. A few and a little are positive: there is some. Few and little without the article are negative: there isn't enough. Fewer counts and less measures, though many people say less for both. In everyday statements, a lot of usually replaces much, which sounds formal outside questions and negatives.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the quantifiers that only go with uncountable nouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "don't",
+       "feedback": "It makes the verb negative.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "much",
+       "feedback": "Uncountable only: much time.",
+       "correct": true
+      },
+      {
+       "text": "time,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "a few",
+       "feedback": "Countable only: a few friends.",
+       "correct": false
+      },
+      {
+       "text": "friends",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "are coming,",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "there's",
+       "feedback": "There is.",
+       "correct": false
+      },
+      {
+       "text": "only",
+       "feedback": "It limits the amount, but it isn't the quantifier.",
+       "correct": false
+      },
+      {
+       "text": "a little",
+       "feedback": "Uncountable only: a little cake.",
+       "correct": true
+      },
+      {
+       "text": "cake",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "left",
+       "feedback": "It means remaining.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "It shows who it's for.",
+       "correct": false
+      },
+      {
+       "text": "many",
+       "feedback": "Countable only: many kids.",
+       "correct": false
+      },
+      {
+       "text": "hungry",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "kids.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "a little",
+      "much"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How ___ sugar do you take in your coffee?",
+     "options": [
+      "much",
+      "many",
+      "few",
+      "lot"
+     ],
+     "correctAnswer": "much"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Amount",
+      "Countable",
+      "Uncountable"
+     ],
+     "rows": [
+      {
+       "header": "a large amount",
+       "blanks": [
+        "many",
+        "much"
+       ]
+      },
+      {
+       "header": "a small amount, positive",
+       "blanks": [
+        "a few",
+        "a little"
+       ]
+      },
+      {
+       "header": "a small amount, negative",
+       "blanks": [
+        "few",
+        "little"
+       ]
+      },
+      {
+       "header": "comparing",
+       "blanks": [
+        "fewer",
+        "less"
+       ]
+      }
+     ],
+     "tokens": [
+      "many",
+      "much",
+      "a few",
+      "a little",
+      "few",
+      "little",
+      "fewer",
+      "less"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Hurry up! The film starts in two minutes, and we have very _____ time.",
+     "correctAnswers": [
+      "little"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "There aren't _____ chairs, so the guests are standing, and there isn't _____ food either, just _____ crisps.",
+     "wordBank": [
+      "many",
+      "much",
+      "a few",
+      "a little",
+      "few"
+     ],
+     "correctAnswers": [
+      "many",
+      "much",
+      "a few"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ordinals",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Ordinals",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The last shall be first, and the first last. (Gospel of Matthew 20:16)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Ordinal numbers put things in order: first, second, third and so on. They stay regular by adding the -th ending to numbers but the numbers five and nine shorten their vowel sounds before the suffix.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Next, previous, last, penultimate are also used as ordinal counters.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ordinals.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "On",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "second",
+       "feedback": "A place in order.",
+       "correct": true
+      },
+      {
+       "text": "day,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "first",
+       "feedback": "A place in order.",
+       "correct": true
+      },
+      {
+       "text": "team",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "finished",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "third,",
+       "feedback": "A place in order.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "last",
+       "feedback": "A place in order: the end of the line.",
+       "correct": true
+      },
+      {
+       "text": "two",
+       "feedback": "A cardinal number: how many, not which place.",
+       "correct": false
+      },
+      {
+       "text": "teams",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "arrived",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "just",
+       "feedback": "It shows how close.",
+       "correct": false
+      },
+      {
+       "text": "before",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "next",
+       "feedback": "A place in order: the one after this.",
+       "correct": true
+      },
+      {
+       "text": "storm.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "first",
+      "last",
+      "next",
+      "second",
+      "third,"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "3",
+       "right": "third"
+      },
+      {
+       "left": "5",
+       "right": "fifth"
+      },
+      {
+       "left": "9",
+       "right": "ninth"
+      },
+      {
+       "left": "12",
+       "right": "twelfth"
+      },
+      {
+       "left": "20",
+       "right": "twentieth"
+      },
+      {
+       "left": "21",
+       "right": "twenty-first"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Our flat is right at the top of the building, on the ___ floor, twelve floors up.",
+     "options": [
+      "twelveth",
+      "twelvth",
+      "twelfth",
+      "twelve"
+     ],
+     "correctAnswer": "twelfth"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "weeks",
+      "hardest.",
+      "first",
+      "The",
+      "were",
+      "two",
+      "the",
+      "course",
+      "of",
+      "the"
+     ],
+     "correctOrder": [
+      "The",
+      "first",
+      "two",
+      "weeks",
+      "of",
+      "the",
+      "course",
+      "were",
+      "the",
+      "hardest."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The 1990s were the last decade of the _____ century.",
+     "correctAnswers": [
+      "twentieth",
+      "20th"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How \"the\" is pronounced",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "How \"the\" is pronounced",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The English have no respect for their language, and will not teach their children to speak it. (Shaw, Pygmalion)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The is a short function word, and its vowel sound depends on the word it precedes. It rarely carries stress and is usually said quickly, joined to its noun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The stressed form, with a long vowel, is rare: it marks the noun as rare or special. You’ll usually hear the weak form, unless the noun begins with a vowel sound, in which case the vowel is unstressed and long.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the nouns that make the sound like thee.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "apple,",
+       "feedback": "A vowel sound: thee apple.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "banana,",
+       "feedback": "A consonant sound: thuh banana.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "hour",
+       "feedback": "The h is silent: thee hour.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins the list.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "university",
+       "feedback": "It starts with a y sound: thuh university.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "all",
+       "feedback": "A quantifier.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "table.",
+       "feedback": "A consonant sound: thuh table.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "apple,",
+      "hour"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "Sound of the"
+     ],
+     "rows": [
+      {
+       "header": "the egg",
+       "blanks": [
+        "/ði/"
+       ]
+      },
+      {
+       "header": "the umbrella",
+       "blanks": [
+        "/ði/"
+       ]
+      },
+      {
+       "header": "the uniform",
+       "blanks": [
+        "/ðə/"
+       ]
+      },
+      {
+       "header": "the hour",
+       "blanks": [
+        "/ði/"
+       ]
+      },
+      {
+       "header": "the house",
+       "blanks": [
+        "/ðə/"
+       ]
+      },
+      {
+       "header": "the euro",
+       "blanks": [
+        "/ðə/"
+       ]
+      }
+     ],
+     "tokens": [
+      "/ði/",
+      "/ði/",
+      "/ði/",
+      "/ðə/",
+      "/ðə/",
+      "/ðə/"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "When do you hear the long, stressed thee /ðiː/?",
+     "options": [
+      "before every vowel sound",
+      "when the noun is the one and only, the best of its kind",
+      "at the start of a sentence",
+      "before the names of rivers and seas"
+     ],
+     "correctAnswer": "when the noun is the one and only, the best of its kind"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which phrase has the short thee /ði/?",
+     "options": [
+      "the one-way street",
+      "the university",
+      "the honest answer",
+      "the European team"
+     ],
+     "correctAnswer": "the honest answer"
+    }
+   ]
+  },
+  {
+   "title": "A coffee or some coffee",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "A coffee or some coffee",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There's plenty of room at the bottom. (Richard Feynman, lecture, 1959)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A noun isn't countable or uncountable on its own, the determiner decides. It comes first, and thus primes the listener for a thing or for stuff. Put a countable determiner before a material and it becomes a serving, a kind or a single thing. Put an uncountable one before a thing and it becomes an amount, or space.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the nouns used as countable here.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Two",
+       "feedback": "A number.",
+       "correct": false
+      },
+      {
+       "text": "coffees",
+       "feedback": "Two servings: countable.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two things.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "tea,",
+       "feedback": "A tea: one cup, countable.",
+       "correct": true
+      },
+      {
+       "text": "please.",
+       "feedback": "A polite word.",
+       "correct": false
+      },
+      {
+       "text": "Is",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "there",
+       "feedback": "It introduces what exists.",
+       "correct": false
+      },
+      {
+       "text": "room",
+       "feedback": "Space here: uncountable.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "It shows what it's for.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "bag?",
+       "feedback": "Always countable.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "bag?",
+      "coffees",
+      "tea,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Noun",
+      "Countable meaning",
+      "Uncountable meaning"
+     ],
+     "rows": [
+      {
+       "header": "coffee",
+       "blanks": [
+        "a cup of coffee",
+        "the drink"
+       ]
+      },
+      {
+       "header": "room",
+       "blanks": [
+        "a part of a house",
+        "space"
+       ]
+      },
+      {
+       "header": "light",
+       "blanks": [
+        "a lamp",
+        "brightness"
+       ]
+      },
+      {
+       "header": "paper",
+       "blanks": [
+        "a newspaper",
+        "the material"
+       ]
+      },
+      {
+       "header": "time",
+       "blanks": [
+        "an occasion",
+        "minutes and hours"
+       ]
+      }
+     ],
+     "tokens": [
+      "a cup of coffee",
+      "the drink",
+      "a part of a house",
+      "space",
+      "a lamp",
+      "brightness",
+      "a newspaper",
+      "the material",
+      "an occasion",
+      "minutes and hours"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Is there ___ in your car for my suitcase?",
+     "options": [
+      "a room",
+      "rooms",
+      "room",
+      "the room"
+     ],
+     "correctAnswer": "room"
+    },
+    {
+     "type": "gapFill",
+     "template": "I've been to Paris three _____, and I'd still go again.",
+     "correctAnswers": [
+      "times"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Two _____ and a tea, please. Oh, and _____ chocolate cake, just one small slice. Is there _____ for one more chair?",
+     "wordBank": [
+      "coffees",
+      "some",
+      "room",
+      "a room",
+      "coffee"
+     ],
+     "correctAnswers": [
+      "coffees",
+      "some",
+      "room"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: determiners stack",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: determiners stack",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Never use a long word where a short one will do. (George Orwell, Politics and the English Language, 1946)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Determiners can stack, but only in a fixed order. A few go before the article, like all, both and half. Then comes one central determiner: an article, a demonstrative or a possessive, never two. Numbers, ordinals and words like many and few come after it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the central determiners.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "All",
+       "feedback": "Before the article.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "The central slot.",
+       "correct": true
+      },
+      {
+       "text": "first",
+       "feedback": "After the central slot.",
+       "correct": false
+      },
+      {
+       "text": "three",
+       "feedback": "After the central slot.",
+       "correct": false
+      },
+      {
+       "text": "days",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "sunny,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "both",
+       "feedback": "Before the central slot.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "The central slot.",
+       "correct": true
+      },
+      {
+       "text": "sisters",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "spent",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "half",
+       "feedback": "Before the central slot.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "The central slot.",
+       "correct": true
+      },
+      {
+       "text": "time",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article, but nothing stacks here.",
+       "correct": false
+      },
+      {
+       "text": "beach.",
+       "feedback": "The noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "my",
+      "the"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "left.",
+      "other",
+      "All",
+      "had",
+      "already",
+      "students",
+      "the"
+     ],
+     "correctOrder": [
+      "All",
+      "the",
+      "other",
+      "students",
+      "had",
+      "already",
+      "left."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which phrase is correct?",
+     "options": [
+      "the all days",
+      "all my first three cars",
+      "my the car",
+      "my all first cars"
+     ],
+     "correctAnswer": "all my first three cars"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "pages",
+      "the",
+      "Half",
+      "were",
+      "ten",
+      "missing.",
+      "first"
+     ],
+     "correctOrder": [
+      "Half",
+      "the",
+      "first",
+      "ten",
+      "pages",
+      "were",
+      "missing."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I've read _____ the books on this shelf, every single one of them.",
+     "correctAnswers": [
+      "all"
+     ]
+    }
+   ]
+  }
+ ]
+}

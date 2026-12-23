@@ -1,0 +1,2208 @@
+{
+ "id": "en-grammar-g1-nouns",
+ "title": "Nouns",
+ "topic": "Nouns",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "What's in a name? Shakespeare",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the nouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Maria",
+       "feedback": "A name: a noun for a person.",
+       "correct": true
+      },
+      {
+       "text": "left",
+       "feedback": "An action, not a person, thing or place.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "It tells you whose keys, but it isn't the thing itself.",
+       "correct": false
+      },
+      {
+       "text": "keys",
+       "feedback": "Things: a noun.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "A little word before a noun.",
+       "correct": false
+      },
+      {
+       "text": "car",
+       "feedback": "A thing: a noun.",
+       "correct": true
+      },
+      {
+       "text": "at",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "A little word before a noun.",
+       "correct": false
+      },
+      {
+       "text": "station",
+       "feedback": "A place: a noun.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Maria",
+      "car",
+      "keys",
+      "station"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Anna and I are late. You text your teacher: \"___ are on the bus.\"",
+     "options": [
+      "We",
+      "They",
+      "Us",
+      "It"
+     ],
+     "correctAnswer": "We"
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Hi, _____ am Tom. This is my brother. _____ is a doctor. _____ both live in Oslo.",
+     "wordBank": [
+      "I",
+      "He",
+      "We",
+      "They"
+     ],
+     "correctAnswers": [
+      "I",
+      "He",
+      "We"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Maria has a new car. _____ is red.",
+     "correctAnswers": [
+      "It"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Object pronouns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Object pronouns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Call me Ishmael. (Herman Melville, Moby-Dick, 1851)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Objects are the pronouns and noun phrases that follow verbs. You and it stay the same as subject and object. The other pronouns have separate object forms.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the object pronouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Subject: she does the calling.",
+       "correct": false
+      },
+      {
+       "text": "called",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "After the verb: object form of I.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Subject form.",
+       "correct": false
+      },
+      {
+       "text": "couldn't",
+       "feedback": "Part of the verb.",
+       "correct": false
+      },
+      {
+       "text": "hear",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "After the verb: object form of she.",
+       "correct": true
+      },
+      {
+       "text": "so",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Subject form.",
+       "correct": false
+      },
+      {
+       "text": "texted",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "them.",
+       "feedback": "After the verb: object form of they.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "her",
+      "me",
+      "them."
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Sarah lent _____ her car, so I drove _____ to the airport. _____ thanked _____ with a big hug.",
+     "wordBank": [
+      "me",
+      "her",
+      "She",
+      "me",
+      "I"
+     ],
+     "correctAnswers": [
+      "me",
+      "her",
+      "She",
+      "me"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My brother loves football, so I watch the games with ___.",
+     "options": [
+      "him",
+      "he",
+      "his",
+      "she"
+     ],
+     "correctAnswer": "him"
+    },
+    {
+     "type": "gapFill",
+     "template": "Where's my phone? I can't find _____ anywhere.",
+     "correctAnswers": [
+      "it"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "My grandparents live far away, so I visit _____ every summer.",
+     "correctAnswers": [
+      "them"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Common vs proper nouns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Common vs proper nouns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Hello Kitty. Kitty White, Brand mascot",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Different kinds of things are named with common nouns. Names for places, people and other titles are proper nouns, and their first letter is capitalized. Common nouns usually first need a word or two like my or the to give more information and grammatically function in a sentence. Proper nouns don't need any function words to work grammatically.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the proper nouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "On",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "Monday,",
+       "feedback": "Days are names: capital letter.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "It shows whose cousin.",
+       "correct": false
+      },
+      {
+       "text": "cousin",
+       "feedback": "Common: anyone can have a cousin.",
+       "correct": false
+      },
+      {
+       "text": "Luca",
+       "feedback": "A person's name.",
+       "correct": true
+      },
+      {
+       "text": "took",
+       "feedback": "An action.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "A little word before a common noun.",
+       "correct": false
+      },
+      {
+       "text": "train",
+       "feedback": "Common: any train.",
+       "correct": false
+      },
+      {
+       "text": "from",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "Vienna",
+       "feedback": "A city's name.",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "Lake Como.",
+       "feedback": "A place's name: both words take a capital.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Lake Como.",
+      "Luca",
+      "Monday,",
+      "Vienna"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is written correctly?",
+     "options": [
+      "I met a Doctor from Spain on Friday.",
+      "I met a doctor from spain on Friday.",
+      "I met a doctor from Spain on Friday.",
+      "I Met A Doctor From Spain On Friday."
+     ],
+     "correctAnswer": "I met a doctor from Spain on Friday."
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "_____ is my best friend. She works at _____ near _____, and she has _____ called Max.",
+     "wordBank": [
+      "Emma",
+      "a hospital",
+      "Rome",
+      "a dog",
+      "hospital",
+      "the Rome"
+     ],
+     "correctAnswers": [
+      "Emma",
+      "a hospital",
+      "Rome",
+      "a dog"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Text message: Meet me outside _____ station at 6. Don't be late!",
+     "correctAnswers": [
+      "the",
+      "the train",
+      "the bus"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A & an",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "A & an",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Time is an illusion. Lunchtime doubly so. Douglas Adams, The Hitchhiker's Guide to the Galaxy",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Common nouns that are countable and singular can't stand alone. The simplest words to put in front of them are a and an. A is the standard, and an goes before words that begin with a vowel sound. Which one you use depends on how the next word is said, not how it's written.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ones that are correct.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "an hour",
+       "feedback": "The h is silent: hour starts with a vowel sound.",
+       "correct": true
+      },
+      {
+       "text": "a hour",
+       "feedback": "Listen: hour starts with a vowel sound.",
+       "correct": false
+      },
+      {
+       "text": "a university",
+       "feedback": "University starts with a y sound, like you.",
+       "correct": true
+      },
+      {
+       "text": "an university",
+       "feedback": "The u sounds like you: a consonant sound.",
+       "correct": false
+      },
+      {
+       "text": "an MP3 player",
+       "feedback": "M is said em: a vowel sound.",
+       "correct": true
+      },
+      {
+       "text": "a European city",
+       "feedback": "European starts with a y sound.",
+       "correct": true
+      },
+      {
+       "text": "an honest mistake",
+       "feedback": "The h is silent.",
+       "correct": true
+      },
+      {
+       "text": "an one-way ticket",
+       "feedback": "One starts with a w sound: a one-way ticket.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "a European city",
+      "a university",
+      "an MP3 player",
+      "an honest mistake",
+      "an hour"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "a honest man",
+      "an useful tip",
+      "an honest man",
+      "a apple"
+     ],
+     "correctAnswer": "an honest man"
+    },
+    {
+     "type": "gapFill",
+     "template": "Email: Your delivery was late. I waited an _____ (60 minutes) at the door!",
+     "correctAnswers": [
+      "hour"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "For breakfast I had _____ egg, _____ banana, _____ yoghurt and _____ orange.",
+     "wordBank": [
+      "an",
+      "a",
+      "a",
+      "an",
+      "the"
+     ],
+     "correctAnswers": [
+      "an",
+      "a",
+      "a",
+      "an"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regular plurals",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Regular plurals",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Sticks and stones may break my bones, but names will never hurt me. Children's rhyme",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Count and measure nouns sometimes with plural forms when their number is more or less than 1. Most of these plural forms add an -s at the end of the word, which is pronounced /s/ or /z/. The -s should be spelled -es when joined to certain word endings. Words that end in -y change it to -ies.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the plurals that are spelled correctly.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "cities",
+       "feedback": "-y after a consonant becomes -ies.",
+       "correct": true
+      },
+      {
+       "text": "boxs",
+       "feedback": "x takes -es: boxes.",
+       "correct": false
+      },
+      {
+       "text": "boys",
+       "feedback": "-y after a vowel just takes -s.",
+       "correct": true
+      },
+      {
+       "text": "babys",
+       "feedback": "-y after a consonant becomes -ies: babies.",
+       "correct": false
+      },
+      {
+       "text": "watches",
+       "feedback": "-ch takes -es.",
+       "correct": true
+      },
+      {
+       "text": "keys",
+       "feedback": "-y after a vowel just takes -s.",
+       "correct": true
+      },
+      {
+       "text": "buses",
+       "feedback": "-s takes -es.",
+       "correct": true
+      },
+      {
+       "text": "partys",
+       "feedback": "-y after a consonant becomes -ies: parties.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "boys",
+      "buses",
+      "cities",
+      "keys",
+      "watches"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which plural adds an extra syllable at the end?",
+     "options": [
+      "dogs",
+      "houses",
+      "cats",
+      "months"
+     ],
+     "correctAnswer": "houses"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Singular",
+      "Plural",
+      "Ending sound"
+     ],
+     "rows": [
+      {
+       "header": "cat",
+       "blanks": [
+        "cats",
+        "/s/"
+       ]
+      },
+      {
+       "header": "dog",
+       "blanks": [
+        "dogs",
+        "/z/"
+       ]
+      },
+      {
+       "header": "box",
+       "blanks": [
+        "boxes",
+        "/ɪz/"
+       ]
+      },
+      {
+       "header": "city",
+       "blanks": [
+        "cities",
+        "/z/"
+       ]
+      },
+      {
+       "header": "key",
+       "blanks": [
+        "keys",
+        "/z/"
+       ]
+      },
+      {
+       "header": "watch",
+       "blanks": [
+        "watches",
+        "/ɪz/"
+       ]
+      }
+     ],
+     "tokens": [
+      "cats",
+      "dogs",
+      "boxes",
+      "cities",
+      "keys",
+      "watches",
+      "/s/",
+      "/z/",
+      "/z/",
+      "/z/",
+      "/ɪz/",
+      "/ɪz/"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Zoo sign: Please don't feed the _____ (monkey). They bite!",
+     "correctAnswers": [
+      "monkeys"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "The _____ laid six eggs this morning, but two hungry _____ got into the henhouse and ate them, so the farmer fixed both broken _____.",
+     "wordBank": [
+      "hens",
+      "foxes",
+      "gates",
+      "foxs",
+      "gate"
+     ],
+     "correctAnswers": [
+      "hens",
+      "foxes",
+      "gates"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Irregular plurals",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Irregular plurals",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The best-laid schemes o' mice an' men gang aft agley. Robert Burns, To a Mouse",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A few words of Old English origin use the suffix -en, a few more change their vowel, and another few more don't change at all. Many scientific words keep their Latin or Ancient Greek plurals. Words that end in -fe regularly change to -ves in spelling and sound. The word person changes completely to people.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the correct plurals.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "children",
+       "feedback": "Old English -en.",
+       "correct": true
+      },
+      {
+       "text": "mouses",
+       "feedback": "The vowel changes: mice.",
+       "correct": false
+      },
+      {
+       "text": "teeth",
+       "feedback": "The vowel changes.",
+       "correct": true
+      },
+      {
+       "text": "sheeps",
+       "feedback": "Sheep doesn't change.",
+       "correct": false
+      },
+      {
+       "text": "knives",
+       "feedback": "-fe becomes -ves.",
+       "correct": true
+      },
+      {
+       "text": "womans",
+       "feedback": "The vowel changes: women.",
+       "correct": false
+      },
+      {
+       "text": "phenomena",
+       "feedback": "A Greek plural.",
+       "correct": true
+      },
+      {
+       "text": "gooses",
+       "feedback": "The vowel changes: geese.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "children",
+      "knives",
+      "phenomena",
+      "teeth"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Job advert: Candidates must meet three _____ (criterion).",
+     "correctAnswers": [
+      "criteria"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "child",
+       "right": "children"
+      },
+      {
+       "left": "tooth",
+       "right": "teeth"
+      },
+      {
+       "left": "wolf",
+       "right": "wolves"
+      },
+      {
+       "left": "cactus",
+       "right": "cacti"
+      },
+      {
+       "left": "phenomenon",
+       "right": "phenomena"
+      },
+      {
+       "left": "person",
+       "right": "people"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Dentist: You have two loose _____ (tooth) at the back.",
+     "correctAnswers": [
+      "teeth"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A family of five ___ lives under our shed.",
+     "options": [
+      "mouses",
+      "mices",
+      "mouse",
+      "mice"
+     ],
+     "correctAnswer": "mice"
+    },
+    {
+     "type": "gapFill",
+     "template": "Nature documentary: A pack of _____ (wolf) follows the herd across the snow.",
+     "correctAnswers": [
+      "wolves"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "In autumn the _____ fall from the trees, the _____ on the farm grow thick coats, and the _____ hide in the barn from the cold.",
+     "wordBank": [
+      "leaves",
+      "sheep",
+      "mice",
+      "leafs",
+      "sheeps"
+     ],
+     "correctAnswers": [
+      "leaves",
+      "sheep",
+      "mice"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Bird-watching log: Saw about 40 _____ (goose) flying south today.",
+     "correctAnswers": [
+      "geese"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Countable vs uncountable",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Countable vs uncountable",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Like sand through the hourglass, so are the days of our lives. (soap opera opening)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some nouns do not have plural forms and can not be counted with numbers. They have to be measured in other ways. Stuff like liquids, materials and substances that come in very small pieces are uncountable. Feelings, abstractions and collections are often uncountable. Some words are used both as material and a countable thing with different meanings.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the uncountable nouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "information",
+       "feedback": "No plural: a piece of information.",
+       "correct": true
+      },
+      {
+       "text": "furniture",
+       "feedback": "No plural: a piece of furniture.",
+       "correct": true
+      },
+      {
+       "text": "chair",
+       "feedback": "You can count chairs.",
+       "correct": false
+      },
+      {
+       "text": "advice",
+       "feedback": "No plural: some advice.",
+       "correct": true
+      },
+      {
+       "text": "suggestion",
+       "feedback": "You can count suggestions.",
+       "correct": false
+      },
+      {
+       "text": "luggage",
+       "feedback": "No plural: two pieces of luggage.",
+       "correct": true
+      },
+      {
+       "text": "suitcase",
+       "feedback": "You can count suitcases.",
+       "correct": false
+      },
+      {
+       "text": "rice",
+       "feedback": "Tiny pieces: no plural.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "advice",
+      "furniture",
+      "information",
+      "luggage",
+      "rice"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The table is made of solid ___, so it's very heavy.",
+     "options": [
+      "woods",
+      "a wood",
+      "wood",
+      "woody"
+     ],
+     "correctAnswer": "wood"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "furniture",
+      "How",
+      "buy",
+      "much",
+      "you",
+      "did",
+      "the",
+      "flat?",
+      "for",
+      "new"
+     ],
+     "correctOrder": [
+      "How",
+      "much",
+      "furniture",
+      "did",
+      "you",
+      "buy",
+      "for",
+      "the",
+      "new",
+      "flat?"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Waiter, I found two long _____ in my soup. They must be the chef's!",
+     "correctAnswers": [
+      "hairs"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "We walked through the _____, collected some _____ for the fire, and roasted a _____ for dinner.",
+     "wordBank": [
+      "woods",
+      "wood",
+      "chicken",
+      "chickens"
+     ],
+     "correctAnswers": [
+      "woods",
+      "wood",
+      "chicken"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Counting the uncountable",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Counting the uncountable",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "My mama always said life was like a box of chocolates. You never know what you're gonna get. (Forrest Gump, 1994)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The stuff you can't count individually need a measurement to determine their amount. A word's countability depends on how it's used. Liquids are measured in volume. Other goods and units of mass are used.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Nouns for objects and things are usually countable. Nouns for materials and stuff are usually uncountable. There's a viscous feeling to uncountable nouns. They need a container.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the ones that sound natural.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "a piece of furniture",
+       "feedback": "Furniture is uncountable: count the pieces.",
+       "correct": true
+      },
+      {
+       "text": "a furniture",
+       "feedback": "Uncountable: a piece of furniture.",
+       "correct": false
+      },
+      {
+       "text": "two loaves of bread",
+       "feedback": "Bread is counted in loaves.",
+       "correct": true
+      },
+      {
+       "text": "a bar of chocolate",
+       "feedback": "A measure for chocolate.",
+       "correct": true
+      },
+      {
+       "text": "a chess",
+       "feedback": "Chess is a game: a game of chess.",
+       "correct": false
+      },
+      {
+       "text": "two homeworks",
+       "feedback": "Uncountable: two pieces of homework.",
+       "correct": false
+      },
+      {
+       "text": "a glass of water",
+       "feedback": "Liquids need a container.",
+       "correct": true
+      },
+      {
+       "text": "an advice",
+       "feedback": "Uncountable: a piece of advice.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "a bar of chocolate",
+      "a glass of water",
+      "a piece of furniture",
+      "two loaves of bread"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Stuff",
+      "Measure"
+     ],
+     "rows": [
+      {
+       "header": "bread",
+       "blanks": [
+        "a loaf of"
+       ]
+      },
+      {
+       "header": "soap",
+       "blanks": [
+        "a bar of"
+       ]
+      },
+      {
+       "header": "toothpaste",
+       "blanks": [
+        "a tube of"
+       ]
+      },
+      {
+       "header": "milk",
+       "blanks": [
+        "a carton of"
+       ]
+      },
+      {
+       "header": "information",
+       "blanks": [
+        "a piece of"
+       ]
+      },
+      {
+       "header": "chess",
+       "blanks": [
+        "a game of"
+       ]
+      }
+     ],
+     "tokens": [
+      "a loaf of",
+      "a bar of",
+      "a tube of",
+      "a carton of",
+      "a piece of",
+      "a game of"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can you buy ___ on your way home? We've only got enough left for one sandwich.",
+     "options": [
+      "two breads",
+      "a loaf of bread",
+      "a bread",
+      "a slice of bread"
+     ],
+     "correctAnswer": "a loaf of bread"
+    },
+    {
+     "type": "gapFill",
+     "template": "We're out of toothpaste. Can you pick up a _____ at the pharmacy?",
+     "correctAnswers": [
+      "tube"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "For the picnic we packed a _____ of lemonade, a _____ of grapes and a _____ of bread.",
+     "wordBank": [
+      "bottle",
+      "bunch",
+      "loaf",
+      "bar",
+      "tube"
+     ],
+     "correctAnswers": [
+      "bottle",
+      "bunch",
+      "loaf"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compound nouns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Compound nouns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "We are made of star-stuff. We are a way for the universe to know itself. (Carl Sagan, Cosmos)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When two words join side by side, and gain new meanings, the first word describes the second, and the descriptor is stressed when it’s a noun. When the descriptor is an adverb or adjective, the stress on the noun phrase goes to the head noun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Two nouns, side by side take this primary stress to the tail, that is the noun that is said first.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that take the stress.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "bought",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "new",
+       "feedback": "An adjective: it doesn't take the compound's stress.",
+       "correct": false
+      },
+      {
+       "text": "coffee",
+       "feedback": "The first noun of a compound takes the stress.",
+       "correct": true
+      },
+      {
+       "text": "table",
+       "feedback": "The second noun of the compound: unstressed.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "flea",
+       "feedback": "The first noun of a compound takes the stress.",
+       "correct": true
+      },
+      {
+       "text": "market.",
+       "feedback": "The second noun of the compound: unstressed.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "coffee",
+      "flea"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Meaning",
+      "How you say it"
+     ],
+     "rows": [
+      {
+       "header": "a board you write on with chalk",
+       "blanks": [
+        "BLACKboard"
+       ]
+      },
+      {
+       "header": "any board painted black",
+       "blanks": [
+        "black BOARD"
+       ]
+      },
+      {
+       "header": "a glass house for plants",
+       "blanks": [
+        "GREENhouse"
+       ]
+      },
+      {
+       "header": "a house painted green",
+       "blanks": [
+        "green HOUSE"
+       ]
+      },
+      {
+       "header": "someone who teaches English",
+       "blanks": [
+        "ENGLISH teacher"
+       ]
+      },
+      {
+       "header": "a teacher from England",
+       "blanks": [
+        "English TEACHER"
+       ]
+      }
+     ],
+     "tokens": [
+      "BLACKboard",
+      "black BOARD",
+      "GREENhouse",
+      "green HOUSE",
+      "ENGLISH teacher",
+      "English TEACHER"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Photographers used to develop their film in a ___.",
+     "options": [
+      "darkroom",
+      "dark room",
+      "room of dark",
+      "darkened room"
+     ],
+     "correctAnswer": "darkroom"
+    },
+    {
+     "type": "gapFill",
+     "template": "I can't call you back tonight: my battery's dead and I left my phone _____ at work.",
+     "correctAnswers": [
+      "charger"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "At the beach we put on _____ so we wouldn't burn, built a _____ by the water, and bought _____ from a van when it got too hot.",
+     "wordBank": [
+      "sunscreen",
+      "sandcastle",
+      "ice cream",
+      "sunflower",
+      "notebook"
+     ],
+     "correctAnswers": [
+      "sunscreen",
+      "sandcastle",
+      "ice cream"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Noun modifiers",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Noun modifiers",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "All grammars leak. (Edward Sapir, linguist, Language: An Introduction to the Study of Speech)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In compound nouns the first noun stays singular, even with a number. A noun modifier names a type of thing; a phrase with of names what's in it. Long chains are common in news.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the noun modifiers.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "city",
+       "feedback": "It describes the nouns after it.",
+       "correct": true
+      },
+      {
+       "text": "centre",
+       "feedback": "It describes the nouns after it.",
+       "correct": true
+      },
+      {
+       "text": "car",
+       "feedback": "It describes park.",
+       "correct": true
+      },
+      {
+       "text": "park",
+       "feedback": "It describes charges.",
+       "correct": true
+      },
+      {
+       "text": "charges",
+       "feedback": "The head noun: the thing that went up.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "Part of went up.",
+       "correct": false
+      },
+      {
+       "text": "again,",
+       "feedback": "It shows how often.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives a result.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "took",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "ten-minute",
+       "feedback": "A number and a noun describing walk, still singular.",
+       "correct": true
+      },
+      {
+       "text": "walk",
+       "feedback": "The head noun.",
+       "correct": false
+      },
+      {
+       "text": "instead.",
+       "feedback": "It shows a choice.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "car",
+      "centre",
+      "city",
+      "park",
+      "ten-minute"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's only a ___ walk from the station to my house.",
+     "options": [
+      "ten-minutes",
+      "ten minute's",
+      "ten-minute",
+      "ten of minutes"
+     ],
+     "correctAnswer": "ten-minute"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "a coffee cup",
+       "right": "a cup made for coffee"
+      },
+      {
+       "left": "a cup of coffee",
+       "right": "a cup with coffee in it"
+      },
+      {
+       "left": "a wine glass",
+       "right": "a glass made for wine"
+      },
+      {
+       "left": "a glass of wine",
+       "right": "a glass with wine in it"
+      },
+      {
+       "left": "a ten-euro note",
+       "right": "one note worth ten euros"
+      }
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "fell",
+      "stop",
+      "The",
+      "storm.",
+      "bus",
+      "over",
+      "in",
+      "sign",
+      "school",
+      "the"
+     ],
+     "correctOrder": [
+      "The",
+      "school",
+      "bus",
+      "stop",
+      "sign",
+      "fell",
+      "over",
+      "in",
+      "the",
+      "storm."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "We've booked a three-_____ (week) holiday in Portugal.",
+     "correctAnswers": [
+      "week"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stress Patterns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Stress Patterns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "It is a soft 'G,' pronounced 'jif.' End of story. (Steve Wilhite, creator of the GIF, 2013)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Two-syllable nouns are stressed on the first syllable. A few French loan words get stressed on the final syllable, but some speakers pull the stress back to the first anyway.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The 2-syllable rule fall apart at three-syllable nouns. The majority are stressed on the first syllable, but a large minority get stressed in the middle, and quite a few get stressed at the end.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words stressed on the first syllable.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "coffee",
+       "feedback": "COffee",
+       "correct": true
+      },
+      {
+       "text": "hotel",
+       "feedback": "hoTEL: a French loan word.",
+       "correct": false
+      },
+      {
+       "text": "table",
+       "feedback": "TAble",
+       "correct": true
+      },
+      {
+       "text": "police",
+       "feedback": "poLICE: stressed at the end.",
+       "correct": false
+      },
+      {
+       "text": "energy",
+       "feedback": "ENergy",
+       "correct": true
+      },
+      {
+       "text": "banana",
+       "feedback": "baNAna: stressed in the middle.",
+       "correct": false
+      },
+      {
+       "text": "hospital",
+       "feedback": "HOSpital",
+       "correct": true
+      },
+      {
+       "text": "engineer",
+       "feedback": "enginEER: stressed at the end.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "coffee",
+      "energy",
+      "hospital",
+      "table"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Pattern"
+     ],
+     "rows": [
+      {
+       "header": "coffee",
+       "blanks": [
+        "●○"
+       ]
+      },
+      {
+       "header": "hotel",
+       "blanks": [
+        "○●"
+       ]
+      },
+      {
+       "header": "energy",
+       "blanks": [
+        "●○○"
+       ]
+      },
+      {
+       "header": "banana",
+       "blanks": [
+        "○●○"
+       ]
+      },
+      {
+       "header": "afternoon",
+       "blanks": [
+        "○○●"
+       ]
+      },
+      {
+       "header": "company",
+       "blanks": [
+        "●○○"
+       ]
+      }
+     ],
+     "tokens": [
+      "●○",
+      "○●",
+      "●○○",
+      "○●○",
+      "○○●",
+      "●○○"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which two-syllable noun is stressed on the second syllable?",
+     "options": [
+      "table",
+      "towel",
+      "pencil",
+      "police"
+     ],
+     "correctAnswer": "police"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which noun is stressed on its last syllable?",
+     "options": [
+      "energy",
+      "afternoon",
+      "idea",
+      "hospital"
+     ],
+     "correctAnswer": "afternoon"
+    }
+   ]
+  },
+  {
+   "title": "Noun Phrases",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Noun Phrases",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Fortune favors the bold. (Latin proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Standalone nouns can sometimes be a noun phrase, but most of the time determiners are required to give additional information about the noun's novelty, proximity or amount. Noun phrases use prepositions and determiners to convey that information. A noun phrase can use quantifiers, determiners, more quantifiers, adjectives, and relative or prepositional phrases to convey a lot of information in just one unit of the sentence.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "This works as a kind of compression tool, allowing a large story to front-load into position. Noun phrases can also be right-branching, with multiple heavy function words.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the head noun of the subject.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "A determiner.",
+       "correct": false
+      },
+      {
+       "text": "old",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "wooden",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "kitchen",
+       "feedback": "A noun modifier: it describes table.",
+       "correct": false
+      },
+      {
+       "text": "table",
+       "feedback": "The head: everything else describes it.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "It starts the part after the head.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "grandmother's",
+       "feedback": "The owner, after the head.",
+       "correct": false
+      },
+      {
+       "text": "house",
+       "feedback": "Inside the phrase after the head.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "worth",
+       "feedback": "It shows value.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "fortune.",
+       "feedback": "Another noun phrase.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "table"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which noun phrase sounds most natural?",
+     "options": [
+      "a wooden old kitchen table",
+      "an old kitchen wooden table",
+      "a kitchen old wooden table",
+      "an old wooden kitchen table"
+     ],
+     "correctAnswer": "an old wooden kitchen table"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "silver",
+      "both",
+      "She",
+      "grandmother's",
+      "sold",
+      "rings.",
+      "of",
+      "old",
+      "her"
+     ],
+     "correctOrder": [
+      "She",
+      "sold",
+      "both",
+      "of",
+      "her",
+      "grandmother's",
+      "old",
+      "silver",
+      "rings."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Headline: City _____ car park to close for repairs",
+     "correctAnswers": [
+      "centre",
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "one and ones",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "one and ones",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Hear, O Israel: The Lord our God, the Lord is one. (Deuteronomy 6:4, the Shema)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "One and ones replace a countable noun you've already mentioned. Uncountable nouns can't use them.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that replace a noun.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "One",
+       "feedback": "Here it's a number: one of my friends.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "It links one to my friends.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "friends",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "wants",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "new",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "phone,",
+       "feedback": "The noun the others replace.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "cheap",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "ones",
+       "feedback": "It replaces phones.",
+       "correct": true
+      },
+      {
+       "text": "break,",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives a result.",
+       "correct": false
+      },
+      {
+       "text": "she's",
+       "feedback": "She is.",
+       "correct": false
+      },
+      {
+       "text": "buying",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "good",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "one.",
+       "feedback": "It replaces phone.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "one.",
+      "ones"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm not sure what to do. Can you give me ___?",
+     "options": [
+      "a good one",
+      "some advice",
+      "an advice",
+      "advices"
+     ],
+     "correctAnswer": "some advice"
+    },
+    {
+     "type": "gapFill",
+     "template": "These bananas are still green. Do you have any yellow _____?",
+     "correctAnswers": [
+      "ones"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "one",
+      "Which",
+      "small",
+      "want,",
+      "you",
+      "the",
+      "do",
+      "big",
+      "one?",
+      "the",
+      "or",
+      "one"
+     ],
+     "correctOrder": [
+      "Which",
+      "one",
+      "do",
+      "you",
+      "want,",
+      "the",
+      "big",
+      "one",
+      "or",
+      "the",
+      "small",
+      "one?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reflexive pronouns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Reflexive pronouns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Do I contradict myself? Very well then I contradict myself. (Walt Whitman, Song of Myself)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Add -self or -selves to make a reflexive pronoun. Use it when the subject and the object are the same person. It can also add emphasis to who did something.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the reflexive pronouns where the subject and the object are the same.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "fixed",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "bike",
+       "feedback": "The object.",
+       "correct": false
+      },
+      {
+       "text": "myself,",
+       "feedback": "Here it adds emphasis: the object is the bike.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "sister",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "hurt",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "herself,",
+       "feedback": "She hurt herself: subject and object are the same.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "twins",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "taught",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "themselves",
+       "feedback": "They taught themselves: subject and object are the same.",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "feedback": "Part of to swim.",
+       "correct": false
+      },
+      {
+       "text": "swim.",
+       "feedback": "A verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "herself,",
+      "themselves"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Help ___ to some cake, everyone!",
+     "options": [
+      "yourselves",
+      "yourself",
+      "themselves",
+      "you"
+     ],
+     "correctAnswer": "yourselves"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Use"
+     ],
+     "rows": [
+      {
+       "header": "She cut herself on the glass.",
+       "blanks": [
+        "same person"
+       ]
+      },
+      {
+       "header": "I painted the whole flat myself.",
+       "blanks": [
+        "emphasis"
+       ]
+      },
+      {
+       "header": "Did you enjoy yourselves?",
+       "blanks": [
+        "same person"
+       ]
+      },
+      {
+       "header": "The king himself opened the door.",
+       "blanks": [
+        "emphasis"
+       ]
+      }
+     ],
+     "tokens": [
+      "same person",
+      "same person",
+      "emphasis",
+      "emphasis"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Nobody helped them. The children cooked dinner all by _____.",
+     "correctAnswers": [
+      "themselves"
+     ]
+    }
+   ]
+  }
+ ]
+}
