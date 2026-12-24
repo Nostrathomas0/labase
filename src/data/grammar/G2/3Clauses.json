@@ -1,0 +1,1735 @@
+{
+ "id": "en-grammar-g2-clauses",
+ "title": "Clauses",
+ "topic": "Clauses",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Every clause answers two questions: who? and what about them? My brother / works in a bakery. Find the verb, then ask who's doing it. That's your subject.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The subject can be one word or ten: She / sings. The woman who lives upstairs / sings. Same clause, bigger subject.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Commands hide their subject. Sit down! means (You) sit down!",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the subject of each clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "A possessive: part of the subject, but not its head.",
+       "correct": false
+      },
+      {
+       "text": "brother",
+       "feedback": "Who works? My brother.",
+       "correct": true
+      },
+      {
+       "text": "works",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "bakery,",
+       "feedback": "A noun, but not the subject.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "woman",
+       "feedback": "Who sings? The woman who lives upstairs: a long subject.",
+       "correct": true
+      },
+      {
+       "text": "who",
+       "feedback": "It starts the part that describes the woman.",
+       "correct": false
+      },
+      {
+       "text": "lives",
+       "feedback": "A verb inside the subject's own description.",
+       "correct": false
+      },
+      {
+       "text": "upstairs",
+       "feedback": "It shows where she lives.",
+       "correct": false
+      },
+      {
+       "text": "sings",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "every",
+       "feedback": "A quantifier.",
+       "correct": false
+      },
+      {
+       "text": "night.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "brother",
+      "woman"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Every Friday, my grandparents play cards with their neighbours. Who is playing?",
+     "options": [
+      "their neighbours",
+      "Every Friday",
+      "my grandparents",
+      "cards"
+     ],
+     "correctAnswer": "my grandparents"
+    },
+    {
+     "type": "gapFill",
+     "template": "The children are very tired, so _____ are going to bed early.",
+     "correctAnswers": [
+      "they"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "My sister _____ in Berlin. Her two cats _____ the flat, and the neighbour who feeds them _____ very kind.",
+     "wordBank": [
+      "lives",
+      "rule",
+      "is",
+      "live",
+      "are"
+     ],
+     "correctAnswers": [
+      "lives",
+      "rule",
+      "is"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The woman who lives next to my parents ___ a doctor.",
+     "options": [
+      "are",
+      "be",
+      "a",
+      "is"
+     ],
+     "correctAnswer": "is"
+    }
+   ]
+  },
+  {
+   "title": "Subject and Predicate",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Subject and Predicate",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A clause is a subject and a predicate. The subject is who or what. The predicate is everything the subject does, is or has. A second clause can join as a dependent of the first by linking them with a conjunctive adverb. This creates a complex sentence. The first clause is independent. In conditionals the independent clause is the result. In reported speech, the independent clause contains said, told or another speaking verb.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the first word of the predicate.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Part of the subject.",
+       "correct": false
+      },
+      {
+       "text": "old",
+       "feedback": "Part of the subject.",
+       "correct": false
+      },
+      {
+       "text": "man",
+       "feedback": "The head of the subject.",
+       "correct": false
+      },
+      {
+       "text": "with",
+       "feedback": "Still part of the subject: the man with the grey dog.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Part of the subject.",
+       "correct": false
+      },
+      {
+       "text": "grey",
+       "feedback": "Part of the subject.",
+       "correct": false
+      },
+      {
+       "text": "dog",
+       "feedback": "The end of the subject.",
+       "correct": false
+      },
+      {
+       "text": "walks",
+       "feedback": "The predicate starts with the verb: walks along the beach every morning.",
+       "correct": true
+      },
+      {
+       "text": "along",
+       "feedback": "Inside the predicate, but not its first word.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Inside the predicate.",
+       "correct": false
+      },
+      {
+       "text": "beach",
+       "feedback": "Inside the predicate.",
+       "correct": false
+      },
+      {
+       "text": "every",
+       "feedback": "Inside the predicate.",
+       "correct": false
+      },
+      {
+       "text": "morning.",
+       "feedback": "Inside the predicate.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "walks"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My best friend from school has three brothers. Which part is the predicate?",
+     "options": [
+      "My best friend from school",
+      "has three brothers",
+      "three brothers",
+      "best"
+     ],
+     "correctAnswer": "has three brothers"
+    },
+    {
+     "type": "gapFill",
+     "template": "The kids from the house next door _____ football in the street every evening.",
+     "correctAnswers": [
+      "play"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "_____ live in the flat upstairs. _____ is very loud, and _____ never go to bed before two.",
+     "wordBank": [
+      "Two students",
+      "Their music",
+      "they",
+      "There",
+      "He"
+     ],
+     "correctAnswers": [
+      "Two students",
+      "Their music",
+      "they"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one has a subject and a predicate?",
+     "options": [
+      "Every morning before work.",
+      "Running in the park.",
+      "My neighbour runs in the park.",
+      "Park."
+     ],
+     "correctAnswer": "My neighbour runs in the park."
+    }
+   ]
+  },
+  {
+   "title": "And, But & So for Compound sentences",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "And, But & So for Compound sentences",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Two full clauses can sit side by side, joined by a small word. Both still make sense alone.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "I was hungry, so I made a sandwich. She called, but I was asleep. We can walk or we can take the bus.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "When the subject's the same, English drops the second one: I ate the sandwich and (I) went to bed.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that join two full clauses.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "started",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Part of to rain.",
+       "correct": false
+      },
+      {
+       "text": "rain,",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It joins two clauses: a result.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "The subject of the second clause.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "inside,",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two clauses: a contrast.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "kids",
+       "feedback": "Part of the subject.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Here it joins two nouns, not two clauses.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "dog",
+       "feedback": "Part of the subject.",
+       "correct": false
+      },
+      {
+       "text": "stayed",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "garden.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "but",
+      "so"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wanted to see the film, ___ the tickets were sold out.",
+     "options": [
+      "so",
+      "and",
+      "but",
+      "the"
+     ],
+     "correctAnswer": "but"
+    },
+    {
+     "type": "gapFill",
+     "template": "The library was closed, _____ I read at home instead.",
+     "correctAnswers": [
+      "so"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "We can take the train _____ we can drive. The train is faster, _____ it's expensive, _____ I think we should drive.",
+     "wordBank": [
+      "or",
+      "but",
+      "so",
+      "and",
+      "because"
+     ],
+     "correctAnswers": [
+      "or",
+      "but",
+      "so"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence joins two full clauses?",
+     "options": [
+      "I went to the shop and the bank.",
+      "I went to the shop and bought some stamps.",
+      "I went to the shop, and my brother stayed home.",
+      "The shop and the bank."
+     ],
+     "correctAnswer": "I went to the shop, and my brother stayed home."
+    }
+   ]
+  },
+  {
+   "title": "Main and Dependent Clauses",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Main and Dependent Clauses",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A main clause can stand alone. A dependent clause can't: it needs a main clause to hang on. Because it was raining is a sentence that never finishes.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "We stayed in because it was raining.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The dependent clause can come first or second. First, add a comma: Because it was raining, we stayed in. Second, no comma needed.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that start a dependent clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "The subject of the main clause.",
+       "correct": false
+      },
+      {
+       "text": "missed",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "train",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "It starts a clause that can't stand alone.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "taxi",
+       "feedback": "The subject of the dependent clause.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "late,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two main clauses.",
+       "correct": false
+      },
+      {
+       "text": "when",
+       "feedback": "It starts a clause that can't stand alone.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "next",
+       "feedback": "An ordinal.",
+       "correct": false
+      },
+      {
+       "text": "one",
+       "feedback": "It replaces train.",
+       "correct": false
+      },
+      {
+       "text": "came",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "The subject of the main clause.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "seats.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "because",
+      "when"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one can stand alone as a sentence?",
+     "options": [
+      "The shop was closed.",
+      "Because the shop was closed.",
+      "When my phone rang.",
+      "If the."
+     ],
+     "correctAnswer": "The shop was closed."
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ it was my birthday, my friends took me bowling.",
+     "correctAnswers": [
+      "Because",
+      "As",
+      "Since"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "I'll call you _____ I get home. I can't talk now _____ I'm at work, _____ I'll be free after six.",
+     "wordBank": [
+      "when",
+      "because",
+      "but",
+      "so",
+      "although"
+     ],
+     "correctAnswers": [
+      "when",
+      "because",
+      "but"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is punctuated well?",
+     "options": [
+      "Because I was tired. I went to bed early.",
+      "Because, I was tired I went to bed early.",
+      "Because I was tired, I went to bed early.",
+      "Tired because bed early."
+     ],
+     "correctAnswer": "Because I was tired, I went to bed early."
+    }
+   ]
+  },
+  {
+   "title": "When, While, Before, After & Until for Time clauses",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "When, While, Before, After & Until for Time clauses",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Time clauses put two events on a timeline. I'll call you when I get home. Brush your teeth before you go to bed. Wait here until I come back.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "One rule surprises everyone: no will in the time clause, even about the future. When I will get home. The main clause carries the future; the time clause stays in the present. I'll call you when I get home.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Why will disappears here: see Future, The Vanishing Will.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that start a time clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'll",
+       "feedback": "I will: in the main clause.",
+       "correct": false
+      },
+      {
+       "text": "text",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "when",
+       "feedback": "It starts a time clause.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "The subject of the time clause.",
+       "correct": false
+      },
+      {
+       "text": "land,",
+       "feedback": "A verb: present, even about the future.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two main clauses.",
+       "correct": false
+      },
+      {
+       "text": "after",
+       "feedback": "It starts a time clause.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "unpack",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "we'll",
+       "feedback": "We will: in the main clause.",
+       "correct": false
+      },
+      {
+       "text": "look",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "Part of look for.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "café",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "before",
+       "feedback": "It starts a time clause.",
+       "correct": true
+      },
+      {
+       "text": "it",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "gets",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "dark.",
+       "feedback": "An adjective.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "after",
+      "before",
+      "when"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "arrives.",
+      "train",
+      "station",
+      "I'll",
+      "until",
+      "at",
+      "your",
+      "wait",
+      "the"
+     ],
+     "correctOrder": [
+      "I'll",
+      "wait",
+      "at",
+      "the",
+      "station",
+      "until",
+      "your",
+      "train",
+      "arrives."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'll call you when I ___ home tonight.",
+     "options": [
+      "will get",
+      "got",
+      "am getting",
+      "get"
+     ],
+     "correctAnswer": "get"
+    },
+    {
+     "type": "gapFill",
+     "template": "The baby slept _____ we were watching the film.",
+     "correctAnswers": [
+      "while",
+      "when"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "I check the weather _____ I leave the house, so I don't get wet. Then I read on the train _____ I reach my stop.",
+     "wordBank": [
+      "before",
+      "until",
+      "while",
+      "after"
+     ],
+     "correctAnswers": [
+      "before",
+      "until"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Because, So, So … that",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Because, So, So … that",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Because gives the reason: I left because I was bored. So gives the result: I was bored, so I left. Same story, told from the other end.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "So... that adds how much: I was so bored that I left. It was such a long film that I fell asleep. So goes with adjectives; such goes with a noun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "For the full set of linking words, see Linking.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that introduce a result.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Here so says how much: it goes with that.",
+       "correct": false
+      },
+      {
+       "text": "late",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "so ... that: the result of being so late.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "missed",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "start,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives the result: what we did next.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "watched",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "from",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "back",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "It gives a reason, not a result.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "doors",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "closed.",
+       "feedback": "An adjective here.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "so",
+      "that"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Word"
+     ],
+     "rows": [
+      {
+       "header": "I stayed home ___ I was sick.",
+       "blanks": [
+        "because"
+       ]
+      },
+      {
+       "header": "I was sick, ___ I stayed home.",
+       "blanks": [
+        "so"
+       ]
+      },
+      {
+       "header": "I was ___ sick that I stayed home.",
+       "blanks": [
+        "so"
+       ]
+      },
+      {
+       "header": "It was ___ a hot day that we swam in the lake.",
+       "blanks": [
+        "such"
+       ]
+      }
+     ],
+     "tokens": [
+      "so",
+      "because",
+      "such",
+      "so"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It was ___ a boring film that I fell asleep.",
+     "options": [
+      "so",
+      "very",
+      "too",
+      "such"
+     ],
+     "correctAnswer": "such"
+    },
+    {
+     "type": "gapFill",
+     "template": "The music was so loud _____ we couldn't hear each other.",
+     "correctAnswers": [
+      "that",
+      "and",
+      "so",
+      "and so",
+      "thus",
+      "therefore",
+      "consequently",
+      "consequentially"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "It was such cold that we stayed in.",
+      "It was so a cold day that we stayed in.",
+      "It was so cold that we stayed in.",
+      "It was such a cold that we stayed in."
+     ],
+     "correctAnswer": "It was so cold that we stayed in."
+    }
+   ]
+  },
+  {
+   "title": "Contrast",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Contrast",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "These clauses say what you'd expect, then the main clause breaks the expectation. Although it was raining, we went to the beach.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Even though is stronger: Even though she'd seen it ten times, she cried at the ending.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Don't double up. Although it was late, but we stayed. One clause gets the contrast word, not both.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "While can be time or contrast: While I was cooking (time) / While I like cooking, I hate cleaning up (contrast).",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "For although, despite and however side by side, see Linking.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that introduce the contrast.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Even though",
+       "feedback": "It introduces the contrast clause.",
+       "correct": true
+      },
+      {
+       "text": "she's",
+       "feedback": "She is.",
+       "correct": false
+      },
+      {
+       "text": "ninety,",
+       "feedback": "A number.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "grandmother",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "still",
+       "feedback": "It stresses the surprise, but the contrast starts with even though.",
+       "correct": false
+      },
+      {
+       "text": "swims",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "every",
+       "feedback": "A quantifier.",
+       "correct": false
+      },
+      {
+       "text": "morning.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Even though"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Although it was raining,",
+       "right": "we went to the beach."
+      },
+      {
+       "left": "Even though she'd seen it ten times,",
+       "right": "she cried at the ending."
+      },
+      {
+       "left": "While I like cooking,",
+       "right": "I hate cleaning up."
+      },
+      {
+       "left": "Although he's rich,",
+       "right": "he lives in a tiny flat."
+      },
+      {
+       "left": "Even though I set two alarms,",
+       "right": "I overslept."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "Although it was late, but we stayed.",
+      "Despite it was late, we stayed.",
+      "Although it was late, we stayed.",
+      "Even it was late, we stayed."
+     ],
+     "correctAnswer": "Although it was late, we stayed."
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ I'd studied all night, I failed the test.",
+     "correctAnswers": [
+      "Although",
+      "Even though",
+      "Though"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In which sentence is while about contrast, not time?",
+     "options": [
+      "While I was sleeping, someone called.",
+      "I read while I wait for the train.",
+      "While we were driving, it got dark.",
+      "While my brother loves dogs, I prefer cats."
+     ],
+     "correctAnswer": "While my brother loves dogs, I prefer cats."
+    }
+   ]
+  },
+  {
+   "title": "Clauses acting as nouns",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Clauses acting as nouns",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A whole clause can do a noun's job. I know that you're right. I don't know what she said. I wonder whether it's true.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The clause is the object, just like I know the answer. It can be the subject too: What she said surprised me.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "In speech, that often disappears: I think (that) you're right.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Questions inside these clauses lose their question order: I don't know what did she say. I don't know what she said.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that start a clause doing a noun's job.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "man",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "It starts a clause that describes the man, like an adjective, not a noun.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "met",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "yesterday",
+       "feedback": "A time adverb.",
+       "correct": false
+      },
+      {
+       "text": "knows",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "where",
+       "feedback": "It starts a full clause, where she lives, that is the object of knows.",
+       "correct": true
+      },
+      {
+       "text": "she",
+       "feedback": "The subject of the noun clause.",
+       "correct": false
+      },
+      {
+       "text": "lives,",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two main clauses.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "doesn't",
+       "feedback": "An auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "know",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "whether",
+       "feedback": "It starts a full clause, whether she's home, that is the object of know.",
+       "correct": true
+      },
+      {
+       "text": "she's",
+       "feedback": "She is.",
+       "correct": false
+      },
+      {
+       "text": "home.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "where",
+      "whether"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "station",
+      "where",
+      "know",
+      "is?",
+      "the",
+      "Do",
+      "you"
+     ],
+     "correctOrder": [
+      "Do",
+      "you",
+      "know",
+      "where",
+      "the",
+      "station",
+      "is?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I don't know what ___.",
+     "options": [
+      "did she say",
+      "said she",
+      "does she say",
+      "she said"
+     ],
+     "correctAnswer": "she said"
+    },
+    {
+     "type": "gapFill",
+     "template": "I can't remember _____ I put my keys. They're not in my bag.",
+     "correctAnswers": [
+      "where"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses a whole clause as its subject?",
+     "options": [
+      "She said something surprising.",
+      "What she said surprised me.",
+      "I know what she said.",
+      "She surprised me with what she said."
+     ],
+     "correctAnswer": "What she said surprised me."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: the vanishing subject",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: the vanishing subject",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Casual English drops subjects that grammar says are required: Hope you're well. Sounds good. Can't complain. Told you so. The subject is obvious, so it goes.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Students see it everywhere in messages and almost never in books. It only works at the start of a sentence, and only when the subject is I, it or a clear you.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the messages where the missing subject is clear.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Hope you're well.",
+       "feedback": "I hope.",
+       "correct": true
+      },
+      {
+       "text": "Sounds good.",
+       "feedback": "It sounds good.",
+       "correct": true
+      },
+      {
+       "text": "Can't complain.",
+       "feedback": "I can't complain.",
+       "correct": true
+      },
+      {
+       "text": "Told you so.",
+       "feedback": "I told you so.",
+       "correct": true
+      },
+      {
+       "text": "Is coming tomorrow.",
+       "feedback": "Who? He, she, they: the subject isn't clear.",
+       "correct": false
+      },
+      {
+       "text": "My brother says is late.",
+       "feedback": "Subjects only drop at the start of a sentence.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Can't complain.",
+      "Hope you're well.",
+      "Sounds good.",
+      "Told you so."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where can casual English drop the subject?",
+     "options": [
+      "anywhere, if the verb is clear",
+      "only in questions",
+      "only in formal writing",
+      "at the start of a sentence, when it's clearly I, it or you"
+     ],
+     "correctAnswer": "at the start of a sentence, when it's clearly I, it or you"
+    },
+    {
+     "type": "gapFill",
+     "template": "Text: _____ you tomorrow at the station!",
+     "correctAnswers": [
+      "See"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which text message is natural?",
+     "options": [
+      "Late running, sorry!",
+      "Running late, sorry!",
+      "Am running late, sorry!",
+      "Is running late, sorry!"
+     ],
+     "correctAnswer": "Running late, sorry!"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Hope you're well.",
+       "right": "I"
+      },
+      {
+       "left": "Sounds great.",
+       "right": "It"
+      },
+      {
+       "left": "Want a coffee?",
+       "right": "Do you"
+      },
+      {
+       "left": "Coming tonight?",
+       "right": "Are you"
+      },
+      {
+       "left": "Been there before.",
+       "right": "I've"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: finite and non-finite clauses",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: finite and non-finite clauses",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A finite clause has a verb that shows tense: She left. A non-finite clause has a verb that doesn't: to leave, leaving, left.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "I want to leave. Leaving the room, she turned off the light. Left alone, the dog howled.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Non-finite clauses borrow their subject and their time from the main clause. That's how a dangling clause goes wrong: Walking home, the rain started gives the rain legs.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Every topic in this book happens inside clauses. Tense, aspect, voice and mood are all decisions made about the verb of a clause.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the non-finite verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Leaving",
+       "feedback": "No tense: it borrows its time from the main clause.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "room,",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "turned",
+       "feedback": "Finite: it shows past tense.",
+       "correct": false
+      },
+      {
+       "text": "off",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "light",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "wanted",
+       "feedback": "Finite: it shows past tense.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Part of to save. Choose the verb.",
+       "correct": false
+      },
+      {
+       "text": "save",
+       "feedback": "to + root: no tense.",
+       "correct": true
+      },
+      {
+       "text": "energy.",
+       "feedback": "Not a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Leaving",
+      "save"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "Finite or non-finite"
+     ],
+     "rows": [
+      {
+       "header": "She left.",
+       "blanks": [
+        "finite"
+       ]
+      },
+      {
+       "header": "to leave",
+       "blanks": [
+        "non-finite"
+       ]
+      },
+      {
+       "header": "leaving",
+       "blanks": [
+        "non-finite"
+       ]
+      },
+      {
+       "header": "He leaves.",
+       "blanks": [
+        "finite"
+       ]
+      },
+      {
+       "header": "left alone",
+       "blanks": [
+        "non-finite"
+       ]
+      },
+      {
+       "header": "They will leave.",
+       "blanks": [
+        "finite"
+       ]
+      }
+     ],
+     "tokens": [
+      "non-finite",
+      "finite",
+      "non-finite",
+      "finite",
+      "finite",
+      "non-finite"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ alone in the house, the dog howled all night.",
+     "correctAnswers": [
+      "Left"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence gives the wrong thing legs?",
+     "options": [
+      "Walking home, I saw the rain start.",
+      "While I was walking home, the rain started.",
+      "Walking home, the rain started.",
+      "The rain started as I walked home."
+     ],
+     "correctAnswer": "Walking home, the rain started."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In I want to leave, what is to leave?",
+     "options": [
+      "a non-finite clause",
+      "a finite clause",
+      "a noun",
+      "an adverb"
+     ],
+     "correctAnswer": "a non-finite clause"
+    }
+   ]
+  }
+ ]
+}

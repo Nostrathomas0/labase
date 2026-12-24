@@ -1,0 +1,1868 @@
+{
+ "id": "en-grammar-g2-auxiliaries",
+ "title": "Auxiliaries",
+ "topic": "Auxiliaries",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "An auxiliary verb helps the main verb follow grammar rules by taking forms and places that the main verb cannot. Negative sentences, questions, aspects and moods all need auxiliaries.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "There are three primary verbs that act as auxiliaries, be, do and have. These auxiliaries must conjugate and agree with the subject and tense. There are a dozen or so more modal verbs that act as auxiliaries whenever they can. Most auxiliaries can take negative forms with -n’t. Except for simple, all the verb constructions require one or more auxiliary verbs.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the auxiliary verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "cousin",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "doesn't",
+       "feedback": "do + not: the auxiliary makes the negative.",
+       "correct": true
+      },
+      {
+       "text": "drive",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "yet,",
+       "feedback": "It shows time.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "have helps the main verb passed.",
+       "correct": true
+      },
+      {
+       "text": "passed",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "his",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "test,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "now",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "be helps the main verb saving.",
+       "correct": true
+      },
+      {
+       "text": "saving",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "It shows what for.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "car.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "doesn't",
+      "has",
+      "is"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "He doesn't like football.",
+      "He not likes football.",
+      "He doesn't likes football.",
+      "Football he likes not."
+     ],
+     "correctAnswer": "He doesn't like football."
+    },
+    {
+     "type": "gapFill",
+     "template": "Tom _____ not at school today. He's sick.",
+     "correctAnswers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ you like coffee?",
+     "options": [
+      "Are",
+      "Does",
+      "Do",
+      "Like"
+     ],
+     "correctAnswer": "Do"
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: _____ you finished your homework? B: Not yet. I _____ still working on it, and my sister _____ helping me.",
+     "wordBank": [
+      "Have",
+      "am",
+      "is",
+      "Do",
+      "are"
+     ],
+     "correctAnswers": [
+      "Have",
+      "am",
+      "is"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "do in questions and negatives",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "do in questions and negatives",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Questions require an auxiliary before the subject. If there is no available auxiliary form, then do appears. Negative sentences strictly require the word not to follow an auxiliary verb. It cannot follow the main verb so in simple sentences, the verb do appears with contracts with not to form don’t.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "In question and negative sentences, the verb do takes grammatical tenses and conjugations that go on the main verb in positive. This leaves the main verb as a bare root.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the auxiliary that makes the question.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Where",
+       "feedback": "The question word, but not an auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "does",
+       "feedback": "do comes in to make the question, and takes the -s.",
+       "correct": true
+      },
+      {
+       "text": "your",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "sister",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "keep",
+       "feedback": "The main verb: a bare root, no -s.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "bike",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "night?",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "does"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where ___ your parents live?",
+     "options": [
+      "does",
+      "are",
+      "lives",
+      "do"
+     ],
+     "correctAnswer": "do"
+    },
+    {
+     "type": "gapFill",
+     "template": "My brother _____ play any instruments, but he goes to concerts every month.",
+     "correctAnswers": [
+      "doesn't",
+      "does not"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: _____ your band practice on Fridays? B: No, we _____. We practice on Mondays. And last week our drummer _____ come at all.",
+     "wordBank": [
+      "Does",
+      "don't",
+      "didn't",
+      "Do",
+      "doesn't"
+     ],
+     "correctAnswers": [
+      "Does",
+      "don't",
+      "didn't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Did she went to the concert?",
+      "Did she go to the concert?",
+      "Does she went to the concert?",
+      "She go concert did?"
+     ],
+     "correctAnswer": "Did she go to the concert?"
+    }
+   ]
+  },
+  {
+   "title": "do twice: What do you do?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "do twice: What do you do?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Do works two jobs. As an auxiliary it carries the tense and the question; as a main verb it means perform or act. Nothing stops it doing both in one sentence: What do you do? I don't do mornings.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The first do is the operator. The second is the action. Take the first away and the question falls apart: What you do?",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the do that is the action, the main verb.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "What",
+       "feedback": "The question word.",
+       "correct": false
+      },
+      {
+       "text": "do",
+       "feedback": "The auxiliary: it makes the question.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "do",
+       "feedback": "The action: what you perform.",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "Saturdays?",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "don't",
+       "feedback": "The auxiliary with not.",
+       "correct": false
+      },
+      {
+       "text": "do",
+       "feedback": "The action.",
+       "correct": true
+      },
+      {
+       "text": "much,",
+       "feedback": "A quantifier.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "sister",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "does",
+       "feedback": "The main verb here: she does karate.",
+       "correct": true
+      },
+      {
+       "text": "karate.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "do",
+      "does"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: What does your mum do? B: She ___ a nurse.",
+     "options": [
+      "does",
+      "do",
+      "is",
+      "nurse"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "gapFill",
+     "template": "A: What did you _____ last weekend? B: Nothing much. I stayed home and read.",
+     "correctAnswers": [
+      "do"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: _____ your brother _____ any sport? B: Yes, he _____ judo twice a week, but he _____ like running.",
+     "wordBank": [
+      "Does",
+      "do",
+      "does",
+      "doesn't",
+      "makes",
+      "Do"
+     ],
+     "correctAnswers": [
+      "Does",
+      "do",
+      "does",
+      "doesn't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "What you do?",
+      "What do you?",
+      "Do what you?",
+      "What do you do?"
+     ],
+     "correctAnswer": "What do you do?"
+    }
+   ]
+  },
+  {
+   "title": "Short answers and echoes",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Short answers and echoes",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Answers to closed questions can just be yes or no, but formal answers often includes the subject and auxiliary as well. The auxiliary conjugates to the subject, carries the tense and can take the negative form. These short answers do not repeat the main verb. They’re in the statement order (subject + auxiliary) and falling intonation of an answer.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "An echo response is similar but uses the rising intonation and order (auxiliary + subject) of a question. It’s mainly used to continue the conversation without really saying anything.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the natural answers to: Are you tired?",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Yes, I am.",
+       "feedback": "Subject + the same auxiliary.",
+       "correct": true
+      },
+      {
+       "text": "Yes, I'm.",
+       "feedback": "No short form at the end of a short answer.",
+       "correct": false
+      },
+      {
+       "text": "No, I'm not.",
+       "feedback": "The negative goes on the auxiliary.",
+       "correct": true
+      },
+      {
+       "text": "Yes, I do.",
+       "feedback": "The question used be, so the answer does too.",
+       "correct": false
+      },
+      {
+       "text": "No, I amn't.",
+       "feedback": "There's no amn't: I'm not.",
+       "correct": false
+      },
+      {
+       "text": "Yes.",
+       "feedback": "Just yes is fine too.",
+       "correct": true
+      },
+      {
+       "text": "Yes, I tired.",
+       "feedback": "The auxiliary is missing.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "No, I'm not.",
+      "Yes, I am.",
+      "Yes."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Did your parents enjoy the trip? B: Yes, they ___.",
+     "options": [
+      "enjoyed",
+      "do",
+      "trip",
+      "did"
+     ],
+     "correctAnswer": "did"
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Can your daughter swim? B: Yes, she _____.",
+     "correctAnswers": [
+      "can"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: My brother is moving to Canada. B: _____ he? When? A: Next month, and he doesn't speak French. B: _____ he? That's brave!",
+     "wordBank": [
+      "Is",
+      "Doesn't",
+      "Does",
+      "Isn't",
+      "Has"
+     ],
+     "correctAnswers": [
+      "Is",
+      "Doesn't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: I didn't sleep at all last night. B: ___ That's terrible!",
+     "options": [
+      "Did you?",
+      "Don't you?",
+      "Didn't you?",
+      "Slept you?"
+     ],
+     "correctAnswer": "Didn't you?"
+    }
+   ]
+  },
+  {
+   "title": "So do I, neither do I",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "So do I, neither do I",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To agree without repeating the whole sentence, use so or neither + operator + subject: \"I love jazz.\" \"So do I.\" \"I can't swim.\" \"Neither can I.\"",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The operator matches the original: I've been there > So have I. I was tired > So was I. In speech, Me too and Me neither do the same job.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the natural replies to: I can't whistle.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Neither can I.",
+       "feedback": "neither + the same operator + subject.",
+       "correct": true
+      },
+      {
+       "text": "So can I.",
+       "feedback": "so agrees with a positive; this one is negative.",
+       "correct": false
+      },
+      {
+       "text": "Me neither.",
+       "feedback": "The everyday way to say it.",
+       "correct": true
+      },
+      {
+       "text": "Neither do I.",
+       "feedback": "The operator has to match the original: can.",
+       "correct": false
+      },
+      {
+       "text": "I can't either.",
+       "feedback": "Another natural way to agree.",
+       "correct": true
+      },
+      {
+       "text": "Neither I can.",
+       "feedback": "The operator goes before the subject.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I can't either.",
+      "Me neither.",
+      "Neither can I."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I love jazz.",
+       "right": "So do I."
+      },
+      {
+       "left": "I was tired.",
+       "right": "So was I."
+      },
+      {
+       "left": "I can't drive.",
+       "right": "Neither can I."
+      },
+      {
+       "left": "I've been to Rome.",
+       "right": "So have I."
+      },
+      {
+       "left": "I didn't see it.",
+       "right": "Neither did I."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: I'm not hungry yet. B: ___",
+     "options": [
+      "So am I.",
+      "Neither do I.",
+      "Neither am I.",
+      "Me too."
+     ],
+     "correctAnswer": "Neither am I."
+    },
+    {
+     "type": "gapFill",
+     "template": "A: I've never been on a plane. B: Neither _____ I. Let's fly somewhere this summer!",
+     "correctAnswers": [
+      "have"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I think so, I hope not",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "I think so, I hope not",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "So and not can stand in for a whole clause after verbs of thinking: \"Is it raining?\" \"I think so.\" \"I hope not.\" I'm afraid so gives bad news politely.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "With think, the negative usually moves to the verb: I don't think so is more natural than I think not.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that stands in for a whole clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Is",
+       "feedback": "The auxiliary that makes the question.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "bank",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "open",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "today?",
+       "feedback": "A time adverb.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "I am.",
+       "correct": false
+      },
+      {
+       "text": "afraid",
+       "feedback": "It makes the bad news polite.",
+       "correct": false
+      },
+      {
+       "text": "not.",
+       "feedback": "It stands in for: the bank isn't open.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "not."
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "so,",
+      "don't",
+      "check.",
+      "but",
+      "I",
+      "think",
+      "I'll"
+     ],
+     "correctOrder": [
+      "I",
+      "don't",
+      "think",
+      "so,",
+      "but",
+      "I'll",
+      "check."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Will it rain on the wedding day? B: I hope ___.",
+     "options": [
+      "so",
+      "not",
+      "no",
+      "don't"
+     ],
+     "correctAnswer": "not"
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Is your sister coming to the party? B: I think _____. She said she'd try.",
+     "correctAnswers": [
+      "so",
+      "not"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is the new museum any good? B: ___",
+     "options": [
+      "I think not.",
+      "I don't think.",
+      "I not think so.",
+      "I don't think so."
+     ],
+     "correctAnswer": "I don't think so."
+    }
+   ]
+  },
+  {
+   "title": "be and have as helpers",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "be and have as helpers",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Using an auxiliary before the main verb creates a construction that adds voices and aspects. The auxiliary tells the next verb its form. Be + V-ing creates the continuous aspect. Be + V3 creates the passive voice. Have + V3 creates the perfect aspect. Have + obj + V3 creates the causative voice.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Be is also the head of other half-modal constructions like be going to and be supposed to. Have is the head of some moods expressing obligation like have to, and have got to.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the helping verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "house",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "be + V3: the passive.",
+       "correct": true
+      },
+      {
+       "text": "painted",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "last",
+       "feedback": "Part of last year.",
+       "correct": false
+      },
+      {
+       "text": "year,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "now",
+       "feedback": "A time adverb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "parents",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "be + -ing: the continuous.",
+       "correct": true
+      },
+      {
+       "text": "selling",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "It gives a reason.",
+       "correct": false
+      },
+      {
+       "text": "they",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "have + V3: the perfect.",
+       "correct": true
+      },
+      {
+       "text": "bought",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "flat.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "are",
+      "have",
+      "was"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Helper",
+      "What it builds"
+     ],
+     "rows": [
+      {
+       "header": "She is reading.",
+       "blanks": [
+        "is",
+        "continuous"
+       ]
+      },
+      {
+       "header": "The bridge was built in 1900.",
+       "blanks": [
+        "was",
+        "passive"
+       ]
+      },
+      {
+       "header": "They have finished.",
+       "blanks": [
+        "have",
+        "perfect"
+       ]
+      },
+      {
+       "header": "I had my hair cut.",
+       "blanks": [
+        "had",
+        "causative"
+       ]
+      }
+     ],
+     "tokens": [
+      "continuous",
+      "is",
+      "have",
+      "had",
+      "perfect",
+      "was",
+      "passive",
+      "causative"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses have as a helper, not a main verb?",
+     "options": [
+      "I have two sisters.",
+      "We have lunch at one.",
+      "She has lost her keys.",
+      "They have a party every Friday."
+     ],
+     "correctAnswer": "She has lost her keys."
+    },
+    {
+     "type": "gapFill",
+     "template": "The new hospital _____ opened by the mayor last week.",
+     "correctAnswers": [
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I ___ my car repaired yesterday. It cost a fortune.",
+     "options": [
+      "was",
+      "have",
+      "did",
+      "had"
+     ],
+     "correctAnswer": "had"
+    }
+   ]
+  },
+  {
+   "title": "Question tags",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Question tags",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Add a confirming question at the end of a statement by with the negated auxiliary, plus the subject in a rising tone. A negative statement usually has a positive tag and visa versa.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "In simple tenses that don’t use auxiliary verbs, do supports the structure. In past tense, do is V2 and becomes did or didn’t.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the tags that match their statements.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She can drive, can't she?",
+       "feedback": "The tag uses the same auxiliary: can.",
+       "correct": true
+      },
+      {
+       "text": "Nobody called, did they?",
+       "feedback": "Nobody makes it negative, so the tag is positive, with they.",
+       "correct": true
+      },
+      {
+       "text": "He never smiles, doesn't he?",
+       "feedback": "Never makes the statement negative, so the tag is positive: does he?",
+       "correct": false
+      },
+      {
+       "text": "Everyone's here, isn't it?",
+       "feedback": "Everyone takes they in the tag: aren't they?",
+       "correct": false
+      },
+      {
+       "text": "I'm late, aren't I?",
+       "feedback": "The everyday tag for I'm.",
+       "correct": true
+      },
+      {
+       "text": "There's a problem, isn't there?",
+       "feedback": "There is the subject of the tag too.",
+       "correct": true
+      },
+      {
+       "text": "You live here, aren't you?",
+       "feedback": "No auxiliary in the statement, so do steps in: don't you?",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I'm late, aren't I?",
+      "Nobody called, did they?",
+      "She can drive, can't she?",
+      "There's a problem, isn't there?"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "She lives in Rome,",
+       "right": "doesn't she?"
+      },
+      {
+       "left": "They aren't ready,",
+       "right": "are they?"
+      },
+      {
+       "left": "You can swim,",
+       "right": "can't you?"
+      },
+      {
+       "left": "He didn't call,",
+       "right": "did he?"
+      },
+      {
+       "left": "We were late,",
+       "right": "weren't we?"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Your brother plays the drums, ___",
+     "options": [
+      "isn't he?",
+      "don't he?",
+      "doesn't he?",
+      "does he?"
+     ],
+     "correctAnswer": "doesn't he?"
+    },
+    {
+     "type": "gapFill",
+     "template": "It didn't rain much yesterday, _____ it?",
+     "correctAnswers": [
+      "did"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm on the list, ___",
+     "options": [
+      "aren't I?",
+      "am I?",
+      "don't I?",
+      "isn't I?"
+     ],
+     "correctAnswer": "aren't I?"
+    }
+   ]
+  },
+  {
+   "title": "'s: is or has?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "'s: is or has?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The little 's hides two different auxiliaries. He's going is he is going. He's gone is he has gone. The ending on the next verb tells you which: -ing follows is, a V3 follows has.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "With no verb after it, look at what follows: She's tired (is), She's got a car (has). And then there's possession: Tom's car. Three jobs, one letter.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where 's means has.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She's gone home.",
+       "feedback": "gone is a V3: she has gone.",
+       "correct": true
+      },
+      {
+       "text": "She's going home.",
+       "feedback": "-ing follows is: she is going.",
+       "correct": false
+      },
+      {
+       "text": "He's got a new bike.",
+       "feedback": "He has got.",
+       "correct": true
+      },
+      {
+       "text": "He's tired.",
+       "feedback": "An adjective follows: he is tired.",
+       "correct": false
+      },
+      {
+       "text": "It's been raining.",
+       "feedback": "been is a V3: it has been.",
+       "correct": true
+      },
+      {
+       "text": "It's broken.",
+       "feedback": "broken describes it here: it is broken.",
+       "correct": false
+      },
+      {
+       "text": "Tom's car is red.",
+       "feedback": "Possession, not a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "He's got a new bike.",
+      "It's been raining.",
+      "She's gone home."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "'s means"
+     ],
+     "rows": [
+      {
+       "header": "She's working.",
+       "blanks": [
+        "is"
+       ]
+      },
+      {
+       "header": "She's worked here for years.",
+       "blanks": [
+        "has"
+       ]
+      },
+      {
+       "header": "The dog's barking.",
+       "blanks": [
+        "is"
+       ]
+      },
+      {
+       "header": "The dog's bowl is empty.",
+       "blanks": [
+        "possession"
+       ]
+      },
+      {
+       "header": "He's got two brothers.",
+       "blanks": [
+        "has"
+       ]
+      },
+      {
+       "header": "It's freezing.",
+       "blanks": [
+        "is"
+       ]
+      }
+     ],
+     "tokens": [
+      "possession",
+      "is",
+      "is",
+      "is",
+      "has",
+      "has"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one means he has?",
+     "options": [
+      "He's driving.",
+      "He's a driver.",
+      "He's driven here before.",
+      "His dad's car."
+     ],
+     "correctAnswer": "He's driven here before."
+    },
+    {
+     "type": "gapFill",
+     "template": "She's _____ to Japan twice, and she's going again in May.",
+     "correctAnswers": [
+      "been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My sister's ___ a new job, so she's moving to Oslo.",
+     "options": [
+      "got",
+      "gets",
+      "get",
+      "have"
+     ],
+     "correctAnswer": "got"
+    }
+   ]
+  },
+  {
+   "title": "Emphatic do",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Emphatic do",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Do can appear to support emphasis in positive, simple sentences. Emphasis has a strong, meaningful effect in English, often contradiction a meaning implied by another word in the sentence. When someone says that someone didn’t do something, it can be emphasized that the thing did actually happen. Again, this strips the root of its tense and personal conjugation.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that adds emphasis.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "say",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "never",
+       "feedback": "It's the claim did argues against.",
+       "correct": false
+      },
+      {
+       "text": "help,",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "did",
+       "feedback": "Emphatic do: it insists it really happened.",
+       "correct": true
+      },
+      {
+       "text": "wash",
+       "feedback": "The root form: did carries the past.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "dishes",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      },
+      {
+       "text": "yesterday!",
+       "feedback": "Not the emphasis.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "did"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: You never told me about the party! B: I _____ tell you! I told you last Monday.",
+     "correctAnswers": [
+      "did"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "like",
+      "I",
+      "haircut.",
+      "do",
+      "new",
+      "your"
+     ],
+     "correctOrder": [
+      "I",
+      "do",
+      "like",
+      "your",
+      "new",
+      "haircut."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: You don't like my music. B: That's not true, I ___ like it!",
+     "options": [
+      "am",
+      "does",
+      "do",
+      "did"
+     ],
+     "correctAnswer": "do"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: You didn't call me! B: I ___ call you! Check your phone.",
+     "options": [
+      "do",
+      "called",
+      "did called",
+      "did"
+     ],
+     "correctAnswer": "did"
+    }
+   ]
+  },
+  {
+   "title": "Negative Questions",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Negative Questions",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Put the negative on the auxiliary and the question changes direction: Don't you like it? You're not asking; you're expecting a yes, and you're a little surprised.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The answer follows the facts, not the question. If you like it: Yes, I do. If you don't: No, I don't. Yes, I don't is never right, however the question is built.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the auxiliaries that carry the negative.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Didn't",
+       "feedback": "The auxiliary with not, moved in front of the subject.",
+       "correct": true
+      },
+      {
+       "text": "you",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "hear",
+       "feedback": "The main verb: a root.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "doorbell,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "or",
+       "feedback": "It joins two questions.",
+       "correct": false
+      },
+      {
+       "text": "weren't",
+       "feedback": "be with not, moved in front of the subject.",
+       "correct": true
+      },
+      {
+       "text": "you",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "home?",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Didn't",
+      "weren't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Haven't you finished yet? B: ___ I need ten more minutes.",
+     "options": [
+      "Yes, I haven't.",
+      "Yes, I have.",
+      "No, I haven't.",
+      "No, I have."
+     ],
+     "correctAnswer": "No, I haven't."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question expects the answer yes?",
+     "options": [
+      "Isn't it a lovely day?",
+      "Is it a lovely day?",
+      "Do you think it's lovely?",
+      "Why is it lovely?"
+     ],
+     "correctAnswer": "Isn't it a lovely day?"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Didn't you see the email?",
+       "right": "Yes, I did, but I forgot to reply."
+      },
+      {
+       "left": "Isn't she coming?",
+       "right": "No, she's sick."
+      },
+      {
+       "left": "Aren't you cold?",
+       "right": "No, I'm fine."
+      },
+      {
+       "left": "Can't you swim?",
+       "right": "Yes, I can, but not very well."
+      },
+      {
+       "left": "Haven't we met before?",
+       "right": "Yes, at Tom's party."
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Aren't you coming to the gym? B: _____, I'm too tired tonight.",
+     "correctAnswers": [
+      "No"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Operator",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "The Operator",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The operator is the verb that fills the first position in a verb chain and has the task of carrying the tense, polarity and personal conjugation. It’s a necessary position in all sentence constructions aside from positive, simple statements. Whether the verb chain has one auxiliary or a chain of four, the operator is the first one, that jumps before the sentence in a question, and takes the negative form in a sentence.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "There are four tests a verb must pass to be considered an operator making the acronym NICE. Negation: it needs to stay grammatical and accept the word not after it. Inversion: it needs to jump in front of the subject in questions. Code: it needs to stand alone to represent the entire verb form as an echo or tag question. Emphasis: it needs to allow emphatic stress.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the operator.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not part of the verb chain.",
+       "correct": false
+      },
+      {
+       "text": "sister",
+       "feedback": "Not part of the verb chain.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "The first verb in the chain: it carries tense and takes not.",
+       "correct": true
+      },
+      {
+       "text": "been",
+       "feedback": "The second auxiliary: the operator is the first.",
+       "correct": false
+      },
+      {
+       "text": "living",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not part of the verb chain.",
+       "correct": false
+      },
+      {
+       "text": "Oslo",
+       "feedback": "Not part of the verb chain.",
+       "correct": false
+      },
+      {
+       "text": "since",
+       "feedback": "Not part of the verb chain.",
+       "correct": false
+      },
+      {
+       "text": "2020.",
+       "feedback": "Not part of the verb chain.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "has"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb can't be an operator on its own?",
+     "options": [
+      "can",
+      "like",
+      "is",
+      "has"
+     ],
+     "correctAnswer": "like"
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Will you be staying long? B: No, I _____. Just one night.",
+     "correctAnswers": [
+      "won't",
+      "will not"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "They might have been sleeping. Which word is the operator?",
+     "options": [
+      "have",
+      "been",
+      "sleeping",
+      "might"
+     ],
+     "correctAnswer": "might"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Test",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "Negation",
+       "blanks": [
+        "She hasn't finished."
+       ]
+      },
+      {
+       "header": "Inversion",
+       "blanks": [
+        "Has she finished?"
+       ]
+      },
+      {
+       "header": "Code",
+       "blanks": [
+        "Yes, she has."
+       ]
+      },
+      {
+       "header": "Emphasis",
+       "blanks": [
+        "She HAS finished!"
+       ]
+      }
+     ],
+     "tokens": [
+      "Has she finished?",
+      "She hasn't finished.",
+      "Yes, she has.",
+      "She HAS finished!"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Honorary Operators",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Honorary Operators",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The NICE’s doors open to our modals and all forms of our primary auxiliaries but they also swing open to quite a few other verbs from time to time. You needn’t use a dummy operator in this simple sentences. Had better and would rather both pass the NICE test. To invert, they split the subject in and keeping the operator fronted.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Some verbs used to have negative forms but can no longer can’t pass the Negative or Inversion parts of the NICE test, but they used to. Dare we go on? Suffice to say that only the strongest operators can front and negate.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the natural sentences.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You needn't come early.",
+       "feedback": "needn't works as an operator.",
+       "correct": true
+      },
+      {
+       "text": "You'd better not be late.",
+       "feedback": "had better takes the root.",
+       "correct": true
+      },
+      {
+       "text": "You'd better to go.",
+       "feedback": "had better takes the root: you'd better go.",
+       "correct": false
+      },
+      {
+       "text": "I'd rather not say.",
+       "feedback": "would rather takes the root.",
+       "correct": true
+      },
+      {
+       "text": "I'd rather to stay.",
+       "feedback": "would rather takes the root: I'd rather stay.",
+       "correct": false
+      },
+      {
+       "text": "Dare I ask?",
+       "feedback": "dare can invert like an operator.",
+       "correct": true
+      },
+      {
+       "text": "You needn't to worry.",
+       "feedback": "needn't takes the root: you needn't worry.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Dare I ask?",
+      "I'd rather not say.",
+      "You needn't come early.",
+      "You'd better not be late."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "That tooth looks bad. You ___ see a dentist.",
+     "options": [
+      "'d rather",
+      "needn't",
+      "'d better",
+      "dare"
+     ],
+     "correctAnswer": "'d better"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ rather walk than take a crowded bus.",
+     "correctAnswers": [
+      "would",
+      "'d"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "talk",
+      "not",
+      "rather",
+      "I'd",
+      "about",
+      "it."
+     ],
+     "correctOrder": [
+      "I'd",
+      "rather",
+      "not",
+      "talk",
+      "about",
+      "it."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question sounds natural today?",
+     "options": [
+      "Used you to live here?",
+      "Use you to live here?",
+      "Were you used to live here?",
+      "Did you use to live here?"
+     ],
+     "correctAnswer": "Did you use to live here?"
+    }
+   ]
+  }
+ ]
+}

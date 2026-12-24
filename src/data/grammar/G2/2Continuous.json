@@ -1,0 +1,2245 @@
+{
+ "id": "en-grammar-g2-continuous",
+ "title": "The Continuous Aspect",
+ "topic": "The Continuous Aspect",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "An event taking time across a moment is expressed with the auxiliary be verb with the V-ing. The continuous aspect has a high priority, second only to passive. Unless the sentence is in passive, the main verb will take the -ing form, even in long verb chains. This aspect is used to describe present actions, as well as past and future actions with duration. It is not used with states.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Time and the duration of the action are emphasized, sometimes to describe a repeated action or habit, but it makes repeated actions sound boring or tedious.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs in the continuous.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Right",
+       "feedback": "Part of right now.",
+       "correct": false
+      },
+      {
+       "text": "now",
+       "feedback": "It shows when.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "I am: be is the auxiliary. Choose the -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "writing",
+       "feedback": "be + -ing: happening now.",
+       "correct": true
+      },
+      {
+       "text": "an",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "email,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "kids",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "The auxiliary be. Choose the -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "watching",
+       "feedback": "be + -ing: happening now.",
+       "correct": true
+      },
+      {
+       "text": "TV,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "dog",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "wants",
+       "feedback": "A state: want stays simple.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "walk.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "watching",
+      "writing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My brother ___ for his exams this week, so he can't come to the party.",
+     "options": [
+      "studies",
+      "is study",
+      "is studying",
+      "studys"
+     ],
+     "correctAnswer": "is studying"
+    },
+    {
+     "type": "gapFill",
+     "template": "It's very cold today, and it _____ snowing in the mountains.",
+     "correctAnswers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence sounds natural?",
+     "options": [
+      "I'm knowing the answer.",
+      "I'm know the answer.",
+      "Know I the answer.",
+      "I know the answer."
+     ],
+     "correctAnswer": "I know the answer."
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "My dad _____ working from home today, so we _____ being very quiet, and I _____ wearing headphones.",
+     "wordBank": [
+      "is",
+      "are",
+      "am",
+      "be",
+      "was"
+     ],
+     "correctAnswers": [
+      "is",
+      "are",
+      "am"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Form",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Form",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Continuous sentences use the auxiliary verb to be and put the next verb in the -ing form. Their auxiliary conjugates irregularly.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the -ing forms that are spelled correctly.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "running",
+       "feedback": "Short vowel + one consonant: double it.",
+       "correct": true
+      },
+      {
+       "text": "writeing",
+       "feedback": "Drop the e: writing.",
+       "correct": false
+      },
+      {
+       "text": "swimming",
+       "feedback": "Double the m.",
+       "correct": true
+      },
+      {
+       "text": "lying",
+       "feedback": "lie becomes lying.",
+       "correct": true
+      },
+      {
+       "text": "siting",
+       "feedback": "Double the t: sitting.",
+       "correct": false
+      },
+      {
+       "text": "making",
+       "feedback": "Drop the e.",
+       "correct": true
+      },
+      {
+       "text": "stoping",
+       "feedback": "Double the p: stopping.",
+       "correct": false
+      },
+      {
+       "text": "studying",
+       "feedback": "Keep the y.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "lying",
+      "making",
+      "running",
+      "studying",
+      "swimming"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We ___ for the bus. It's late again.",
+     "options": [
+      "is waiting",
+      "am waiting",
+      "are waiting",
+      "wait are"
+     ],
+     "correctAnswer": "are waiting"
+    },
+    {
+     "type": "gapFill",
+     "template": "My grandad is _____ (lie) on the sofa again, fast asleep.",
+     "correctAnswers": [
+      "lying"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "The singer _____ playing her guitar, the people around me _____ singing along, and I _____ standing right at the front.",
+     "wordBank": [
+      "is",
+      "are",
+      "am",
+      "be",
+      "was"
+     ],
+     "correctAnswers": [
+      "is",
+      "are",
+      "am"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "She is swimming.",
+      "She is swiming.",
+      "She swimming.",
+      "Swimming is she."
+     ],
+     "correctAnswer": "She is swimming."
+    }
+   ]
+  },
+  {
+   "title": "Present Continuous",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Present Continuous",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Be in the present form plus the main verb in -ing form is used for actions happening in the moment. Use it for what’s happening now. You are reading this sentence.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Questions switch the subject and be. Negatives put not after be.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The silent -e at the end of many verbs drops before it gets the -ing. A short final consonant doubles, and -ie becomes -y",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the forms of be.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Are",
+       "feedback": "be moves in front of the subject to make the question.",
+       "correct": true
+      },
+      {
+       "text": "you",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "coming",
+       "feedback": "The -ing main verb.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "cinema?",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "No,",
+       "feedback": "The answer word.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "I am.",
+       "correct": true
+      },
+      {
+       "text": "not",
+       "feedback": "not follows be, but it isn't be.",
+       "correct": false
+      },
+      {
+       "text": "going,",
+       "feedback": "The -ing main verb.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "It gives a reason.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "brother",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "isn't",
+       "feedback": "is + not.",
+       "correct": true
+      },
+      {
+       "text": "feeling",
+       "feedback": "The -ing main verb.",
+       "correct": false
+      },
+      {
+       "text": "well.",
+       "feedback": "An adverb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Are",
+      "I'm",
+      "isn't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ it raining in Lisbon today?",
+     "options": [
+      "Does",
+      "Is",
+      "Are",
+      "It"
+     ],
+     "correctAnswer": "Is"
+    },
+    {
+     "type": "gapFill",
+     "template": "Grandma is _____ (dance) with all the kids at the wedding.",
+     "correctAnswers": [
+      "dancing"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "A: _____ you watching this film? B: No, I'm _____ watching it. I'm _____ a book instead.",
+     "wordBank": [
+      "Are",
+      "not",
+      "reading",
+      "Is",
+      "no",
+      "read"
+     ],
+     "correctAnswers": [
+      "Are",
+      "not",
+      "reading"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "She isn't listening.",
+      "She not listening.",
+      "She doesn't listening.",
+      "Listening she isn't."
+     ],
+     "correctAnswer": "She isn't listening."
+    }
+   ]
+  },
+  {
+   "title": "Habits and trends",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Habits and trends",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The auxiliary verb to be stakes you in the situation, while the -ing inflection frames the verb as taking time. Add always and make an accusation on someone’s personal habits and you’ve got, You’re always complaining! perfect for whining about bad habits.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "It’s a flat happening in the present moment, purely descriptive of the event happening at the moment; time passing right now. It describes trends. [ng at your post describes a repeated action a lot better than People look a t your post.] does in the context because present continuous captures a wave of separate, repeated events happening across a temporary window of time, whereas Present Simple would turn it into a permanent, timeless routine.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that complain about a habit.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "roommate",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The auxiliary be.",
+       "correct": false
+      },
+      {
+       "text": "always",
+       "feedback": "It turns the continuous into a complaint.",
+       "correct": false
+      },
+      {
+       "text": "leaving",
+       "feedback": "always + continuous: an annoying habit.",
+       "correct": true
+      },
+      {
+       "text": "his",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "socks",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "floor,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "forgets",
+       "feedback": "Simple: a plain fact, not a complaint.",
+       "correct": false
+      },
+      {
+       "text": "his",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "keys,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "he's",
+       "feedback": "He is: the auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "always",
+       "feedback": "It turns the continuous into a complaint.",
+       "correct": false
+      },
+      {
+       "text": "borrowing",
+       "feedback": "always + continuous: an annoying habit.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "charger.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "borrowing",
+      "leaving"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Prices ___ up at the moment.",
+     "options": [
+      "go",
+      "are going",
+      "is going",
+      "price"
+     ],
+     "correctAnswer": "are going"
+    },
+    {
+     "type": "gapFill",
+     "template": "You're always _____ (complain) about the weather!",
+     "correctAnswers": [
+      "complaining"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "My little brother is always _____ing questions, he's _____ing so fast these days, and our parents are _____ing tired of it.",
+     "wordBank": [
+      "ask",
+      "grow",
+      "get",
+      "know",
+      "want"
+     ],
+     "correctAnswers": [
+      "ask",
+      "grow",
+      "get"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds like a complaint?",
+     "options": [
+      "You always leave the door open.",
+      "You leave always the door open.",
+      "Door open always you.",
+      "You're always leaving the door open!"
+     ],
+     "correctAnswer": "You're always leaving the door open!"
+    }
+   ]
+  },
+  {
+   "title": "State verbs that change meaning",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "State verbs that change meaning",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "State verbs avoid the -ing form, but some state verbs have a second meaning when they’re used as actions. The sense verbs see, smell, hear and feel all strictly avoid the Ving but they all have different meanings as actions. Then there's I'm loving it: a state pushed into continuous to make a feeling sound live, right now. Advertisers love it. Grammar teachers, less so.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "[I think it's a good idea (opinion) / I'm thinking about it (the process)",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "She has a car (owns) / She's having lunch (eating)",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "I see what you mean (understand) / I'm seeing the doctor at three (meeting)",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The soup tastes good (state) / The chef is tasting the soup (action)",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "]",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb used as an action.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "think",
+       "feedback": "A state: an opinion.",
+       "correct": false
+      },
+      {
+       "text": "she's",
+       "feedback": "She is: the auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "having",
+       "feedback": "An action: throwing a party.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "party.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "having"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "State meaning",
+      "Action meaning"
+     ],
+     "rows": [
+      {
+       "header": "think",
+       "blanks": [
+        "I think it's a good idea.",
+        "I'm thinking about it."
+       ]
+      },
+      {
+       "header": "have",
+       "blanks": [
+        "She has a car.",
+        "She's having a shower."
+       ]
+      },
+      {
+       "header": "see",
+       "blanks": [
+        "I see what you mean.",
+        "I'm seeing the dentist at three."
+       ]
+      },
+      {
+       "header": "smell",
+       "blanks": [
+        "The garden smells lovely.",
+        "She's smelling the roses."
+       ]
+      }
+     ],
+     "tokens": [
+      "I think it's a good idea.",
+      "She's having a shower.",
+      "I'm seeing the dentist at three.",
+      "She has a car.",
+      "The garden smells lovely.",
+      "I see what you mean.",
+      "I'm thinking about it.",
+      "She's smelling the roses."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can you call back later? I ___ the dentist at three.",
+     "options": [
+      "am seeing",
+      "see",
+      "am see",
+      "saw"
+     ],
+     "correctAnswer": "am seeing"
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Will you take the new job? B: I don't know yet. I'm still _____ about it.",
+     "correctAnswers": [
+      "thinking"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one puts a state verb in the continuous?",
+     "options": [
+      "I'm singing this song.",
+      "I love this song.",
+      "I'm learning this song.",
+      "I'm loving this song."
+     ],
+     "correctAnswer": "I'm loving this song."
+    }
+   ]
+  },
+  {
+   "title": "Future arrangements",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Future arrangements",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Present continuous can talk about the future when the plan’s already made and someone else knows. Events that are set on your agenda are talked about in the present continuous. [What are you doing > now. What are you doing tonight? > plans ]  Give it a time to ask about plans. It’s for things you arrange with people and places. It's raining tomorrow. The weather doesn't take bookings: It's going to rain tomorrow.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the time words that make the sentence about the future.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We're",
+       "feedback": "We are: the auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "flying",
+       "feedback": "Present continuous: the time words make it future.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "Lisbon",
+       "feedback": "A place.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Part of on Friday.",
+       "correct": false
+      },
+      {
+       "text": "Friday",
+       "feedback": "A planned time: it makes it future.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two verbs.",
+       "correct": false
+      },
+      {
+       "text": "staying",
+       "feedback": "Present continuous.",
+       "correct": false
+      },
+      {
+       "text": "until",
+       "feedback": "Part of until Monday.",
+       "correct": false
+      },
+      {
+       "text": "Monday.",
+       "feedback": "A planned time: it makes it future.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Friday",
+      "Monday."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "What are you doing?",
+       "right": "right now"
+      },
+      {
+       "left": "What are you doing tonight?",
+       "right": "a plan"
+      },
+      {
+       "left": "I'm meeting Sam at six.",
+       "right": "an arrangement with someone"
+      },
+      {
+       "left": "It's going to rain tomorrow.",
+       "right": "a prediction, not a booking"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ anything this weekend?",
+     "options": [
+      "Are you doing",
+      "Do you do",
+      "Are you do",
+      "You doing are"
+     ],
+     "correctAnswer": "Are you doing"
+    },
+    {
+     "type": "gapFill",
+     "template": "I can't come on Saturday. I'm _____ my grandparents in Lyon for the weekend.",
+     "correctAnswers": [
+      "visiting",
+      "seeing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is natural?",
+     "options": [
+      "It's raining tomorrow.",
+      "It rains tomorrow.",
+      "It's going to rain tomorrow.",
+      "It's rain tomorrow."
+     ],
+     "correctAnswer": "It's going to rain tomorrow."
+    }
+   ]
+  },
+  {
+   "title": "Past continuous",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Past continuous",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A tense and an aspect both deal with time. The tense, past tells us it happened before the moment, and the aspect continuous tells us the event lasted a while. In continuous tenses the main verb is always in the -ing form.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Stories and other past actions often begin with past continuous. It also works well to frame an another event in a complex sentence with the connecting word while. It can also make a polite introduction with thoughtful verbs like,  I was wondering or I was thinking.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that set the scene: the longer actions.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "The auxiliary. Choose the -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "reading",
+       "feedback": "The longer action, already in progress.",
+       "correct": true
+      },
+      {
+       "text": "when",
+       "feedback": "It joins the two events.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "lights",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Simple past: the short event that breaks in.",
+       "correct": false
+      },
+      {
+       "text": "out,",
+       "feedback": "Part of went out.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "brother",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "The auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "playing",
+       "feedback": "Another longer action in progress.",
+       "correct": true
+      },
+      {
+       "text": "his",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "guitar.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "playing",
+      "reading"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "found",
+      "walking",
+      "she",
+      "While",
+      "pavement.",
+      "was",
+      "wallet",
+      "she",
+      "home,",
+      "a",
+      "on",
+      "the"
+     ],
+     "correctOrder": [
+      "While",
+      "she",
+      "was",
+      "walking",
+      "home,",
+      "she",
+      "found",
+      "a",
+      "wallet",
+      "on",
+      "the",
+      "pavement."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What ___ when the earthquake started?",
+     "options": [
+      "did you do",
+      "are you doing",
+      "you were doing",
+      "were you doing"
+     ],
+     "correctAnswer": "were you doing"
+    },
+    {
+     "type": "gapFill",
+     "template": "Excuse me, I _____ wondering if you could help me with something.",
+     "correctAnswers": [
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence makes sense?",
+     "options": [
+      "When I got home, my sister was taking a shower.",
+      "When I got home, my sister took a shower.",
+      "While I got home, my sister was taking a shower.",
+      "When I was getting home, my sister took a shower."
+     ],
+     "correctAnswer": "When I got home, my sister was taking a shower."
+    }
+   ]
+  },
+  {
+   "title": "Past continuous: form",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Past continuous: form",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The verb construction takes two functions P(V) = V2 and C(V) = be + Ving and combines them PC(V) = (be)2 + Ving. The auxiliary verb be in form 2 conjugates to the subject as was or were.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the correct past continuous sentences.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I was lying on the sofa.",
+       "feedback": "lie becomes lying.",
+       "correct": true
+      },
+      {
+       "text": "She was knowing the answer.",
+       "feedback": "know is a state: she knew the answer.",
+       "correct": false
+      },
+      {
+       "text": "They were swimming in the lake.",
+       "feedback": "Double the m.",
+       "correct": true
+      },
+      {
+       "text": "He was siting outside.",
+       "feedback": "Double the t: sitting.",
+       "correct": false
+      },
+      {
+       "text": "Were you sleeping when I called?",
+       "feedback": "were goes first in the question.",
+       "correct": true
+      },
+      {
+       "text": "Was they working late?",
+       "feedback": "they takes were.",
+       "correct": false
+      },
+      {
+       "text": "It was getting dark.",
+       "feedback": "A change in progress.",
+       "correct": true
+      },
+      {
+       "text": "The bike was belonging to my dad.",
+       "feedback": "belong is a state: the bike belonged to my dad.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I was lying on the sofa.",
+      "It was getting dark.",
+      "They were swimming in the lake.",
+      "Were you sleeping when I called?"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Subject",
+      "be"
+     ],
+     "rows": [
+      {
+       "header": "I",
+       "blanks": [
+        "was"
+       ]
+      },
+      {
+       "header": "you",
+       "blanks": [
+        "were"
+       ]
+      },
+      {
+       "header": "my neighbour",
+       "blanks": [
+        "was"
+       ]
+      },
+      {
+       "header": "we",
+       "blanks": [
+        "were"
+       ]
+      },
+      {
+       "header": "the twins",
+       "blanks": [
+        "were"
+       ]
+      },
+      {
+       "header": "it",
+       "blanks": [
+        "was"
+       ]
+      },
+      {
+       "header": "everyone",
+       "blanks": [
+        "was"
+       ]
+      }
+     ],
+     "tokens": [
+      "was",
+      "were",
+      "were",
+      "was",
+      "were",
+      "was",
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ they working when you arrived?",
+     "options": [
+      "Was",
+      "Did",
+      "Are",
+      "Were"
+     ],
+     "correctAnswer": "Were"
+    },
+    {
+     "type": "gapFill",
+     "template": "At midnight, the neighbours _____ still playing loud music.",
+     "correctAnswers": [
+      "were"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "I didn't listening.",
+      "I wasn't listening.",
+      "I wasn't listen.",
+      "I weren't listening."
+     ],
+     "correctAnswer": "I wasn't listening."
+    }
+   ]
+  },
+  {
+   "title": "Past simple or past continuous",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Past simple or past continuous",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Past simple describes the event. Past Continuous is the scene. Using the continuous aspect on an event stretches it out and creates a setting for something else to happen over. It works well with complex sentences that use the conjunctive adverb while. An action in progress at a moment takes past continuous [At nine, she was writing emails.]",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the main verb of the independent clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "sun",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "The auxiliary, not the main verb.",
+       "correct": false
+      },
+      {
+       "text": "setting",
+       "feedback": "The main verb of an independent clause: the scene.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "waves",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "The auxiliary, not the main verb.",
+       "correct": false
+      },
+      {
+       "text": "crashing",
+       "feedback": "The main verb of an independent clause: the scene.",
+       "correct": true
+      },
+      {
+       "text": "when",
+       "feedback": "It starts the dependent clause.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "boat",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "hit",
+       "feedback": "It's in the dependent when-clause.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "rock.",
+       "feedback": "Not a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "crashing",
+      "setting"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Last year I ___ my bike to work every day.",
+     "options": [
+      "was riding",
+      "ridden",
+      "rode",
+      "was ride"
+     ],
+     "correctAnswer": "rode"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "At nine, she was writing emails.",
+       "right": "she was in the middle of it at nine"
+      },
+      {
+       "left": "At nine, she wrote emails.",
+       "right": "she started at nine"
+      },
+      {
+       "left": "I read the book.",
+       "right": "I finished it"
+      },
+      {
+       "left": "I was reading the book.",
+       "right": "I don't say if I finished it"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence sets a scene for something else to happen in?",
+     "options": [
+      "It rained, so we stayed in.",
+      "It had rained all night.",
+      "It rained all day.",
+      "It was raining when we left."
+     ],
+     "correctAnswer": "It was raining when we left."
+    },
+    {
+     "type": "gapFill",
+     "template": "While the guests _____ arriving, the band started to play.",
+     "correctAnswers": [
+      "were"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Interrupted actions: when and while",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Interrupted actions: when and while",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Past Continuous can be one or both parts of a complex sentence happening in the past. Join two clauses with a connecting word like when, which interrupts an action in progress with another usually in past simple, or while, which adds an action happening at the same time.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "This is a good narrative way to frame an action. It helps add scenery for the beginning of a story.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the actions that interrupt.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "While",
+       "feedback": "It sets up the longer action.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "The auxiliary of the longer action.",
+       "correct": false
+      },
+      {
+       "text": "hiking",
+       "feedback": "The longer action in progress.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "mountains,",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "storm",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "came",
+       "feedback": "A short event that breaks into the hike.",
+       "correct": true
+      },
+      {
+       "text": "in,",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "when",
+       "feedback": "It joins the interruption.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "The auxiliary of the longer action.",
+       "correct": false
+      },
+      {
+       "text": "halfway",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "down,",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "phone",
+       "feedback": "Not the interruption.",
+       "correct": false
+      },
+      {
+       "text": "died.",
+       "feedback": "A short event that breaks in.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "came",
+      "died."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ I was waiting at the dentist's, I read three magazines.",
+     "correctAnswers": [
+      "While",
+      "As",
+      "When"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is natural?",
+     "options": [
+      "While I walked home, I was seeing a fox.",
+      "While I was walking home, I saw a fox.",
+      "When I was walking home, I was seeing a fox.",
+      "I was seeing a fox while I walked home."
+     ],
+     "correctAnswer": "While I was walking home, I saw a fox."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "rang",
+      "presentation.",
+      "phone",
+      "was",
+      "my",
+      "My",
+      "I",
+      "while",
+      "giving"
+     ],
+     "correctOrder": [
+      "My",
+      "phone",
+      "rang",
+      "while",
+      "I",
+      "was",
+      "giving",
+      "my",
+      "presentation."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I was cutting the grass ___ I found an old coin.",
+     "options": [
+      "while",
+      "during",
+      "as soon",
+      "when"
+     ],
+     "correctAnswer": "when"
+    }
+   ]
+  },
+  {
+   "title": "Foreground and Background",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Foreground and Background",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A good story uses past continuous to creates a background and past simple for foreground events. Past continuous happens slowly and give the plot time to play out. Writers use the continuous aspect for setting details and to create a kind of scene for the plot details to play out on.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the background verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Rain",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "The auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "falling,",
+       "feedback": "Background: past continuous.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "streetlights",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "The auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "flickering,",
+       "feedback": "Background: past continuous.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "then",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "black",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "car",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "stopped",
+       "feedback": "Foreground: the plot moves.",
+       "correct": false
+      },
+      {
+       "text": "outside",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a background verb.",
+       "correct": false
+      },
+      {
+       "text": "hotel.",
+       "feedback": "Not a background verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "falling,",
+      "flickering,"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which pair gives the background first, then the event?",
+     "options": [
+      "She read. The phone was ringing.",
+      "She was reading. The phone was ringing.",
+      "She read. The phone rang.",
+      "She was reading. The phone rang."
+     ],
+     "correctAnswer": "She was reading. The phone rang."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which line moves the plot forward?",
+     "options": [
+      "The clock was ticking.",
+      "Everyone was waiting.",
+      "The detective opened the envelope.",
+      "Snow was falling outside."
+     ],
+     "correctAnswer": "The detective opened the envelope."
+    },
+    {
+     "type": "gapFill",
+     "template": "Outside, the wind was _____ and the windows were rattling.",
+     "correctAnswers": [
+      "howling",
+      "blowing",
+      "whistling",
+      "raging",
+      "whirling",
+      "whooshing",
+      "roaring",
+      "gusting",
+      "screaming",
+      "wailing",
+      "moaning",
+      "shrieking",
+      "swirling",
+      "rising",
+      "picking up",
+      "battering",
+      "pounding",
+      "sighing",
+      "whipping",
+      "blasting"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Story line",
+      "Background or foreground"
+     ],
+     "rows": [
+      {
+       "header": "The wind was howling.",
+       "blanks": [
+        "background"
+       ]
+      },
+      {
+       "header": "Someone knocked.",
+       "blanks": [
+        "foreground"
+       ]
+      },
+      {
+       "header": "A dog was barking far away.",
+       "blanks": [
+        "background"
+       ]
+      },
+      {
+       "header": "She opened the door.",
+       "blanks": [
+        "foreground"
+       ]
+      },
+      {
+       "header": "Nobody was standing there.",
+       "blanks": [
+        "background"
+       ]
+      }
+     ],
+     "tokens": [
+      "foreground",
+      "background",
+      "background",
+      "foreground",
+      "background"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: past continuous to be polite",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: past continuous to be polite",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "English uses distance to be more polite and less direct. I want to ask you something is direct. I wanted to ask you something steps back. I was wondering if I could ask you something steps back and takes its time. The more distance, the softer the request. [thinking verbs: I was wondering, I was hoping, I was thinking we could... ]",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the softest way to start.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I want to ask you something.",
+       "feedback": "Direct.",
+       "correct": false
+      },
+      {
+       "text": "I wanted to ask you something.",
+       "feedback": "Softer: the past steps back.",
+       "correct": false
+      },
+      {
+       "text": "I was wondering if I could ask you something.",
+       "feedback": "The softest: past and continuous both step back.",
+       "correct": true
+      },
+      {
+       "text": "Can I ask you something?",
+       "feedback": "Polite, but direct.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I was wondering if I could ask you something."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I want a refund.",
+       "right": "direct"
+      },
+      {
+       "left": "I wanted to ask about a refund.",
+       "right": "one step back"
+      },
+      {
+       "left": "I was hoping for a refund.",
+       "right": "soft and polite"
+      },
+      {
+       "left": "I was thinking we could share a taxi.",
+       "right": "a gentle suggestion"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the most polite way to ask your boss?",
+     "options": [
+      "I want Friday off.",
+      "I'd like Friday off.",
+      "Can I have Friday off?",
+      "I was wondering if I could take Friday off."
+     ],
+     "correctAnswer": "I was wondering if I could take Friday off."
+    },
+    {
+     "type": "gapFill",
+     "template": "I was _____ if you could lend me your car this weekend.",
+     "correctAnswers": [
+      "wondering"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I was thinking we ___ go to the coast this weekend.",
+     "options": [
+      "could",
+      "can",
+      "will",
+      "are"
+     ],
+     "correctAnswer": "could"
+    }
+   ]
+  },
+  {
+   "title": "Future continuous: be after a modal",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Future continuous: be after a modal",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Modal verbs tell the following verb to take the root form, so the continuous auxiliary be stays as be.  It talks about a possible event rolling out in the future. [This time tomorrow, I'll be lying on a beach",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "] It’s also a polite way to ask about plans [Will you be using the car tonight?",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "]. Other modals give their particular flavor to future happenings.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that stays a root because of the modal.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "This",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "time",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "tomorrow,",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "I will: the modal itself.",
+       "correct": false
+      },
+      {
+       "text": "be",
+       "feedback": "After will, be stays a root.",
+       "correct": true
+      },
+      {
+       "text": "lying",
+       "feedback": "The -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "beach.",
+       "feedback": "Not a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "be"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "In ten years, robots _____ be doing most of our housework.",
+     "correctAnswers": [
+      "will",
+      "might",
+      "could",
+      "may"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "using",
+      "car",
+      "be",
+      "Will",
+      "tonight?",
+      "you",
+      "the"
+     ],
+     "correctOrder": [
+      "Will",
+      "you",
+      "be",
+      "using",
+      "the",
+      "car",
+      "tonight?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one politely asks about someone's plans?",
+     "options": [
+      "Will you use the car tonight?",
+      "Are you use the car tonight?",
+      "Will you be using the car tonight?",
+      "Do you use the car tonight?"
+     ],
+     "correctAnswer": "Will you be using the car tonight?"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Please don't call at nine. I ___ a talk at the conference.",
+     "options": [
+      "will taking",
+      "will be giving",
+      "will be give",
+      "am will be giving"
+     ],
+     "correctAnswer": "will be giving"
+    }
+   ]
+  },
+  {
+   "title": "Overview: progressive aspect",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: progressive aspect",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Continuous is the progressive aspect. It gives no detail on when an event happens, only that it takes time. It puts the listener inside the event as it’s unrolling. Use it for events that you don’t promise to finish.[She was crossing the street doesn't promise she got to the other side, and She crossed the street does.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "]",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "States don’t use the progressive aspect because they don’t change within the time they take. When they take their place an action, they change from a state to a behaviour. You're being silly.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that doesn't promise the event finished.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "crossed",
+       "feedback": "Simple past: she got to the other side.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "street,",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "brother",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "The auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "crossing",
+       "feedback": "In progress: we don't know if he got across.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "bridge",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "when",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "alarm",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Simple past: a finished event.",
+       "correct": false
+      },
+      {
+       "text": "off.",
+       "feedback": "Not a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "crossing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence turns a state into a behaviour?",
+     "options": [
+      "He's rude.",
+      "He was rude.",
+      "He's being rude.",
+      "He's been rude."
+     ],
+     "correctAnswer": "He's being rude."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb almost never takes the progressive?",
+     "options": [
+      "see",
+      "think",
+      "have",
+      "belong"
+     ],
+     "correctAnswer": "belong"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "She crossed the street.",
+       "right": "she got to the other side"
+      },
+      {
+       "left": "She was crossing the street.",
+       "right": "we don't know if she got there"
+      },
+      {
+       "left": "You're silly.",
+       "right": "that's who you are"
+      },
+      {
+       "left": "You're being silly.",
+       "right": "that's how you're acting now"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ writing a novel, but I've only finished two chapters so far.",
+     "correctAnswers": [
+      "am",
+      "'m"
+     ]
+    }
+   ]
+  }
+ ]
+}

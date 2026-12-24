@@ -1,0 +1,1803 @@
+{
+ "id": "en-grammar-g2-adverbs",
+ "title": "Adverbs",
+ "topic": "Adverbs",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Used to add information to a sentence, clause, phrase or word, adverbs don’t simply describe nouns. There are adverbs of frequency to say how often an event happens, place to say where it happens, manner to say how, time to say when, degree for quantity, focusing adverbs to say which exact part, conjugative adverbs to link ideas in different ways, moods for the speaker, and interrogatives for relative clauses and questions. Aside from adverbs of manner, these groups have few words.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Some groups, like opinion, time, and frequency adverbs, have very free movement and can go at the beginning, middle, or end of a sentence. Other groups, such as manner, place, and degree adverbs, are fixed tightly to the word or phrase they describe.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Adverbs of place (here, there, everywhere) have their own topic: Here, There & Anywhere.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Yesterday",
+       "feedback": "Time: when.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "grandfather",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "drove",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "very",
+       "feedback": "Degree: how slowly.",
+       "correct": true
+      },
+      {
+       "text": "slowly,",
+       "feedback": "Manner: how he drove.",
+       "correct": true
+      },
+      {
+       "text": "so",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "arrived",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "late,",
+       "feedback": "Time: when we arrived.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "luckily",
+       "feedback": "Opinion: how the speaker feels about it.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "film",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "hadn't",
+       "feedback": "An auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "started",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "yet.",
+       "feedback": "Time: up to now.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Yesterday",
+      "late,",
+      "luckily",
+      "slowly,",
+      "very",
+      "yet."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How often do you go swimming? I ___ go on Sundays.",
+     "options": [
+      "usually",
+      "usual",
+      "slowly",
+      "Sunday"
+     ],
+     "correctAnswer": "usually"
+    },
+    {
+     "type": "gapFill",
+     "template": "She sings _____ (beautiful). Everyone stops to listen.",
+     "correctAnswers": [
+      "beautifully"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "We _____ eat out, maybe once a year, but _____ we went to a new restaurant, and the food was _____ good.",
+     "wordBank": [
+      "rarely",
+      "yesterday",
+      "really",
+      "often",
+      "tomorrow"
+     ],
+     "correctAnswers": [
+      "rarely",
+      "yesterday",
+      "really"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence sounds natural?",
+     "options": [
+      "She speaks very well English.",
+      "She speaks English very well.",
+      "She very well speaks English.",
+      "Well very she English speaks."
+     ],
+     "correctAnswer": "She speaks English very well."
+    }
+   ]
+  },
+  {
+   "title": "Frequency Adverbs & Position after be",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Frequency Adverbs & Position after be",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Frequency adverbs work well in present simple sentences. They describe how often an action happens as a habit. If the verb is a form of to be, the adverb should come next. These verbs are often joined to the subject or in their negative form. Placing the adverb after them cleanly separates the adverb from these contraction forms.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the frequency adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "dad",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The verb be: the adverb comes after it.",
+       "correct": false
+      },
+      {
+       "text": "always",
+       "feedback": "How often: after be.",
+       "correct": true
+      },
+      {
+       "text": "late,",
+       "feedback": "An adjective here.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "never",
+       "feedback": "How often: before the main verb.",
+       "correct": true
+      },
+      {
+       "text": "answers",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "his",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "phone,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "sometimes",
+       "feedback": "How often.",
+       "correct": true
+      },
+      {
+       "text": "forgets",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "his",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "keys,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two ideas.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "usually",
+       "feedback": "How often.",
+       "correct": true
+      },
+      {
+       "text": "smiles.",
+       "feedback": "A verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "always",
+      "never",
+      "sometimes",
+      "usually"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "She always is tired after work.",
+      "She is always tired after work.",
+      "She is tired always after work.",
+      "Always she tired is."
+     ],
+     "correctAnswer": "She is always tired after work."
+    },
+    {
+     "type": "gapFill",
+     "template": "I've only seen the sea once in my life. I _____ go to the beach.",
+     "correctAnswers": [
+      "never",
+      "rarely",
+      "hardly ever",
+      "almost never",
+      "seldom"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Our teacher is _____ on time: in two years she was late just once. She gives homework every Friday, and she _____ forgets to check it. We _____ have tests, maybe twice a year.",
+     "wordBank": [
+      "almost always",
+      "never",
+      "rarely",
+      "often",
+      "always"
+     ],
+     "correctAnswers": [
+      "almost always",
+      "never",
+      "rarely"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Here it ___ rains in July. We get maybe one wet day.",
+     "options": [
+      "often",
+      "never",
+      "hardly ever",
+      "yesterday"
+     ],
+     "correctAnswer": "hardly ever"
+    }
+   ]
+  },
+  {
+   "title": "Time Adverbs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Time Adverbs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Familiar, everyday words for time give information about when a verb happens. They assist verb constructions to describe time. There are different groups of time adverbs that are used in each construct of tense and aspect.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "These words usually describe sentences and can be used at the beginning, middle or end of them.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the time adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I've",
+       "feedback": "I have.",
+       "correct": false
+      },
+      {
+       "text": "already",
+       "feedback": "Time: before now.",
+       "correct": true
+      },
+      {
+       "text": "finished",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "book,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "tomorrow",
+       "feedback": "Time: when.",
+       "correct": true
+      },
+      {
+       "text": "I'll",
+       "feedback": "I will.",
+       "correct": false
+      },
+      {
+       "text": "start",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "another",
+       "feedback": "A determiner.",
+       "correct": false
+      },
+      {
+       "text": "one,",
+       "feedback": "It replaces book.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "I will.",
+       "correct": false
+      },
+      {
+       "text": "probably",
+       "feedback": "An opinion adverb: how sure.",
+       "correct": false
+      },
+      {
+       "text": "finish",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "soon.",
+       "feedback": "Time: not long from now.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "already",
+      "soon.",
+      "tomorrow"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Have you seen the new film ___?",
+     "options": [
+      "already",
+      "still",
+      "tomorrow",
+      "yet"
+     ],
+     "correctAnswer": "yet"
+    },
+    {
+     "type": "gapFill",
+     "template": "I moved to Nice ten years _____, and I still love it.",
+     "correctAnswers": [
+      "ago"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "My grandparents visited us _____ week. They're going home _____, but they'll come back _____ in the summer.",
+     "wordBank": [
+      "last",
+      "tomorrow",
+      "again",
+      "ago",
+      "yet"
+     ],
+     "correctAnswers": [
+      "last",
+      "tomorrow",
+      "again"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence sounds natural?",
+     "options": [
+      "Yesterday I went to the dentist.",
+      "I yesterday went to the dentist.",
+      "I went yesterday to the dentist.",
+      "Went I yesterday dentist."
+     ],
+     "correctAnswer": "Yesterday I went to the dentist."
+    }
+   ]
+  },
+  {
+   "title": "Manner Adverbs and their Position",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Manner Adverbs and their Position",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Used to describe how an action happens, manner adverbs are usually formed by -ly to the end of an adjective but a few have their irregular forms. Because they usually describe the action, they stay close to the verb. Sometimes they precede the main verb, splitting into the verb phrase. They often go after the verb, but they cannot split a verb and it’s direct object. They are an open class so new adverbs of manner can be made in this way.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Some adjectives can work as adverbs and leave off the -ly, (fast), but this makes them ungrammatical before the verb. It’s possible to use a regular adjective instead of an adverb at the end a sentence (He did the job bad.)",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the manner adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "grandmother",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "paints",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "carefully,",
+       "feedback": "How she paints.",
+       "correct": true
+      },
+      {
+       "text": "speaks",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "quietly,",
+       "feedback": "How she speaks.",
+       "correct": true
+      },
+      {
+       "text": "types",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "fast",
+       "feedback": "How she types: no -ly needed.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins the list.",
+       "correct": false
+      },
+      {
+       "text": "always",
+       "feedback": "A frequency adverb: how often.",
+       "correct": false
+      },
+      {
+       "text": "works",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "hard.",
+       "feedback": "How she works: no -ly needed.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "carefully,",
+      "fast",
+      "hard.",
+      "quietly,"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "He opened carefully the box.",
+      "He carefully opened the box.",
+      "He opened the carefully box.",
+      "Carefully box he opened."
+     ],
+     "correctAnswer": "He carefully opened the box."
+    },
+    {
+     "type": "gapFill",
+     "template": "He's a terrible singer, but a great dancer. He dances really _____.",
+     "correctAnswers": [
+      "well"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "She's a great runner: she runs really _____. She trains _____ every day, from six to nine, and her last race went very _____.",
+     "wordBank": [
+      "fast",
+      "hard",
+      "well",
+      "hardly",
+      "fastly"
+     ],
+     "correctAnswers": [
+      "fast",
+      "hard",
+      "well"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which word is a manner adverb?",
+     "options": [
+      "friendly",
+      "quick",
+      "yesterday",
+      "quickly"
+     ],
+     "correctAnswer": "quickly"
+    }
+   ]
+  },
+  {
+   "title": "Link Adverbs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Link Adverbs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "A linking adverb connects two full sentences: It was late. However, we stayed. Joining a dependent clause is the job of a conjunction (because, although). For the full set, see Linking.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the linking adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "tickets",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "expensive.",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "However,",
+       "feedback": "It links two sentences: a contrast.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "bought",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "them.",
+       "feedback": "A pronoun.",
+       "correct": false
+      },
+      {
+       "text": "Also,",
+       "feedback": "It links two sentences: an addition.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "seats",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "great.",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "Therefore,",
+       "feedback": "It links two sentences: a result.",
+       "correct": true
+      },
+      {
+       "text": "we'll",
+       "feedback": "We will.",
+       "correct": false
+      },
+      {
+       "text": "go",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "again",
+       "feedback": "A time adverb, not a link.",
+       "correct": false
+      },
+      {
+       "text": "next",
+       "feedback": "Part of next year.",
+       "correct": false
+      },
+      {
+       "text": "year.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Also,",
+      "However,",
+      "Therefore,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Two sentences",
+      "Linking adverb"
+     ],
+     "rows": [
+      {
+       "header": "It was late. ___, we stayed.",
+       "blanks": [
+        "However"
+       ]
+      },
+      {
+       "header": "The road was closed. ___, we took the train.",
+       "blanks": [
+        "As a result"
+       ]
+      },
+      {
+       "header": "She speaks French. ___, she speaks German.",
+       "blanks": [
+        "Also"
+       ]
+      },
+      {
+       "header": "We had lunch. ___, we visited the museum.",
+       "blanks": [
+        "Afterwards"
+       ]
+      }
+     ],
+     "tokens": [
+      "Afterwards",
+      "However",
+      "Also",
+      "As a result"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It was raining all day. ___, we went for a long walk.",
+     "options": [
+      "Therefore",
+      "However",
+      "Because",
+      "Also"
+     ],
+     "correctAnswer": "However"
+    },
+    {
+     "type": "gapFill",
+     "template": "Our flight was cancelled. _____, we missed the first day of the conference.",
+     "correctAnswers": [
+      "Therefore",
+      "Consequently",
+      "As a result",
+      "So"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Degree Adverbs bind tight to Adjectives",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Degree Adverbs bind tight to Adjectives",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Binding tightest to the words they describe are degree adverbs. This group consists of a small, practical group of everyday words: very, quite, rather, too, so, extremely.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the degree adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "test",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "quite",
+       "feedback": "How easy.",
+       "correct": true
+      },
+      {
+       "text": "easy,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "last",
+       "feedback": "An ordinal.",
+       "correct": false
+      },
+      {
+       "text": "question",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "extremely",
+       "feedback": "How hard.",
+       "correct": true
+      },
+      {
+       "text": "hard.",
+       "feedback": "An adjective here.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "extremely",
+      "quite"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "heavy",
+      "bag",
+      "carry.",
+      "far",
+      "This",
+      "to",
+      "is",
+      "too"
+     ],
+     "correctOrder": [
+      "This",
+      "bag",
+      "is",
+      "far",
+      "too",
+      "heavy",
+      "to",
+      "carry."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The bath is ___ hot to get into.",
+     "options": [
+      "very",
+      "so",
+      "too",
+      "quite"
+     ],
+     "correctAnswer": "too"
+    },
+    {
+     "type": "gapFill",
+     "template": "It's _____ late to call her now. She'll be asleep.",
+     "correctAnswers": [
+      "too"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is natural?",
+     "options": [
+      "She's a quite good teacher.",
+      "She's a so good teacher.",
+      "She's a very good teacher.",
+      "She's a too good teacher."
+     ],
+     "correctAnswer": "She's a very good teacher."
+    }
+   ]
+  },
+  {
+   "title": "Adjective or adverb?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Adjective or adverb?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Most adverbs are adjectives plus -ly, but a few refuse the ending. Good becomes well: She's a good singer. She sings well. Fast and hard stay the same: He drives fast. She works hard.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Adding -ly to these doesn't make an adverb; it makes a different word. Hardly means almost not. Lately means recently. I hardly work and I work hard are opposites.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "brother",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "hardly",
+       "feedback": "An adverb: almost not.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "fast",
+       "feedback": "An adjective here: it describes runner.",
+       "correct": false
+      },
+      {
+       "text": "runner,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "trains",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "hard",
+       "feedback": "An adverb: with a lot of effort.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "It joins two verbs.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "good",
+       "feedback": "An adjective: it describes cyclist.",
+       "correct": false
+      },
+      {
+       "text": "cyclist,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "It gives a result.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "usually",
+       "feedback": "A frequency adverb.",
+       "correct": true
+      },
+      {
+       "text": "finishes",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "well",
+       "feedback": "An adverb: good becomes well.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "It shows where.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "An article.",
+       "correct": false
+      },
+      {
+       "text": "Ironman.",
+       "feedback": "A name.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "hard",
+      "hardly",
+      "usually",
+      "well"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "hard",
+       "right": "with a lot of effort"
+      },
+      {
+       "left": "hardly",
+       "right": "almost not"
+      },
+      {
+       "left": "late",
+       "right": "not on time"
+      },
+      {
+       "left": "lately",
+       "right": "recently"
+      },
+      {
+       "left": "well",
+       "right": "in a good way"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I ___ know my neighbours. We've only spoken once.",
+     "options": [
+      "hard",
+      "hardly",
+      "lately",
+      "hardy"
+     ],
+     "correctAnswer": "hardly"
+    },
+    {
+     "type": "gapFill",
+     "template": "Sorry I missed the start. My train arrived twenty minutes _____.",
+     "correctAnswers": [
+      "late"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence means the opposite of I work hard?",
+     "options": [
+      "I work hardly.",
+      "I don't work well.",
+      "I've worked hard lately.",
+      "I hardly work."
+     ],
+     "correctAnswer": "I hardly work."
+    }
+   ]
+  },
+  {
+   "title": "Focusing adverbs: only, even, just, also",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Focusing adverbs: only, even, just, also",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "These adverbs don't describe the verb. They point a spotlight at one part of the sentence. Only shuts everything else out, even says more than you'd expect, just shrinks it, also adds one more.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "In writing they sit before the main verb (I've only seen it once). In speech, stress shows what they're pointing at.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the focusing adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Even",
+       "feedback": "More than you'd expect: even my grandmother.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "grandmother",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "uses",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "social",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "media,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "It joins two clauses.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "only",
+       "feedback": "It shuts everything else out: nothing but garden photos.",
+       "correct": true
+      },
+      {
+       "text": "posts",
+       "feedback": "A verb.",
+       "correct": false
+      },
+      {
+       "text": "photos",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "It links photos and garden.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "A possessive.",
+       "correct": false
+      },
+      {
+       "text": "garden.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Even",
+      "only"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I only drank water.",
+       "right": "nothing else"
+      },
+      {
+       "left": "Even my grandad danced.",
+       "right": "more than you'd expect"
+      },
+      {
+       "left": "It's just a scratch.",
+       "right": "nothing serious"
+      },
+      {
+       "left": "She also plays the cello.",
+       "right": "one more thing"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Everyone danced at the wedding, ___ my grandad, and he's ninety!",
+     "options": [
+      "only",
+      "even",
+      "just",
+      "also"
+     ],
+     "correctAnswer": "even"
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't worry, it's _____ a scratch. You don't need a doctor.",
+     "correctAnswers": [
+      "just",
+      "only"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence means nobody else saw the film?",
+     "options": [
+      "I only saw the film.",
+      "I saw only the film.",
+      "I saw the film only once.",
+      "Only I saw the film."
+     ],
+     "correctAnswer": "Only I saw the film."
+    }
+   ]
+  },
+  {
+   "title": "Comment adverbs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Comment adverbs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Some adverbs step outside the sentence and comment on all of it: luckily, honestly, apparently, obviously, sadly. They tell the listener how the speaker feels about the news before the news arrives.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "They usually open the sentence, set off by a comma: Luckily, nobody was hurt. Compare She spoke honestly (manner: how she spoke) with Honestly, she spoke (comment: what I think of it).",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the comment adverbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Luckily,",
+       "feedback": "It comments on the whole sentence.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "museum",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "still",
+       "feedback": "A time adverb, not a comment.",
+       "correct": false
+      },
+      {
+       "text": "open,",
+       "feedback": "An adjective here.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "sadly",
+       "feedback": "It comments on the news.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "gift",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "shop",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "had",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      },
+      {
+       "text": "closed.",
+       "feedback": "Not a comment adverb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Luckily,",
+      "sadly"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___, nobody was hurt in the accident.",
+     "options": [
+      "Fortunate",
+      "Hopefully",
+      "Fortunately",
+      "Luck"
+     ],
+     "correctAnswer": "Fortunately"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "She spoke honestly.",
+       "right": "how she spoke"
+      },
+      {
+       "left": "Honestly, I didn't enjoy it.",
+       "right": "how I feel about it"
+      },
+      {
+       "left": "He answered clearly.",
+       "right": "how he answered"
+      },
+      {
+       "left": "Clearly, he didn't read the email.",
+       "right": "it's obvious"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which adverb comments on the whole sentence?",
+     "options": [
+      "She plays fairly.",
+      "They smiled happily.",
+      "He works seriously.",
+      "Apparently, the shop is closing."
+     ],
+     "correctAnswer": "Apparently, the shop is closing."
+    },
+    {
+     "type": "gapFill",
+     "template": "_____, the hotel had lost our booking, so we slept in the car.",
+     "correctAnswers": [
+      "Unfortunately",
+      "Sadly",
+      "Annoyingly"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: where only goes",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: where only goes",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Move only and the meaning moves with it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Only I ate the cake. Nobody else did. I only ate the cake. I didn't do anything else to it. I ate only the cake. I didn't eat the biscuits.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "In speech, natives park only before the verb and let stress do the work: I only ate the cake. In writing, there's no stress to help you, so put it right before the word it limits.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that can mean she didn't eat the biscuits.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She ate only the cake.",
+       "feedback": "only sits right before the cake.",
+       "correct": true
+      },
+      {
+       "text": "Only she ate the cake.",
+       "feedback": "That means nobody else ate it.",
+       "correct": false
+      },
+      {
+       "text": "She only ate the cake.",
+       "feedback": "In speech, with stress on cake, it can mean this.",
+       "correct": true
+      },
+      {
+       "text": "She ate the only cake.",
+       "feedback": "That means there was just one cake.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "She ate only the cake.",
+      "She only ate the cake."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "You can _____ park here on Sundays. On other days, you'll get a fine.",
+     "correctAnswers": [
+      "only"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In speech, where do people usually put only, letting stress do the work?",
+     "options": [
+      "before the main verb",
+      "at the very end",
+      "before the subject",
+      "after the object"
+     ],
+     "correctAnswer": "before the main verb"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "remembered",
+      "brother",
+      "Only",
+      "birthday.",
+      "my",
+      "my"
+     ],
+     "correctOrder": [
+      "Only",
+      "my",
+      "brother",
+      "remembered",
+      "my",
+      "birthday."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In writing, which sentence means I didn't eat the biscuits?",
+     "options": [
+      "I only ate the cake.",
+      "Only I ate the cake.",
+      "I ate only the cake.",
+      "I ate the only cake."
+     ],
+     "correctAnswer": "I ate only the cake."
+    }
+   ]
+  },
+  {
+   "title": "Overview: adverbials",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: adverbials",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The job is bigger than the word. Anything that tells you when, where, how, why or how often is an adverbial, and it comes in three sizes: a word (then), a phrase (after lunch) or a whole clause (after we'd eaten).",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "They're the most movable parts in a sentence. Subject, verb and object hold their places; adverbials can open it, close it or slip between the operator and the main verb. That's why adverbs feel like they follow no rules: they follow the rules of position, not of form.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the adverbials.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "After lunch",
+       "feedback": "A phrase: when.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "walked",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "slowly",
+       "feedback": "A word: how.",
+       "correct": true
+      },
+      {
+       "text": "to the park",
+       "feedback": "A phrase: where.",
+       "correct": true
+      },
+      {
+       "text": "because it was sunny.",
+       "feedback": "A clause: why.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "After lunch",
+      "because it was sunny.",
+      "slowly",
+      "to the park"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is an adverbial clause?",
+     "options": [
+      "yesterday",
+      "at the station",
+      "very quickly",
+      "while we were waiting"
+     ],
+     "correctAnswer": "while we were waiting"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where can't an adverbial go?",
+     "options": [
+      "at the start of the sentence",
+      "between the verb and its object",
+      "at the end of the sentence",
+      "between the operator and the main verb"
+     ],
+     "correctAnswer": "between the verb and its object"
+    },
+    {
+     "type": "gapFill",
+     "template": "We'll leave _____ the rain stops.",
+     "correctAnswers": [
+      "when",
+      "after",
+      "once",
+      "if"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Adverbial",
+      "Size",
+      "Job"
+     ],
+     "rows": [
+      {
+       "header": "then",
+       "blanks": [
+        "word",
+        "when"
+       ]
+      },
+      {
+       "header": "after lunch",
+       "blanks": [
+        "phrase",
+        "when"
+       ]
+      },
+      {
+       "header": "because it was sunny",
+       "blanks": [
+        "clause",
+        "why"
+       ]
+      },
+      {
+       "header": "in the garden",
+       "blanks": [
+        "phrase",
+        "where"
+       ]
+      },
+      {
+       "header": "carefully",
+       "blanks": [
+        "word",
+        "how"
+       ]
+      }
+     ],
+     "tokens": [
+      "when",
+      "phrase",
+      "word",
+      "how",
+      "when",
+      "phrase",
+      "clause",
+      "why",
+      "where",
+      "word"
+     ]
+    }
+   ]
+  }
+ ]
+}

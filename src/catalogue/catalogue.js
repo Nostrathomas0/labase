@@ -11,6 +11,7 @@
 
 export const LEVELS = [
   { id: 'G1', label: 'Group 1 - Nouns to Adjectives' },
+  { id: 'G2', label: 'Group 2 - Auxiliaries to Adverbs' },
   { id: 'A1', label: 'A1 - Beginner' },
   { id: 'A2', label: 'A2 - Elementary' },
   { id: 'B1', label: 'B1 - Pre-Intermediate' },
@@ -35,6 +36,20 @@ export const LESSONS = [
   { id: 'en-grammar-g1-adjectives', level: 'G1', slug: 'adjectives', title: 'Adjectives',
     layout: 'standard', premium: false, progress: { level: 'G1', topic: 'adjectives' },
     load: () => import('../data/grammar/G1/4Adjectives.json') },
+
+  // ── Group 2 (staging review) ────────────────────────
+  { id: 'en-grammar-g2-auxiliaries', level: 'G2', slug: 'auxiliaries', title: 'Auxiliaries',
+    layout: 'standard', premium: false, progress: { level: 'G2', topic: 'auxiliaries' },
+    load: () => import('../data/grammar/G2/1Auxiliaries.json') },
+  { id: 'en-grammar-g2-continuous', level: 'G2', slug: 'continuous', title: 'The Continuous Aspect',
+    layout: 'standard', premium: false, progress: { level: 'G2', topic: 'continuous' },
+    load: () => import('../data/grammar/G2/2Continuous.json') },
+  { id: 'en-grammar-g2-clauses', level: 'G2', slug: 'clauses', title: 'Clauses',
+    layout: 'standard', premium: false, progress: { level: 'G2', topic: 'clauses' },
+    load: () => import('../data/grammar/G2/3Clauses.json') },
+  { id: 'en-grammar-g2-adverbs', level: 'G2', slug: 'adverbs', title: 'Adverbs',
+    layout: 'standard', premium: false, progress: { level: 'G2', topic: 'adverbs' },
+    load: () => import('../data/grammar/G2/4Adverbs.json') },
 
   // ── A1 ──────────────────────────────────────────────
   { id: 'en-grammar-a1-nouns', level: 'A1', slug: 'nouns', title: 'Nouns & Pronouns',
