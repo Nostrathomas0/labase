@@ -1202,7 +1202,7 @@
        ]
       },
       {
-       "header": "my neighbour",
+       "header": "my neighbor",
        "blanks": [
         "was"
        ]
@@ -1255,7 +1255,7 @@
     },
     {
      "type": "gapFill",
-     "template": "At midnight, the neighbours _____ still playing loud music.",
+     "template": "At midnight, the neighbors _____ still playing loud music.",
      "correctAnswers": [
       "were"
      ]
@@ -2092,7 +2092,7 @@
        "newParagraph": true
       },
       {
-       "text": "States don’t use the progressive aspect because they don’t change within the time they take. When they take their place an action, they change from a state to a behaviour. You're being silly.",
+       "text": "States don’t use the progressive aspect because they don’t change within the time they take. When they take their place an action, they change from a state to a behavior. You're being silly.",
        "textStyle": "text",
        "newParagraph": true
       },
@@ -2190,7 +2190,7 @@
     },
     {
      "type": "multipleChoice",
-     "question": "Which sentence turns a state into a behaviour?",
+     "question": "Which sentence turns a state into a behavior?",
      "options": [
       "He's rude.",
       "He was rude.",

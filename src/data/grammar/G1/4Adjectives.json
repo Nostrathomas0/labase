@@ -355,7 +355,7 @@
     },
     {
      "type": "gapFill",
-     "template": "Text message: Sorry I was so _____ (polite) to your mum yesterday. I'll call her and apologise.",
+     "template": "Text message: Sorry I was so _____ (polite) to your mum yesterday. I'll call her and apologize.",
      "correctAnswers": [
       "impolite"
      ]

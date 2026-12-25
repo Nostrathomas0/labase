@@ -1390,7 +1390,7 @@
        "correct": true
       },
       {
-       "text": "centre",
+       "text": "center",
        "feedback": "It describes the nouns after it.",
        "correct": true
       },
@@ -1462,7 +1462,7 @@
      ],
      "keyWords": [
       "car",
-      "centre",
+      "center",
       "city",
       "park",
       "ten-minute"
@@ -1843,8 +1843,8 @@
      "type": "gapFill",
      "template": "Headline: City _____ car park to close for repairs",
      "correctAnswers": [
-      "centre",
-      "center"
+      "center",
+      "centre"
      ]
     }
    ]

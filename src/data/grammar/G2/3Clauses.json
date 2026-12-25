@@ -120,9 +120,9 @@
     },
     {
      "type": "multipleChoice",
-     "question": "Every Friday, my grandparents play cards with their neighbours. Who is playing?",
+     "question": "Every Friday, my grandparents play cards with their neighbors. Who is playing?",
      "options": [
-      "their neighbours",
+      "their neighbors",
       "Every Friday",
       "my grandparents",
       "cards"
@@ -138,7 +138,7 @@
     },
     {
      "type": "wordBank",
-     "paragraph": "My sister _____ in Berlin. Her two cats _____ the flat, and the neighbour who feeds them _____ very kind.",
+     "paragraph": "My sister _____ in Berlin. Her two cats _____ the flat, and the neighbor who feeds them _____ very kind.",
      "wordBank": [
       "lives",
       "rule",
@@ -206,7 +206,7 @@
       },
       {
        "text": "with",
-       "feedback": "Still part of the subject: the man with the grey dog.",
+       "feedback": "Still part of the subject: the man with the gray dog.",
        "correct": false
       },
       {
@@ -215,7 +215,7 @@
        "correct": false
       },
       {
-       "text": "grey",
+       "text": "gray",
        "feedback": "Part of the subject.",
        "correct": false
       },
@@ -299,10 +299,10 @@
      "options": [
       "Every morning before work.",
       "Running in the park.",
-      "My neighbour runs in the park.",
+      "My neighbor runs in the park.",
       "Park."
      ],
-     "correctAnswer": "My neighbour runs in the park."
+     "correctAnswer": "My neighbor runs in the park."
     }
    ]
   },
