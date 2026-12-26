@@ -1,0 +1,582 @@
+{
+ "id": "en-grammar-g3-semi-modals",
+ "title": "Semi-modals",
+ "topic": "Semi-modals",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Semi-modals do a modal's job with a main verb's body. They mean what modals mean, but they're built from ordinary verbs plus to. Because they're half main verb, most of them change for person and tense, and many need do in questions; a true modal never does.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the semi-modals.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "have to",
+       "feedback": "Obligation, built from have + to.",
+       "correct": true
+      },
+      {
+       "text": "work",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "late,",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "need to",
+       "feedback": "Necessity, built from need + to.",
+       "correct": true
+      },
+      {
+       "text": "pick",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "kids,",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "we're",
+       "feedback": "The be part of be supposed to. Choose supposed to.",
+       "correct": false
+      },
+      {
+       "text": "supposed to",
+       "feedback": "be supposed to: an expectation.",
+       "correct": true
+      },
+      {
+       "text": "call",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      },
+      {
+       "text": "Grandma.",
+       "feedback": "Not a semi-modal.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "have to",
+      "need to",
+      "supposed to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ she have to work on Saturday?",
+     "options": [
+      "Has",
+      "Is",
+      "Does",
+      "Must"
+     ],
+     "correctAnswer": "Does"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ to finish this report by Friday, or my boss will be upset.",
+     "correctAnswers": [
+      "have",
+      "need",
+      "ought",
+      "want",
+      "hope",
+      "plan",
+      "am going",
+      "'ve got",
+      "am supposed",
+      "am trying"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The museum has a strict rule: visitors _____ leave their backpacks at the front desk.",
+     "correctAnswers": [
+      "have to",
+      "need to",
+      "must",
+      "should",
+      "are supposed to",
+      "ought to",
+      "are asked to",
+      "are expected to",
+      "are required to",
+      "are told to"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "We _____ supposed to be there at eight, but we're always late.",
+     "correctAnswers": [
+      "are",
+      "'re",
+      "were"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "be going to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "be going to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "We're gonna need a bigger boat. (Chief Brody, Jaws, 1975)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Be going to is used when you've already made a decision. In speech, going to is often shortened to gonna.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that's about the future, not movement.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We're",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "Here going is movement: going back to the lake.",
+       "correct": false
+      },
+      {
+       "text": "back",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "lake",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "this",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "summer,",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "this",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "time",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "gonna",
+       "feedback": "The future going to, melted into one word.",
+       "correct": true
+      },
+      {
+       "text": "catch",
+       "feedback": "The main verb after gonna.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not about the future.",
+       "correct": false
+      },
+      {
+       "text": "fish.",
+       "feedback": "Not about the future.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "gonna"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ not going to apologize. I did nothing wrong.",
+     "correctAnswers": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My parents ___ going to sell the house this spring.",
+     "options": [
+      "is",
+      "be",
+      "am",
+      "are"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ they going to move to Chicago next year?",
+     "correctAnswers": [
+      "Are"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one can you say with gonna?",
+     "options": [
+      "I'm going to call her tonight.",
+      "I'm going to the store.",
+      "I'm going home.",
+      "Where are you going?"
+     ],
+     "correctAnswer": "I'm going to call her tonight."
+    }
+   ]
+  },
+  {
+   "title": "Plans and predictions",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Plans and predictions",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Be going to talks about plans already decided, and predictions based on evidence you can see now.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the predictions based on evidence.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Look at that line! We're going to wait for hours.",
+       "feedback": "Evidence: the line.",
+       "correct": true
+      },
+      {
+       "text": "We're going to visit my aunt in July.",
+       "feedback": "A plan.",
+       "correct": false
+      },
+      {
+       "text": "That ladder's going to fall!",
+       "feedback": "Evidence: it's wobbling.",
+       "correct": true
+      },
+      {
+       "text": "I'm going to learn the guitar this year.",
+       "feedback": "A plan.",
+       "correct": false
+      },
+      {
+       "text": "She's going to win; she's miles ahead.",
+       "feedback": "Evidence: the score.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Look at that line! We're going to wait for hours.",
+      "She's going to win; she's miles ahead.",
+      "That ladder's going to fall!"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a plan, not a prediction?",
+     "options": [
+      "It's going to snow tonight.",
+      "He's going to be late; the traffic's terrible.",
+      "I'm going to repaint my bedroom.",
+      "You're going to love this song."
+     ],
+     "correctAnswer": "I'm going to repaint my bedroom."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's 4–0 with two minutes left. Our team ___ win.",
+     "options": [
+      "will to",
+      "is win",
+      "going to",
+      "is going to"
+     ],
+     "correctAnswer": "is going to"
+    },
+    {
+     "type": "gapFill",
+     "template": "Watch out! That glass is going to _____!",
+     "correctAnswers": [
+      "fall",
+      "break",
+      "drop",
+      "tip over",
+      "spill",
+      "smash",
+      "fall over",
+      "topple"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "We've saved for two years. Next summer, we're going to _____ Japan.",
+     "correctAnswers": [
+      "visit",
+      "see",
+      "explore",
+      "tour",
+      "travel to",
+      "fly to",
+      "go to"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plans that changed: was / were going to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Plans that changed: was / were going to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Going to shows a plan or intention, and it can move into the past as was or were going to, for intentions that didn't go as planned. In speech, was is often stressed, because it didn't happen.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the plan that didn't happen.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Part of was going to. Choose the plan.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "paint",
+       "feedback": "The plan: was going to paint.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "fence,",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "rained,",
+       "feedback": "What got in the way.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "watched",
+       "feedback": "What happened instead.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "movie",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "instead.",
+       "feedback": "Not the plan.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "paint"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "They were going to get married in June, _____ they postponed it until fall.",
+     "correctAnswers": [
+      "but",
+      "yet",
+      "and then",
+      "then"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We ___ going to drive, but the car broke down.",
+     "options": [
+      "was",
+      "are",
+      "were",
+      "been"
+     ],
+     "correctAnswer": "were"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ going to call you last night, but I fell asleep on the couch.",
+     "correctAnswers": [
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence shows a plan that changed?",
+     "options": [
+      "I was going to call you, but my phone died.",
+      "I'm going to call you.",
+      "I called you.",
+      "I'll call you."
+     ],
+     "correctAnswer": "I was going to call you, but my phone died."
+    }
+   ]
+  }
+ ]
+}

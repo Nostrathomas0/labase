@@ -1,0 +1,564 @@
+{
+ "id": "en-grammar-g3-future",
+ "title": "Future",
+ "topic": "Future",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The best way to predict the future is to invent it. (Alan Kay, computer scientist, 1971)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The future has no tense in English. Events happening after the present use present continuous, modals, or semi-modals. The ways to talk about the future differ by function. Promises and decisions use will. Schedules, arrangements and plans use verb forms in the present. Requests, possibilities, abilities and predictions can be expressed with different kinds of helping verbs.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that point to the future.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "flight",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "leaves",
+       "feedback": "A schedule: present simple.",
+       "correct": true
+      },
+      {
+       "text": "at",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "six,",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "The helper be, not the verb that carries the future.",
+       "correct": false
+      },
+      {
+       "text": "meeting",
+       "feedback": "An arrangement: present continuous.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "cousin",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "Denver,",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "we're",
+       "feedback": "The helper be, not the verb that carries the future.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "going to: a plan.",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "hike",
+       "feedback": "A plan: going to + hike.",
+       "correct": true
+      },
+      {
+       "text": "all",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      },
+      {
+       "text": "weekend.",
+       "feedback": "Not a verb about the future.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "going",
+      "hike",
+      "leaves",
+      "meeting"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is about the future?",
+     "options": [
+      "I'm reading a great book.",
+      "The museum opened at nine.",
+      "The museum opens at nine tomorrow.",
+      "Museums open at nine."
+     ],
+     "correctAnswer": "The museum opens at nine tomorrow."
+    },
+    {
+     "type": "gapFill",
+     "template": "My piano lesson _____ at four tomorrow, so I can't come.",
+     "correctAnswers": [
+      "starts",
+      "is",
+      "begins",
+      "'s",
+      "is starting",
+      "'s starting",
+      "will start",
+      "'ll start",
+      "will be",
+      "'ll be"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a promise?",
+     "options": [
+      "I'm going to the gym.",
+      "I'll pay you back on Friday.",
+      "The gym closes at ten.",
+      "I'm meeting Jo at the gym."
+     ],
+     "correctAnswer": "I'll pay you back on Friday."
+    },
+    {
+     "type": "gapFill",
+     "template": "Can you _____ me move on Saturday? I'm getting a new apartment.",
+     "correctAnswers": [
+      "help",
+      "help out"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Will",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Will",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "No, I will be the pattern of all patience; I will say nothing. (Shakespeare, King Lear)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The speaker says will before the main verb to make a promise, offer, challenge or bet. This word has been used over millennia of Germanic languages to express want, volition and a verbal contract. Will is a modal verb, so it doesn't change form and always turns the following verb into its root.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the correct sentences.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She will help you.",
+       "feedback": "will + root.",
+       "correct": true
+      },
+      {
+       "text": "She will helps you.",
+       "feedback": "After will, the root: help.",
+       "correct": false
+      },
+      {
+       "text": "She wills help you.",
+       "feedback": "will never takes -s.",
+       "correct": false
+      },
+      {
+       "text": "She will to help you.",
+       "feedback": "No to after will.",
+       "correct": false
+      },
+      {
+       "text": "Will she help you?",
+       "feedback": "will moves first in the question.",
+       "correct": true
+      },
+      {
+       "text": "She'll help you.",
+       "feedback": "The contraction.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "She will help you.",
+      "She'll help you.",
+      "Will she help you?"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ race you to the bottom of the hill! Loser washes the car.",
+     "correctAnswers": [
+      "'ll",
+      "will",
+      "can",
+      "'m going to",
+      "am going to",
+      "'m gonna",
+      "bet I can"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Your neighbor's bags look heavy. What do you say?",
+     "options": [
+      "I'm going to carry one.",
+      "I carry one for you.",
+      "I'll carry one for you.",
+      "I'm carrying one."
+     ],
+     "correctAnswer": "I'll carry one for you."
+    },
+    {
+     "type": "gapFill",
+     "template": "Tomorrow she will _____ her new job at the hospital. She's nervous, but excited.",
+     "correctAnswers": [
+      "start",
+      "begin",
+      "take up",
+      "be starting",
+      "finally start",
+      "officially start"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a challenge?",
+     "options": [
+      "I'll beat you at chess this time!",
+      "I'll text you when I land.",
+      "I'll take the window seat.",
+      "I'll be there by six."
+     ],
+     "correctAnswer": "I'll beat you at chess this time!"
+    }
+   ]
+  },
+  {
+   "title": "Contractions: 'll and won't",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Contractions: 'll and won't",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Will can join any subject pronoun as 'll, and in speech it joins nouns too. Its negative, will not, shortens to won't, an old form that changed its vowel instead of following the usual n't pattern. Saying will not in full sounds formal or firm, so it's kept for refusals and emphasis. The contraction never ends a sentence: in short answers, will stays whole.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the contractions of will.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It'll",
+       "feedback": "it + will.",
+       "correct": true
+      },
+      {
+       "text": "rain",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "later,",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "we'll",
+       "feedback": "we + will.",
+       "correct": true
+      },
+      {
+       "text": "stay",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "home,",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "kids",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "won't",
+       "feedback": "will + not.",
+       "correct": true
+      },
+      {
+       "text": "be",
+       "feedback": "The root after won't.",
+       "correct": false
+      },
+      {
+       "text": "happy",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "about",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      },
+      {
+       "text": "it.",
+       "feedback": "Not a contraction of will.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "It'll",
+      "we'll",
+      "won't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Will you come to the game on Sunday? B: Yes, ___",
+     "options": [
+      "I'll.",
+      "I won't.",
+      "I do.",
+      "I will."
+     ],
+     "correctAnswer": "I will."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses a contraction of will correctly?",
+     "options": [
+      "Yes, I'll.",
+      "I willn't go.",
+      "The train'll be late.",
+      "I won't to go."
+     ],
+     "correctAnswer": "The train'll be late."
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm sorry, but I _____ lend you my car again. Not after last time.",
+     "correctAnswers": [
+      "won't",
+      "will not",
+      "can't",
+      "cannot",
+      "'m not going to",
+      "am not going to",
+      "'m not gonna",
+      "refuse to"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The bus _____ be late again tonight. It always is.",
+     "correctAnswers": [
+      "will",
+      "'ll",
+      "is going to",
+      "'s going to",
+      "is gonna",
+      "might",
+      "may",
+      "could",
+      "is probably going to"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Be going to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Be going to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Be going to is used when a future event is already arranged, or when there's evidence now to predict it. Unlike will, it shows the decision was made before the moment of speaking, so it's the natural choice for intentions you've already thought through. In speech, going to often melts into gonna, but only when it's about the future.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where going to fits best.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Look at that sky. It's going to storm.",
+       "feedback": "Evidence you can see now.",
+       "correct": true
+      },
+      {
+       "text": "The phone's ringing. I'm going to get it.",
+       "feedback": "Decided on the spot: I'll get it.",
+       "correct": false
+      },
+      {
+       "text": "We've booked a cabin. We're going to stay a week.",
+       "feedback": "Already arranged.",
+       "correct": true
+      },
+      {
+       "text": "Watch out! You're going to fall!",
+       "feedback": "Evidence you can see now.",
+       "correct": true
+      },
+      {
+       "text": "Wait, I'm going to help you with those bags.",
+       "feedback": "An offer on the spot: I'll help you.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Look at that sky. It's going to storm.",
+      "Watch out! You're going to fall!",
+      "We've booked a cabin. We're going to stay a week."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm _____ to quit my job and travel for a year. I've already told my boss.",
+     "correctAnswers": [
+      "going",
+      "planning",
+      "about",
+      "hoping",
+      "deciding",
+      "getting ready"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's bought paint and brushes. She ___ the kitchen this weekend.",
+     "options": [
+      "will paint",
+      "is going to paint",
+      "paints",
+      "going to paint"
+     ],
+     "correctAnswer": "is going to paint"
+    },
+    {
+     "type": "gapFill",
+     "template": "Look at those dark clouds. It's going to _____.",
+     "correctAnswers": [
+      "rain",
+      "storm",
+      "pour",
+      "snow",
+      "thunder",
+      "hail",
+      "pour down",
+      "rain soon",
+      "be stormy",
+      "get windy"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: We're out of printer paper. B: Oh, I ___ get some on my way home.",
+     "options": [
+      "'m going to",
+      "get",
+      "'m getting",
+      "'ll"
+     ],
+     "correctAnswer": "'ll"
+    }
+   ]
+  }
+ ]
+}

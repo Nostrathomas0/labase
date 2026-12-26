@@ -1,0 +1,545 @@
+{
+ "id": "en-grammar-g3-modals",
+ "title": "Modal verbs",
+ "topic": "Modal verbs",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Whereof one cannot speak, thereof one must be silent. (Ludwig Wittgenstein, Tractatus, 1922)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Modal verbs sit in front of the main verb and change how it's meant: ability, permission, obligation, or how sure the speaker is. How sure runs on a scale, from sure it is to sure it isn't; later pages walk through it. Modals never change form: no -s, no -ed, and no to after them.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the correct sentences.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She can swim.",
+       "feedback": "modal + root.",
+       "correct": true
+      },
+      {
+       "text": "She cans swim.",
+       "feedback": "Modals never take -s.",
+       "correct": false
+      },
+      {
+       "text": "She can to swim.",
+       "feedback": "No to after a modal.",
+       "correct": false
+      },
+      {
+       "text": "She might come.",
+       "feedback": "modal + root.",
+       "correct": true
+      },
+      {
+       "text": "She musts leave.",
+       "feedback": "Modals never take -s.",
+       "correct": false
+      },
+      {
+       "text": "Should I call him?",
+       "feedback": "The modal moves first in a question.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "She can swim.",
+      "She might come.",
+      "Should I call him?"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "You look exhausted. You _____ go to bed early tonight.",
+     "correctAnswers": [
+      "should",
+      "could",
+      "might",
+      "must",
+      "can",
+      "ought to",
+      "need to",
+      "have to",
+      "had better",
+      "'d better",
+      "really should",
+      "should probably",
+      "probably should",
+      "might want to",
+      "may want to",
+      "might as well",
+      "could always",
+      "really need to",
+      "really ought to",
+      "must really"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "He coulds play the violin.",
+      "He could plays the violin.",
+      "He could to play the violin.",
+      "He could play the violin."
+     ],
+     "correctAnswer": "He could play the violin."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which word is a modal verb?",
+     "options": [
+      "want",
+      "need",
+      "might",
+      "going"
+     ],
+     "correctAnswer": "might"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ I borrow your umbrella? It's pouring outside.",
+     "correctAnswers": [
+      "Can",
+      "Could",
+      "May"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "can",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "can",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Can expresses ability, permission or offers. It leaves a possibility open, rather than locking it in like will. Unlike will, it doesn't contract with the subject, which keeps its form clear. It has two negative forms, can't and cannot.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the can that's about ability.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Can",
+       "feedback": "Permission: asking to sit.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "sit",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "here?",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "can",
+       "feedback": "Ability: I'm able to see.",
+       "correct": true
+      },
+      {
+       "text": "see",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "stage",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "better,",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "can",
+       "feedback": "Permission or an offer: you're allowed to have my seat.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not about ability.",
+       "correct": false
+      },
+      {
+       "text": "seat.",
+       "feedback": "Not about ability.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "can"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is an offer?",
+     "options": [
+      "Can you swim?",
+      "Can I leave early?",
+      "I can carry that for you.",
+      "You can't park here."
+     ],
+     "correctAnswer": "I can carry that for you."
+    },
+    {
+     "type": "gapFill",
+     "template": "My little brother _____ count to a hundred, but he can't tie his shoes yet.",
+     "correctAnswers": [
+      "can",
+      "is able to",
+      "knows how to",
+      "can already",
+      "is learning to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My grandmother ___ use a smartphone. She sends emojis all day.",
+     "options": [
+      "can",
+      "can't",
+      "cans",
+      "can to"
+     ],
+     "correctAnswer": "can"
+    },
+    {
+     "type": "gapFill",
+     "template": "Sorry, I _____ come to your party. I have to work.",
+     "correctAnswers": [
+      "can't",
+      "cannot",
+      "won't",
+      "'m not able to",
+      "am unable to",
+      "won't be able to",
+      "really can't"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ability: can, could",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Ability: can, could",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Can is ability now; could is ability in the past. For one success on one occasion, could won't do: use managed to or was able to. Couldn't works either way.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that people really say.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I might be able to help you later.",
+       "feedback": "Standard English: might + be able to.",
+       "correct": true
+      },
+      {
+       "text": "I might could help you later.",
+       "feedback": "Heard in the American South: might could means might be able to.",
+       "correct": true
+      },
+      {
+       "text": "I could might help you later.",
+       "feedback": "Even double-modal speakers put might first.",
+       "correct": false
+      },
+      {
+       "text": "We might should leave before the storm.",
+       "feedback": "Southern US: might should means maybe we should.",
+       "correct": true
+      },
+      {
+       "text": "I'll can come tomorrow.",
+       "feedback": "Standard English: I'll be able to come.",
+       "correct": false
+      },
+      {
+       "text": "You may can park out back.",
+       "feedback": "Southern US: may can means you're probably allowed to.",
+       "correct": true
+      },
+      {
+       "text": "She can could swim.",
+       "feedback": "Nobody stacks can and could.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I might be able to help you later.",
+      "I might could help you later.",
+      "We might should leave before the storm.",
+      "You may can park out back."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The door was stuck, but after ten minutes we ___ open it.",
+     "options": [
+      "could",
+      "managed to",
+      "can",
+      "can't"
+     ],
+     "correctAnswer": "managed to"
+    },
+    {
+     "type": "gapFill",
+     "template": "We looked everywhere, but we _____ find the keys.",
+     "correctAnswers": [
+      "couldn't",
+      "could not",
+      "didn't",
+      "weren't able to",
+      "still couldn't",
+      "just couldn't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "As a teenager, my dad ___ dunk a basketball, but now his knees hurt.",
+     "options": [
+      "can",
+      "managed to",
+      "could",
+      "was able"
+     ],
+     "correctAnswer": "could"
+    },
+    {
+     "type": "gapFill",
+     "template": "When she was young, she _____ run a mile in six minutes.",
+     "correctAnswers": [
+      "could",
+      "was able to",
+      "used to",
+      "would",
+      "managed to"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Permission and requests",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Permission and requests",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Can asks for permission, and could asks more politely. May is the formal one. The answer drops the politeness.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the most formal word.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Can",
+       "feedback": "Everyday.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "come",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "in?",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "Could",
+       "feedback": "Polite, but not formal.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "sit",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "down?",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "May",
+       "feedback": "The formal one.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "ask",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "question?",
+       "feedback": "Not a modal.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "May"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Exam rules: Students _____ not use their phones during the test.",
+     "correctAnswers": [
+      "may",
+      "must",
+      "should",
+      "can",
+      "are",
+      "do",
+      "are allowed to",
+      "are permitted to"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ you close the window, please? It's freezing in here.",
+     "correctAnswers": [
+      "Could",
+      "Can",
+      "Would",
+      "Will"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which request is the most polite?",
+     "options": [
+      "Can you pass the remote?",
+      "Could you pass the remote, please?",
+      "You pass the remote.",
+      "Pass the remote."
+     ],
+     "correctAnswer": "Could you pass the remote, please?"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Could I use your phone? B: ___",
+     "options": [
+      "Yes, you could.",
+      "Yes, of course you can.",
+      "Yes, you may could.",
+      "Yes, I could."
+     ],
+     "correctAnswer": "Yes, of course you can."
+    }
+   ]
+  }
+ ]
+}

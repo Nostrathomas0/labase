@@ -1,0 +1,515 @@
+{
+ "id": "en-grammar-g3-perfect",
+ "title": "The Perfect Aspect",
+ "topic": "The Perfect Aspect",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The past is never dead. It's not even past. (William Faulkner, Requiem for a Nun, 1951)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The perfect shows a connection back in time: the auxiliary have, then the next verb in its third form. In the verb chain, the perfect comes after the tense and before the main verb. In longer chains, have slots in after the modal and before the continuous.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the auxiliary have.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "The perfect: has + V3.",
+       "correct": true
+      },
+      {
+       "text": "lived",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "Boston,",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "might",
+       "feedback": "The modal, before have.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "After the modal: have + V3.",
+       "correct": true
+      },
+      {
+       "text": "met",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "cousin",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      },
+      {
+       "text": "there.",
+       "feedback": "Not the auxiliary have.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "has",
+      "have"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ finished my homework. Can I go out now?",
+     "correctAnswers": [
+      "have",
+      "'ve",
+      "just"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one has the perfect in it?",
+     "options": [
+      "I am working.",
+      "I have a car.",
+      "I had dinner early.",
+      "I have seen that movie."
+     ],
+     "correctAnswer": "I have seen that movie."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where does have go in a long verb chain?",
+     "options": [
+      "before the modal",
+      "after the modal, before be",
+      "after the main verb",
+      "at the end of the sentence"
+     ],
+     "correctAnswer": "after the modal, before be"
+    },
+    {
+     "type": "gapFill",
+     "template": "She must _____ left early. Her coat's gone.",
+     "correctAnswers": [
+      "have"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Form",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Form",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The perfect is have + V3. Have takes the tense and the person; the main verb freezes in its third form. Have is the operator, so it does the work in questions and negatives. In speech, it shrinks to 've, 's and 'd.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the correct sentences.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She has gone home.",
+       "feedback": "has + V3.",
+       "correct": true
+      },
+      {
+       "text": "She have gone home.",
+       "feedback": "she takes has.",
+       "correct": false
+      },
+      {
+       "text": "She has went home.",
+       "feedback": "The V3 is gone.",
+       "correct": false
+      },
+      {
+       "text": "Has she gone home?",
+       "feedback": "have is the operator: it moves first.",
+       "correct": true
+      },
+      {
+       "text": "She hasn't gone home.",
+       "feedback": "The operator takes not.",
+       "correct": true
+      },
+      {
+       "text": "She doesn't have gone home.",
+       "feedback": "have is the operator, so no do: she hasn't gone.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Has she gone home?",
+      "She has gone home.",
+      "She hasn't gone home."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In which sentence does 's mean has?",
+     "options": [
+      "She's finishing.",
+      "She's finished.",
+      "She'd finished.",
+      "She's tired."
+     ],
+     "correctAnswer": "She's finished."
+    },
+    {
+     "type": "gapFill",
+     "template": "My brother _____ called me back yet. I'll try again later.",
+     "correctAnswers": [
+      "hasn't",
+      "has not",
+      "still hasn't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ you ever seen the ocean?",
+     "options": [
+      "Did",
+      "Has",
+      "Have",
+      "Are"
+     ],
+     "correctAnswer": "Have"
+    },
+    {
+     "type": "gapFill",
+     "template": "They've _____ (write) three books together.",
+     "correctAnswers": [
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Experience",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Experience",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I have measured out my life with coffee spoons. (T. S. Eliot, Prufrock, 1915)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The present perfect counts what's happened in your life up to now, without saying when. The moment you add a time, the story moves back to the past simple.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that counts life experience.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I've",
+       "feedback": "The helper. Choose the V3.",
+       "correct": false
+      },
+      {
+       "text": "climbed",
+       "feedback": "No time given: life experience, present perfect.",
+       "correct": true
+      },
+      {
+       "text": "Mount",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      },
+      {
+       "text": "Fuji,",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      },
+      {
+       "text": "last",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      },
+      {
+       "text": "year",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      },
+      {
+       "text": "visited",
+       "feedback": "A finished time, last year: past simple.",
+       "correct": false
+      },
+      {
+       "text": "Peru.",
+       "feedback": "Not the experience verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "climbed"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She ___ on a plane. She'd love to fly someday.",
+     "options": [
+      "is never",
+      "hasn't went",
+      "doesn't go",
+      "has never been"
+     ],
+     "correctAnswer": "has never been"
+    },
+    {
+     "type": "gapFill",
+     "template": "This is the most beautiful place I've _____ seen.",
+     "correctAnswers": [
+      "ever"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence tells you when it happened?",
+     "options": [
+      "I saw the Eiffel Tower in 2019.",
+      "I've seen the Eiffel Tower.",
+      "I've never seen the Eiffel Tower.",
+      "Have you seen the Eiffel Tower?"
+     ],
+     "correctAnswer": "I saw the Eiffel Tower in 2019."
+    },
+    {
+     "type": "gapFill",
+     "template": "I've _____ to Japan three times, and I'd go again tomorrow.",
+     "correctAnswers": [
+      "been",
+      "traveled",
+      "flown",
+      "gone"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Present perfect or past simple?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Present perfect or past simple?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Same event, two pictures. The past simple puts it at a finished time; the present perfect connects it to now. The test is the time word: finished times close the door on the past, and open times leave it open.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the time words that close the door on the past.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I've",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "worked",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "here",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "since March,",
+       "feedback": "Open: it reaches up to now.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "started",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "last",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "job",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "in 2015",
+       "feedback": "A finished time: past simple.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "quit",
+       "feedback": "Not a time word.",
+       "correct": false
+      },
+      {
+       "text": "last summer.",
+       "feedback": "A finished time: past simple.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "in 2015",
+      "last summer."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "We _____ in Seattle for five years, and then we moved to Miami.",
+     "correctAnswers": [
+      "lived",
+      "stayed",
+      "were",
+      "worked"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A: Have you finished the book _____? B: No, I'm only on chapter three.",
+     "correctAnswers": [
+      "yet",
+      "already"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which time words go with the present perfect?",
+     "options": [
+      "last Tuesday",
+      "so far",
+      "in 2010",
+      "yesterday"
+     ],
+     "correctAnswer": "so far"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I ___ my wallet yesterday, and I still haven't found it.",
+     "options": [
+      "have lost",
+      "was losing",
+      "lost",
+      "had lost"
+     ],
+     "correctAnswer": "lost"
+    }
+   ]
+  }
+ ]
+}

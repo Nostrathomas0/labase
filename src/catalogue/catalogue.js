@@ -12,6 +12,7 @@
 export const LEVELS = [
   { id: 'G1', label: 'Group 1 - Nouns to Adjectives' },
   { id: 'G2', label: 'Group 2 - Auxiliaries to Adverbs' },
+  { id: 'G3', label: 'Group 3 - Future to the Perfect Aspect' },
   { id: 'A1', label: 'A1 - Beginner' },
   { id: 'A2', label: 'A2 - Elementary' },
   { id: 'B1', label: 'B1 - Pre-Intermediate' },
@@ -50,6 +51,18 @@ export const LESSONS = [
   { id: 'en-grammar-g2-adverbs', level: 'G2', slug: 'adverbs', title: 'Adverbs',
     layout: 'standard', premium: false, progress: { level: 'G2', topic: 'adverbs' },
     load: () => import('../data/grammar/G2/4Adverbs.json') },
+  { id: 'en-grammar-g3-future', level: 'G3', slug: 'future', title: 'Future',
+    layout: 'standard', premium: false, progress: { level: 'G3', topic: 'future' },
+    load: () => import('../data/grammar/G3/1Future.json') },
+  { id: 'en-grammar-g3-modals', level: 'G3', slug: 'modals', title: 'Modal verbs',
+    layout: 'standard', premium: false, progress: { level: 'G3', topic: 'modals' },
+    load: () => import('../data/grammar/G3/2Modals.json') },
+  { id: 'en-grammar-g3-semi-modals', level: 'G3', slug: 'semi-modals', title: 'Semi-modals',
+    layout: 'standard', premium: false, progress: { level: 'G3', topic: 'semi-modals' },
+    load: () => import('../data/grammar/G3/3SemiModals.json') },
+  { id: 'en-grammar-g3-perfect', level: 'G3', slug: 'perfect', title: 'The Perfect Aspect',
+    layout: 'standard', premium: false, progress: { level: 'G3', topic: 'perfect' },
+    load: () => import('../data/grammar/G3/4Perfect.json') },
 
   // ── A1 ──────────────────────────────────────────────
   { id: 'en-grammar-a1-nouns', level: 'A1', slug: 'nouns', title: 'Nouns & Pronouns',
