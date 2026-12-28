@@ -503,6 +503,1768 @@
      "correctAnswer": "I asked her to stop humming."
     }
    ]
+  },
+  {
+   "title": "Verbs that do either, with a change of meaning",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Verbs that do either, with a change of meaning",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Do. Or do not. There is no try. (Yoda, The Empire Strikes Back, 1980)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A few verbs grind out both forms, and the meaning splits along the forward/backward line. With -ing, the action ceases back. With to after, it's an infinitive ahead.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that's already behind you.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'll",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "never",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "forget",
+       "feedback": "The verb that decides: -ing looks back, to looks ahead.",
+       "correct": false
+      },
+      {
+       "text": "meeting",
+       "feedback": "forget + -ing: the meeting already happened.",
+       "correct": true
+      },
+      {
+       "text": "your",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "mother,",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "try",
+       "feedback": "try + to: an effort, still ahead.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "forget",
+       "feedback": "The verb that decides: -ing looks back, to looks ahead.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the action behind you.",
+       "correct": false
+      },
+      {
+       "text": "soup.",
+       "feedback": "A noun. Unforgettable, sadly.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "meeting"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "+ -ing",
+      "+ to"
+     ],
+     "rows": [
+      {
+       "header": "remember",
+       "blanks": [
+        "something you did",
+        "something you need to do"
+       ]
+      },
+      {
+       "header": "stop",
+       "blanks": [
+        "quit the activity",
+        "pause to do something else"
+       ]
+      },
+      {
+       "header": "try",
+       "blanks": [
+        "test it and see",
+        "make an effort"
+       ]
+      },
+      {
+       "header": "regret",
+       "blanks": [
+        "sorry about the past",
+        "sorry to announce"
+       ]
+      },
+      {
+       "header": "forget",
+       "blanks": [
+        "lose the memory of doing it",
+        "not do what you meant to"
+       ]
+      }
+     ],
+     "tokens": [
+      "lose the memory of doing it",
+      "something you need to do",
+      "quit the activity",
+      "pause to do something else",
+      "test it and see",
+      "make an effort",
+      "something you did",
+      "not do what you meant to",
+      "sorry about the past",
+      "sorry to announce"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Did you remember ___ the stove off?",
+     "options": [
+      "turning",
+      "to turn",
+      "turn",
+      "turned"
+     ],
+     "correctAnswer": "to turn"
+    },
+    {
+     "type": "gapFill",
+     "template": "We regret _____ you that the flight has been canceled.",
+     "correctAnswers": [
+      "to tell",
+      "to inform",
+      "to say to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He stopped ___ to answer his phone.",
+     "options": [
+      "to walk",
+      "walk",
+      "walked",
+      "walking"
+     ],
+     "correctAnswer": "walking"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "trying",
+      "Stop",
+      "me.",
+      "to",
+      "impress"
+     ],
+     "correctOrder": [
+      "Stop",
+      "trying",
+      "to",
+      "impress",
+      "me."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb keeps the same meaning with -ing or to?",
+     "options": [
+      "start",
+      "remember",
+      "stop",
+      "forget"
+     ],
+     "correctAnswer": "start"
+    },
+    {
+     "type": "gapFill",
+     "template": "If the remote doesn't work, try _____ the batteries.",
+     "correctAnswers": [
+      "changing",
+      "replacing",
+      "taking out",
+      "swapping",
+      "removing",
+      "switching"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I stopped smoking.",
+       "right": "I quit."
+      },
+      {
+       "left": "I stopped to smoke.",
+       "right": "I paused to have a cigarette."
+      },
+      {
+       "left": "I tried calling.",
+       "right": "I called to see if it would work."
+      },
+      {
+       "left": "I tried to call.",
+       "right": "I made the effort; maybe it failed."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'll never forget ___ the Grand Canyon for the first time.",
+     "options": [
+      "to see",
+      "seeing",
+      "see",
+      "saw"
+     ],
+     "correctAnswer": "seeing"
+    }
+   ]
+  },
+  {
+   "title": "The infinitive of purpose",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "The infinitive of purpose",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To boldly go where no man has gone before. (Star Trek, 1966)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "To say why someone does something, use to. In order to and so as to are more formal. For + -ing gives the purpose of a thing, not a person. For to + root is never right.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I went to the pharmacy to buy aspirin.",
+       "feedback": "to + root: why.",
+       "correct": true
+      },
+      {
+       "text": "I went to the pharmacy for buy aspirin.",
+       "feedback": "A person's why: to buy.",
+       "correct": false
+      },
+      {
+       "text": "This app is for tracking your sleep.",
+       "feedback": "for + -ing: what a thing is for.",
+       "correct": true
+      },
+      {
+       "text": "We came here for to relax.",
+       "feedback": "For to + root is never right.",
+       "correct": false
+      },
+      {
+       "text": "He saved for months in order to buy a drone.",
+       "feedback": "in order to: formal why.",
+       "correct": true
+      },
+      {
+       "text": "She's learning Korean so as to read comics in the original.",
+       "feedback": "so as to: formal why.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "He saved for months in order to buy a drone.",
+      "I went to the pharmacy to buy aspirin.",
+      "She's learning Korean so as to read comics in the original.",
+      "This app is for tracking your sleep."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "to or for?",
+      "Next comes"
+     ],
+     "rows": [
+      {
+       "header": "I called ___ say sorry.",
+       "blanks": [
+        "to",
+        "a root"
+       ]
+      },
+      {
+       "header": "This brush is ___ cleaning shoes.",
+       "blanks": [
+        "for",
+        "an -ing form"
+       ]
+      },
+      {
+       "header": "She stepped out ___ some fresh air.",
+       "blanks": [
+        "for",
+        "a noun"
+       ]
+      },
+      {
+       "header": "We saved ___ buy a van.",
+       "blanks": [
+        "to",
+        "a root"
+       ]
+      },
+      {
+       "header": "Is this knife ___ cheese?",
+       "blanks": [
+        "for",
+        "a noun"
+       ]
+      },
+      {
+       "header": "These scissors are ___ cutting hair.",
+       "blanks": [
+        "for",
+        "an -ing form"
+       ]
+      }
+     ],
+     "tokens": [
+      "to",
+      "a noun",
+      "for",
+      "for",
+      "for",
+      "an -ing form",
+      "to",
+      "a noun",
+      "for",
+      "a root",
+      "a root",
+      "an -ing form"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm saving ___ a new laptop.",
+     "options": [
+      "to",
+      "for",
+      "for to",
+      "so as"
+     ],
+     "correctAnswer": "for"
+    },
+    {
+     "type": "gapFill",
+     "template": "She whispered so as _____ to wake the baby.",
+     "correctAnswers": [
+      "not"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My boss asked me ___ the report.",
+     "options": [
+      "for rewrite",
+      "for rewriting",
+      "rewrite",
+      "to rewrite"
+     ],
+     "correctAnswer": "to rewrite"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "order",
+      "in",
+      "She",
+      "to",
+      "studied",
+      "pass."
+     ],
+     "correctOrder": [
+      "She",
+      "studied",
+      "in",
+      "order",
+      "to",
+      "pass."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Why did you go to the bank? _____ open an account.",
+     "correctAnswers": [
+      "To",
+      "In order to",
+      "So as to",
+      "Just to",
+      "I wanted to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What's a corkscrew for?",
+     "options": [
+      "It's to opening wine.",
+      "It's for to open wine.",
+      "It's for opening wine.",
+      "It's for open wine."
+     ],
+     "correctAnswer": "It's for opening wine."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "to + root",
+       "right": "why a person does something"
+      },
+      {
+       "left": "for + -ing",
+       "right": "what a thing is for"
+      },
+      {
+       "left": "for + noun",
+       "right": "what you want to get"
+      },
+      {
+       "left": "in order to",
+       "right": "a formal why"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I left early ___ I wouldn't miss the game.",
+     "options": [
+      "so",
+      "to",
+      "for",
+      "in order"
+     ],
+     "correctAnswer": "so"
+    }
+   ]
+  },
+  {
+   "title": "Too and enough: adjective + to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Too and enough: adjective + to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Old enough to know better. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Many adjectives take an infinitive. Too + adjective + to verb the quantifying adverb at the beginning of the sentence negates it. To make a similar but positive meaning Adjective + enough + to means it's enough to let you. Watch the order: too goes before the adjective, enough after it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that stops it from happening.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "This",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "suitcase",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "too",
+       "feedback": "too + adjective + to: it can't happen.",
+       "correct": true
+      },
+      {
+       "text": "heavy",
+       "feedback": "The adjective after too.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "lift,",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "stubborn",
+       "feedback": "The adjective before enough.",
+       "correct": false
+      },
+      {
+       "text": "enough",
+       "feedback": "Adjective + enough + to: it can happen.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      },
+      {
+       "text": "try.",
+       "feedback": "Not the word that stops it.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "too"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "too or enough?",
+      "Can it happen?"
+     ],
+     "rows": [
+      {
+       "header": "The soup is ___ hot to eat.",
+       "blanks": [
+        "too",
+        "no"
+       ]
+      },
+      {
+       "header": "She's old ___ to drive.",
+       "blanks": [
+        "enough",
+        "yes"
+       ]
+      },
+      {
+       "header": "This room isn't big ___ for a party.",
+       "blanks": [
+        "enough",
+        "no"
+       ]
+      },
+      {
+       "header": "He's ___ tired to argue.",
+       "blanks": [
+        "too",
+        "no"
+       ]
+      },
+      {
+       "header": "We have ___ time to stop for lunch.",
+       "blanks": [
+        "enough",
+        "yes"
+       ]
+      },
+      {
+       "header": "The ice is thick ___ to walk on.",
+       "blanks": [
+        "enough",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "too",
+      "enough",
+      "yes",
+      "enough",
+      "no",
+      "no",
+      "yes",
+      "too",
+      "enough",
+      "enough",
+      "yes",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Is the coffee cool ___ to drink?",
+     "options": [
+      "too",
+      "very",
+      "enough",
+      "so"
+     ],
+     "correctAnswer": "enough"
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm too _____ to dance tonight.",
+     "correctAnswers": [
+      "tired",
+      "exhausted",
+      "old",
+      "shy",
+      "full",
+      "sore",
+      "sleepy",
+      "busy",
+      "nervous",
+      "embarrassed"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "She isn't enough tall to reach the shelf.",
+      "She is too short for reach the shelf.",
+      "She isn't tall enough to reach the shelf.",
+      "She is enough tall to reach it."
+     ],
+     "correctAnswer": "She isn't tall enough to reach the shelf."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "too",
+      "This",
+      "is",
+      "good",
+      "to",
+      "be",
+      "true."
+     ],
+     "correctOrder": [
+      "This",
+      "is",
+      "too",
+      "good",
+      "to",
+      "be",
+      "true."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He's too young to drive. What does it mean?",
+     "options": [
+      "He can't drive yet.",
+      "He drives very well.",
+      "He doesn't want to drive.",
+      "He has to drive."
+     ],
+     "correctAnswer": "He can't drive yet."
+    },
+    {
+     "type": "gapFill",
+     "template": "Nice _____ meet you!",
+     "correctAnswers": [
+      "to"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "too hot to drink",
+       "right": "it stops you"
+      },
+      {
+       "left": "cool enough to drink",
+       "right": "it lets you"
+      },
+      {
+       "left": "not big enough",
+       "right": "short of what you need"
+      },
+      {
+       "left": "too much sugar",
+       "right": "more than you want"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's easy ___.",
+     "options": [
+      "to forget",
+      "forget",
+      "for forget",
+      "forgot"
+     ],
+     "correctAnswer": "to forget"
+    }
+   ]
+  },
+  {
+   "title": "After prepositions",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "After prepositions",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The proof of the pudding is in the eating. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "After a preposition, a verb always takes -ing and the preposition particle in phrasal verbs gets you going off, or in, or around. The deep colloquial ties in phrasal verbs come from their particle much more than their verbs and these glacial meanings carry over to point verbs to adjectives.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the -ing words after a preposition.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Thanks",
+       "feedback": "Not an -ing after a preposition.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "The preposition. Choose the -ing after it.",
+       "correct": false
+      },
+      {
+       "text": "coming,",
+       "feedback": "for + -ing.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not an -ing after a preposition.",
+       "correct": false
+      },
+      {
+       "text": "sorry",
+       "feedback": "Not an -ing after a preposition.",
+       "correct": false
+      },
+      {
+       "text": "about",
+       "feedback": "The preposition. Choose the -ing after it.",
+       "correct": false
+      },
+      {
+       "text": "stepping",
+       "feedback": "about + -ing.",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "feedback": "A preposition of place: on your foot.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Not an -ing after a preposition.",
+       "correct": false
+      },
+      {
+       "text": "foot.",
+       "feedback": "Not an -ing after a preposition.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "coming,",
+      "stepping"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Preposition",
+      "Then"
+     ],
+     "rows": [
+      {
+       "header": "interested",
+       "blanks": [
+        "in",
+        "-ing"
+       ]
+      },
+      {
+       "header": "afraid",
+       "blanks": [
+        "of",
+        "-ing"
+       ]
+      },
+      {
+       "header": "decide",
+       "blanks": [
+        "—",
+        "to + root"
+       ]
+      },
+      {
+       "header": "look forward",
+       "blanks": [
+        "to",
+        "-ing"
+       ]
+      },
+      {
+       "header": "manage",
+       "blanks": [
+        "—",
+        "to + root"
+       ]
+      },
+      {
+       "header": "insist",
+       "blanks": [
+        "on",
+        "-ing"
+       ]
+      }
+     ],
+     "tokens": [
+      "-ing",
+      "of",
+      "-ing",
+      "-ing",
+      "in",
+      "to + root",
+      "-ing",
+      "—",
+      "on",
+      "to + root",
+      "—",
+      "to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm interested ___ joining the club.",
+     "options": [
+      "on",
+      "for",
+      "in",
+      "at"
+     ],
+     "correctAnswer": "in"
+    },
+    {
+     "type": "gapFill",
+     "template": "She left without _____ goodbye.",
+     "correctAnswers": [
+      "saying",
+      "even saying",
+      "waving"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "After ___ lunch, we went for a walk.",
+     "options": [
+      "having",
+      "have",
+      "to have",
+      "had"
+     ],
+     "correctAnswer": "having"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "forward",
+      "I'm",
+      "to",
+      "looking",
+      "you.",
+      "seeing"
+     ],
+     "correctOrder": [
+      "I'm",
+      "looking",
+      "forward",
+      "to",
+      "seeing",
+      "you."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "He's good at fix bikes.",
+      "He's good to fixing bikes.",
+      "He's good in fix bikes.",
+      "He's good at fixing bikes."
+     ],
+     "correctAnswer": "He's good at fixing bikes."
+    },
+    {
+     "type": "gapFill",
+     "template": "Thanks _____ helping me move.",
+     "correctAnswers": [
+      "for"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "before",
+       "right": "Before leaving, lock up."
+      },
+      {
+       "left": "instead of",
+       "right": "Instead of complaining, help."
+      },
+      {
+       "left": "by",
+       "right": "By practicing, you improve."
+      },
+      {
+       "left": "without",
+       "right": "Without thinking, he jumped."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which -ing comes after a preposition?",
+     "options": [
+      "She's waiting.",
+      "She's tired of waiting.",
+      "Waiting, she read a book.",
+      "The waiting room is full."
+     ],
+     "correctAnswer": "She's tired of waiting."
+    }
+   ]
+  },
+  {
+   "title": "Perfect and passive forms",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Perfect and passive forms",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I wanna be loved by you. (Helen Kane, song, 1928)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Gerunds and infinitives have their own chains. The perfect looks back at an earlier action. The passive form shows the action done to the subject. They follow the same order as the verb chain; they just start without tense.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the form that looks back at an earlier action.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the earlier action.",
+       "correct": false
+      },
+      {
+       "text": "regret",
+       "feedback": "The first verb.",
+       "correct": false
+      },
+      {
+       "text": "having lied,",
+       "feedback": "having + V3: the lie came first.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "Not the earlier action.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the earlier action.",
+       "correct": false
+      },
+      {
+       "text": "hate",
+       "feedback": "The first verb.",
+       "correct": false
+      },
+      {
+       "text": "being lectured",
+       "feedback": "Passive: something done to me, at the same time.",
+       "correct": false
+      },
+      {
+       "text": "about it.",
+       "feedback": "Not the earlier action.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "having lied,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Active or passive?",
+      "Earlier action?"
+     ],
+     "rows": [
+      {
+       "header": "She hates being interrupted.",
+       "blanks": [
+        "passive",
+        "no"
+       ]
+      },
+      {
+       "header": "I'm proud of having finished.",
+       "blanks": [
+        "active",
+        "yes"
+       ]
+      },
+      {
+       "header": "He seems to have left.",
+       "blanks": [
+        "active",
+        "yes"
+       ]
+      },
+      {
+       "header": "The kids love being read to.",
+       "blanks": [
+        "passive",
+        "no"
+       ]
+      },
+      {
+       "header": "She expects to be promoted.",
+       "blanks": [
+        "passive",
+        "no"
+       ]
+      },
+      {
+       "header": "They deny having seen him.",
+       "blanks": [
+        "active",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "active",
+      "passive",
+      "passive",
+      "yes",
+      "active",
+      "yes",
+      "active",
+      "passive",
+      "no",
+      "yes",
+      "no",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She seems ___ the news already.",
+     "options": [
+      "to hear",
+      "having heard",
+      "to have heard",
+      "to heard"
+     ],
+     "correctAnswer": "to have heard"
+    },
+    {
+     "type": "gapFill",
+     "template": "I don't like _____ told what to do.",
+     "correctAnswers": [
+      "being",
+      "getting"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He denied ___ the money.",
+     "options": [
+      "having taken",
+      "to have taken",
+      "to take",
+      "have taken"
+     ],
+     "correctAnswer": "having taken"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "be",
+      "wants",
+      "She",
+      "promoted.",
+      "to"
+     ],
+     "correctOrder": [
+      "She",
+      "wants",
+      "to",
+      "be",
+      "promoted."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is passive?",
+     "options": [
+      "The dog loves brushing.",
+      "The dog loves to brush.",
+      "The dog has brushed.",
+      "The dog loves being brushed."
+     ],
+     "correctAnswer": "The dog loves being brushed."
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm sorry for _____ kept you waiting.",
+     "correctAnswers": [
+      "having"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "to + root",
+       "right": "to sing"
+      },
+      {
+       "left": "to have + V3",
+       "right": "to have sung"
+      },
+      {
+       "left": "to be + V3",
+       "right": "to be sung"
+      },
+      {
+       "left": "being + V3",
+       "right": "being sung"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm used to ___ at 5 a.m. by the neighbor's rooster.",
+     "options": [
+      "be woken",
+      "being woken",
+      "been woken",
+      "to be woken"
+     ],
+     "correctAnswer": "being woken"
+    }
+   ]
+  },
+  {
+   "title": "\"to\" that's a preposition",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "\"to\" that's a preposition",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To infinity and beyond! (Buzz Lightyear, Toy Story, 1995)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some tos aren't part of an infinitive; they're prepositions. The to preposition does more than just going someplace but also looks forwards, gets used and Still there’s a whole-nother group of adjectives that can’t wait, to + infinitive.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "The bare infinitive usually follows when the action is singular and in the future. Gerunds are used if the action is a habit or a practice holistically but exceptions pervade. The test: can you put a noun after the to? If a noun fits, to is a preposition. If it doesn't, it's an infinitive.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the to that's a preposition.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the preposition to.",
+       "correct": false
+      },
+      {
+       "text": "want",
+       "feedback": "The verb that takes the infinitive.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "An infinitive: want to + root.",
+       "correct": false
+      },
+      {
+       "text": "quit,",
+       "feedback": "Not the preposition to.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the preposition to.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "Not the preposition to.",
+       "correct": false
+      },
+      {
+       "text": "addicted",
+       "feedback": "The adjective that takes the preposition to.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "A preposition: addicted to + -ing. A noun fits too: addicted to chocolate.",
+       "correct": true
+      },
+      {
+       "text": "winning.",
+       "feedback": "The -ing after the preposition to.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "to"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "to is",
+      "Next comes"
+     ],
+     "rows": [
+      {
+       "header": "look forward to",
+       "blanks": [
+        "a preposition",
+        "-ing"
+       ]
+      },
+      {
+       "header": "want to",
+       "blanks": [
+        "an infinitive",
+        "a root"
+       ]
+      },
+      {
+       "header": "object to",
+       "blanks": [
+        "a preposition",
+        "-ing"
+       ]
+      },
+      {
+       "header": "decide to",
+       "blanks": [
+        "an infinitive",
+        "a root"
+       ]
+      },
+      {
+       "header": "be used to",
+       "blanks": [
+        "a preposition",
+        "-ing"
+       ]
+      },
+      {
+       "header": "used to",
+       "blanks": [
+        "an infinitive",
+        "a root"
+       ]
+      }
+     ],
+     "tokens": [
+      "-ing",
+      "a root",
+      "-ing",
+      "an infinitive",
+      "an infinitive",
+      "a preposition",
+      "a root",
+      "a root",
+      "a preposition",
+      "-ing",
+      "an infinitive",
+      "a preposition"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm not used to ___ on the left side of the road.",
+     "options": [
+      "driving",
+      "drive",
+      "drove",
+      "be driving"
+     ],
+     "correctAnswer": "driving"
+    },
+    {
+     "type": "gapFill",
+     "template": "She's committed to _____ the planet.",
+     "correctAnswers": [
+      "saving",
+      "protecting",
+      "helping",
+      "cleaning up"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a past habit?",
+     "options": [
+      "I'm used to cooking.",
+      "I look forward to cooking.",
+      "I used to cook.",
+      "I object to cooking."
+     ],
+     "correctAnswer": "I used to cook."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "to",
+      "objected",
+      "paying",
+      "She",
+      "twice."
+     ],
+     "correctOrder": [
+      "She",
+      "objected",
+      "to",
+      "paying",
+      "twice."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can a noun fit after the to in I look forward to ___?",
+     "options": [
+      "Yes, so to is a preposition.",
+      "No, so to is an infinitive.",
+      "Yes, so it's an infinitive.",
+      "No, so it's a preposition."
+     ],
+     "correctAnswer": "Yes, so to is a preposition."
+    },
+    {
+     "type": "gapFill",
+     "template": "When it comes _____ cooking, my dad's the expert.",
+     "correctAnswers": [
+      "to"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I look forward to it.",
+       "right": "a pronoun"
+      },
+      {
+       "left": "I look forward to the trip.",
+       "right": "a noun"
+      },
+      {
+       "left": "I look forward to seeing you.",
+       "right": "an -ing form"
+      },
+      {
+       "left": "I want to see you.",
+       "right": "a root"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "I'm looking forward to hear from you.",
+      "I look forward hear from you.",
+      "I'm looking forward for hearing from you.",
+      "I'm looking forward to hearing from you."
+     ],
+     "correctAnswer": "I'm looking forward to hearing from you."
+    }
+   ]
+  },
+  {
+   "title": "Overview: gerund, participle or noun?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: gerund, participle or noun?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Colorless green ideas sleep furiously. (Noam Chomsky, Syntactic Structures, 1957)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The -ing form plays three parts. As a gerund it's a verb acting as a noun. As a participle it's a verb acting as an adjective, or building the continuous. And some -ing words have become plain nouns. The test is what it does in the sentence, not how it looks.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the -ing word that's a plain noun.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      },
+      {
+       "text": "wedding",
+       "feedback": "A plain noun: you can say weddings.",
+       "correct": true
+      },
+      {
+       "text": "was",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      },
+      {
+       "text": "lovely,",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      },
+      {
+       "text": "dancing",
+       "feedback": "A gerund: the subject of ruined.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      },
+      {
+       "text": "heels",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "ruined",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      },
+      {
+       "text": "feet.",
+       "feedback": "Not the plain -ing noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "wedding"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "-ing word",
+      "Job",
+      "Test"
+     ],
+     "rows": [
+      {
+       "header": "Swimming is fun.",
+       "blanks": [
+        "gerund",
+        "it's the subject"
+       ]
+      },
+      {
+       "header": "a swimming dog",
+       "blanks": [
+        "participle",
+        "the dog is swimming"
+       ]
+      },
+      {
+       "header": "a swimming pool",
+       "blanks": [
+        "gerund",
+        "a pool for swimming"
+       ]
+      },
+      {
+       "header": "She's swimming.",
+       "blanks": [
+        "participle",
+        "it builds the continuous"
+       ]
+      },
+      {
+       "header": "the building",
+       "blanks": [
+        "noun",
+        "it takes a plural: buildings"
+       ]
+      }
+     ],
+     "tokens": [
+      "it's the subject",
+      "participle",
+      "gerund",
+      "it takes a plural: buildings",
+      "the dog is swimming",
+      "participle",
+      "gerund",
+      "a pool for swimming",
+      "it builds the continuous",
+      "noun"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In a sleeping bag, sleeping is...",
+     "options": [
+      "a participle: the bag is sleeping",
+      "a gerund: a bag for sleeping",
+      "a plain noun",
+      "the main verb"
+     ],
+     "correctAnswer": "a gerund: a bag for sleeping"
+    },
+    {
+     "type": "gapFill",
+     "template": "In a sleeping baby, the baby _____ sleeping.",
+     "correctAnswers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one has a plain noun?",
+     "options": [
+      "Meeting new people is fun.",
+      "I'm meeting Jo.",
+      "The meeting rooms are full.",
+      "We had a long meeting."
+     ],
+     "correctAnswer": "We had a long meeting."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "Cooking",
+      "relaxes",
+      "for",
+      "friends",
+      "me."
+     ],
+     "correctOrder": [
+      "Cooking",
+      "for",
+      "friends",
+      "relaxes",
+      "me."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Swimming keeps me sane. Which verb carries the tense?",
+     "options": [
+      "swimming",
+      "keeps",
+      "sane",
+      "me"
+     ],
+     "correctAnswer": "keeps"
+    },
+    {
+     "type": "gapFill",
+     "template": "A walking stick is a stick for _____.",
+     "correctAnswers": [
+      "walking"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "a dancing bear",
+       "right": "a bear that is dancing"
+      },
+      {
+       "left": "dancing shoes",
+       "right": "shoes for dancing"
+      },
+      {
+       "left": "Dancing is fun.",
+       "right": "the activity, as the subject"
+      },
+      {
+       "left": "the dance",
+       "right": "a plain noun"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In an -ing + noun pair, which test tells a gerund from a participle?",
+     "options": [
+      "Does it end in -ing?",
+      "Is it long?",
+      "Can you say a noun for -ing?",
+      "Is it in the past?"
+     ],
+     "correctAnswer": "Can you say a noun for -ing?"
+    }
+   ]
   }
  ]
 }
