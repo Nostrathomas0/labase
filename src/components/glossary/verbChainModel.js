@@ -125,7 +125,9 @@ export const personOf = (subject = '', plural) => {
   if (typeof plural === 'boolean') return plural ? 'p' : '3s';
   return /[^su]s$/.test(k.split(/\s+/).pop() || '') && !/is$/.test(k) ? 'p' : '3s';
 };
-const isPronoun = (subject = '') => !!PERSON[String(subject).trim().toLowerCase()];
+// Words that take a contraction in speech: I'm, she's, that'll, there's
+const CONTRACTABLE = new Set([...Object.keys(PERSON), 'that', 'there', 'here', 'who', 'what']);
+const isPronoun = (subject = '') => CONTRACTABLE.has(String(subject).trim().toLowerCase());
 
 export function conjugate(lemma, { subject = '', tense = 'present', contract = false, plural } = {}) {
   const p = personOf(subject, plural);
