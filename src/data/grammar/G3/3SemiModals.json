@@ -577,6 +577,2221 @@
      "correctAnswer": "I was going to call you, but my phone died."
     }
    ]
+  },
+  {
+   "title": "have to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "have to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Have to is obligation that comes from outside: rules, laws, timetables. It behaves like a main verb, so questions and negatives need do. It also fills every gap must leaves.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Do you have to work tonight?",
+       "feedback": "have to needs do in questions.",
+       "correct": true
+      },
+      {
+       "text": "Have you to work tonight?",
+       "feedback": "Old-fashioned. Today: Do you have to work tonight?",
+       "correct": false
+      },
+      {
+       "text": "She has to renew her passport.",
+       "feedback": "has with she.",
+       "correct": true
+      },
+      {
+       "text": "She have to renew her passport.",
+       "feedback": "she takes has.",
+       "correct": false
+      },
+      {
+       "text": "I'll have to call you back.",
+       "feedback": "have to fills the gap after will.",
+       "correct": true
+      },
+      {
+       "text": "I must to call you back.",
+       "feedback": "No to after must.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Do you have to work tonight?",
+      "I'll have to call you back.",
+      "She has to renew her passport."
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "She ___ wear braces for a year.",
+       "blanks": [
+        "have to"
+       ]
+      },
+      {
+       "header": "Last year we ___ do jury duty.",
+       "blanks": [
+        "have to"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "My grandpa is 90, but he ___ ride a bike without help.",
+       "blanks": [
+        "be able to"
+       ]
+      },
+      {
+       "header": "Sorry, I ___ go. My shift starts at six.",
+       "blanks": [
+        "have to"
+       ]
+      },
+      {
+       "header": "I think the kids ___ love this.",
+       "blanks": [
+        "will"
+       ]
+      },
+      {
+       "header": "After months of practice, she ___ play the whole song.",
+       "blanks": [
+        "be able to"
+       ],
+       "tense": "past"
+      }
+     ],
+     "tokens": [
+      "be able to",
+      "have to",
+      "will"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Do you have to bring anything? B: No, I ___.",
+     "options": [
+      "haven't",
+      "mustn't",
+      "don't",
+      "don't have"
+     ],
+     "correctAnswer": "don't"
+    },
+    {
+     "type": "gapFill",
+     "template": "Next year, you'll _____ to file your own taxes.",
+     "correctAnswers": [
+      "have",
+      "need",
+      "be able",
+      "want",
+      "be expected",
+      "be required"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one means it's forbidden?",
+     "options": [
+      "You mustn't touch the paintings.",
+      "You don't have to touch the paintings.",
+      "You didn't have to touch the paintings.",
+      "You won't have to touch the paintings."
+     ],
+     "correctAnswer": "You mustn't touch the paintings."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "airport.",
+      "had",
+      "We",
+      "run",
+      "to",
+      "through",
+      "the"
+     ],
+     "correctOrder": [
+      "We",
+      "had",
+      "to",
+      "run",
+      "through",
+      "the",
+      "airport."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "In Japan, you _____ take your shoes off indoors.",
+     "correctAnswers": [
+      "have to",
+      "need to",
+      "must",
+      "'re supposed to",
+      "are supposed to",
+      "are expected to",
+      "ought to",
+      "should"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm sorry, I ___ to leave early tomorrow.",
+     "options": [
+      "'ll must",
+      "must",
+      "'ll have",
+      "will has"
+     ],
+     "correctAnswer": "'ll have"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I have to.",
+       "right": "Someone or something makes me."
+      },
+      {
+       "left": "I must.",
+       "right": "I've decided it myself."
+      },
+      {
+       "left": "I don't have to.",
+       "right": "It's optional."
+      },
+      {
+       "left": "I had to.",
+       "right": "It was necessary back then."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Had you to wait long?",
+      "Did you have to wait long?",
+      "Did you had to wait long?",
+      "Do you had to wait long?"
+     ],
+     "correctAnswer": "Did you have to wait long?"
+    }
+   ]
+  },
+  {
+   "title": "have got to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "have got to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Have got to means have to, but it's more spoken and more urgent. In fast speech it becomes gotta. It only lives in the present; for the past, you need had to.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the chunk that becomes gotta in speech.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I've got to",
+       "feedback": "have got to: spoken and urgent. Fast, it's I gotta.",
+       "correct": true
+      },
+      {
+       "text": "run,",
+       "feedback": "Not the gotta chunk.",
+       "correct": false
+      },
+      {
+       "text": "my tram",
+       "feedback": "The reason for the hurry.",
+       "correct": false
+      },
+      {
+       "text": "leaves",
+       "feedback": "A timetable: the present simple for the future.",
+       "correct": false
+      },
+      {
+       "text": "in five minutes.",
+       "feedback": "Not the gotta chunk.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I've got to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Sorry, I ___ go. My phone's dying.",
+     "options": [
+      "got to have",
+      "'ve got",
+      "'ve got to",
+      "'m got to"
+     ],
+     "correctAnswer": "'ve got to"
+    },
+    {
+     "type": "gapFill",
+     "template": "Yesterday I _____ to work late.",
+     "correctAnswers": [
+      "had",
+      "needed",
+      "was supposed",
+      "was asked",
+      "tried",
+      "wanted"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the past of I've got to leave?",
+     "options": [
+      "I'd got to leave.",
+      "I got to leave.",
+      "I had to leave.",
+      "I've gotten to leave."
+     ],
+     "correctAnswer": "I had to leave."
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "I've got to go.",
+       "blanks": [
+        "necessary now"
+       ]
+      },
+      {
+       "header": "I've got a car.",
+       "blanks": [
+        "possession"
+       ]
+      },
+      {
+       "header": "I gotta go.",
+       "blanks": [
+        "necessary now"
+       ]
+      },
+      {
+       "header": "I got to meet the band.",
+       "blanks": [
+        "had the chance"
+       ]
+      },
+      {
+       "header": "She's got two kids.",
+       "blanks": [
+        "possession"
+       ]
+      }
+     ],
+     "tokens": [
+      "possession",
+      "possession",
+      "necessary now",
+      "necessary now",
+      "had the chance"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "You've",
+      "be",
+      "got",
+      "kidding",
+      "to",
+      "me."
+     ],
+     "correctOrder": [
+      "You've",
+      "got",
+      "to",
+      "be",
+      "kidding",
+      "me."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You've got to be kidding me! What does it mean?",
+     "options": [
+      "You should joke more.",
+      "You were kidding.",
+      "You have a duty to joke.",
+      "You must be joking."
+     ],
+     "correctAnswer": "You must be joking."
+    },
+    {
+     "type": "gapFill",
+     "template": "Sit down. I've _____ to tell you something.",
+     "correctAnswers": [
+      "got"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Have you got to work tomorrow?",
+       "right": "Yes, I have."
+      },
+      {
+       "left": "Do you have to work tomorrow?",
+       "right": "Yes, I do."
+      },
+      {
+       "left": "Must you go?",
+       "right": "I'm afraid I must."
+      },
+      {
+       "left": "Will you have to work late?",
+       "right": "Probably, yes."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My bus is about to leave. I ___ go!",
+     "options": [
+      "'ve got to",
+      "'m going",
+      "'ll got to",
+      "got have to"
+     ],
+     "correctAnswer": "'ve got to"
+    }
+   ]
+  },
+  {
+   "title": "need to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "need to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Need to is the most neutral obligation: something's necessary, but no one is forcing you. The negative is the useful one: it means optional, just like don't have to.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where the action is optional.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You don't need to bring a gift.",
+       "feedback": "Not necessary.",
+       "correct": true
+      },
+      {
+       "text": "You mustn't bring a gift.",
+       "feedback": "Forbidden.",
+       "correct": false
+      },
+      {
+       "text": "We don't have to dress up.",
+       "feedback": "Not necessary.",
+       "correct": true
+      },
+      {
+       "text": "You need to wear sunscreen.",
+       "feedback": "Necessary.",
+       "correct": false
+      },
+      {
+       "text": "I didn't need to set an alarm.",
+       "feedback": "It wasn't necessary.",
+       "correct": true
+      },
+      {
+       "text": "You'd better not be late.",
+       "feedback": "A warning.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I didn't need to set an alarm.",
+      "We don't have to dress up.",
+      "You don't need to bring a gift."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My phone's at 2%. I ___ charge it.",
+     "options": [
+      "need",
+      "needs to",
+      "am need to",
+      "need to"
+     ],
+     "correctAnswer": "need to"
+    },
+    {
+     "type": "gapFill",
+     "template": "You don't _____ to shout. I can hear you fine.",
+     "correctAnswers": [
+      "need",
+      "have"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "My phone's dead. I ___ charge it.",
+       "blanks": [
+        "need to"
+       ]
+      },
+      {
+       "header": "When I was a kid, I ___ hate broccoli.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "Look at those clouds! It ___ hail.",
+       "blanks": [
+        "be going to"
+       ]
+      },
+      {
+       "header": "The baby ___ eat every three hours.",
+       "blanks": [
+        "need to"
+       ]
+      },
+      {
+       "header": "We ___ live above a laundromat.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "My sister ___ have twins in May.",
+       "blanks": [
+        "be going to"
+       ]
+      }
+     ],
+     "tokens": [
+      "be going to",
+      "need to",
+      "used to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one means the same as You don't need to come?",
+     "options": [
+      "You mustn't come.",
+      "You don't have to come.",
+      "You can't come.",
+      "You won't come."
+     ],
+     "correctAnswer": "You don't have to come."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "Do",
+      "need",
+      "I",
+      "bring",
+      "to",
+      "passport?",
+      "my"
+     ],
+     "correctOrder": [
+      "Do",
+      "I",
+      "need",
+      "to",
+      "bring",
+      "my",
+      "passport?"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Does she _____ to sign anything, or can she just walk in?",
+     "correctAnswers": [
+      "need",
+      "have",
+      "want"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Need we to book a table?",
+      "Do we need book a table?",
+      "Do we need to book a table?",
+      "Are we need to book a table?"
+     ],
+     "correctAnswer": "Do we need to book a table?"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "need to",
+       "right": "it's necessary"
+      },
+      {
+       "left": "don't need to",
+       "right": "it's not necessary"
+      },
+      {
+       "left": "mustn't",
+       "right": "it's forbidden"
+      },
+      {
+       "left": "should",
+       "right": "it's a good idea"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I didn't need to cook. What probably happened?",
+     "options": [
+      "I cooked anyway.",
+      "I couldn't cook.",
+      "I'll cook later.",
+      "I didn't cook; there was food already."
+     ],
+     "correctAnswer": "I didn't cook; there was food already."
+    }
+   ]
+  },
+  {
+   "title": "Recommendations: ought to, be supposed to, had better",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Recommendations: ought to, be supposed to, had better",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Must and have to are strict rules; be supposed to and ought to are their softer counterparts, with the same grammar. Be supposed to changes be for the present and past. Ought to works like should, but it's fading, especially in the negative: it shortens to oughta in speech, and oughtn't to is mostly for formal writing. Had better is stronger: advice with a warning.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the warning.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "feedback": "Not the warning.",
+       "correct": false
+      },
+      {
+       "text": "ought to",
+       "feedback": "Advice, softer. It works like should.",
+       "correct": false
+      },
+      {
+       "text": "call",
+       "feedback": "The root after ought to.",
+       "correct": false
+      },
+      {
+       "text": "your mom,",
+       "feedback": "Not the warning.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the warning.",
+       "correct": false
+      },
+      {
+       "text": "you'd better",
+       "feedback": "had better: advice with a warning. Or else.",
+       "correct": true
+      },
+      {
+       "text": "not forget",
+       "feedback": "The root after had better, made negative.",
+       "correct": false
+      },
+      {
+       "text": "her birthday",
+       "feedback": "Not the warning.",
+       "correct": false
+      },
+      {
+       "text": "again.",
+       "feedback": "Not the warning.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "you'd better"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "We ___ be there at eight, but we're always late.",
+       "blanks": [
+        "be supposed to"
+       ]
+      },
+      {
+       "header": "You ___ leave now, or you'll miss the last train.",
+       "blanks": [
+        "had better"
+       ]
+      },
+      {
+       "header": "The party ___ be a surprise, so shh!",
+       "blanks": [
+        "be supposed to"
+       ]
+      },
+      {
+       "header": "You ___ see the new exhibition; it's wonderful.",
+       "blanks": [
+        "ought to"
+       ]
+      },
+      {
+       "header": "I ___ be on a diet, but this cake looks amazing.",
+       "blanks": [
+        "be supposed to"
+       ]
+      },
+      {
+       "header": "He ___ apologize before she finds out.",
+       "blanks": [
+        "had better"
+       ]
+      }
+     ],
+     "tokens": [
+      "be supposed to",
+      "had better",
+      "ought to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Ought to works like...",
+     "options": [
+      "must",
+      "should",
+      "will",
+      "used to"
+     ],
+     "correctAnswer": "should"
+    },
+    {
+     "type": "gapFill",
+     "template": "You'd better _____ late again, or you're fired.",
+     "correctAnswers": [
+      "not be",
+      "not come in",
+      "not show up",
+      "not arrive",
+      "not turn up"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a warning?",
+     "options": [
+      "You ought to hurry.",
+      "You should hurry.",
+      "You're supposed to hurry.",
+      "You'd better hurry."
+     ],
+     "correctAnswer": "You'd better hurry."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "supposed",
+      "We're",
+      "be",
+      "to",
+      "here",
+      "by",
+      "seven."
+     ],
+     "correctOrder": [
+      "We're",
+      "supposed",
+      "to",
+      "be",
+      "here",
+      "by",
+      "seven."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"You said you'd call by ten. When you ignored my call at 10:15, I thought you'd gone to bed, so I canceled the transfer.\" \"Oh, I was going to, but I had to take my kid to the doctor.\" Which sentence means the same as the reply?",
+     "options": [
+      "Sorry, I was about to, but I had to take my kid to the doctor.",
+      "Sorry, I was due to, but I had to take my kid to the doctor.",
+      "Sorry, I was supposed to call you, but I had to take my kid to the doctor.",
+      "Sorry, I used to, but I had to take my kid to the doctor."
+     ],
+     "correctAnswer": "Sorry, I was supposed to call you, but I had to take my kid to the doctor."
+    },
+    {
+     "type": "gapFill",
+     "template": "You _____ better charge your phone before the trip.",
+     "correctAnswers": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "You must.",
+       "right": "It's a rule."
+      },
+      {
+       "left": "You're supposed to.",
+       "right": "It's expected, but people don't always."
+      },
+      {
+       "left": "You ought to.",
+       "right": "It's good advice."
+      },
+      {
+       "left": "You'd better.",
+       "right": "Or there'll be trouble."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "You ought see a dentist.",
+      "You oughts to see a dentist.",
+      "You ought to seeing a dentist.",
+      "You ought to see a dentist."
+     ],
+     "correctAnswer": "You ought to see a dentist."
+    }
+   ]
+  },
+  {
+   "title": "used to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "used to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Used to + root is a past habit or state that's over now. It only exists in the past; for the present, use the present simple. In questions and negatives, the -d disappears in writing; you can't hear it anyway.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the chunk that says it's over.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the chunk that says it's over.",
+       "correct": false
+      },
+      {
+       "text": "used to",
+       "feedback": "A past habit or state. The mullet is gone.",
+       "correct": true
+      },
+      {
+       "text": "have",
+       "feedback": "A main verb. Choose the chunk in front of the first one.",
+       "correct": false
+      },
+      {
+       "text": "a mullet,",
+       "feedback": "A noun. Gone, thankfully.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the chunk that says it's over.",
+       "correct": false
+      },
+      {
+       "text": "now",
+       "feedback": "Now: the present simple takes over.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the chunk that says it's over.",
+       "correct": false
+      },
+      {
+       "text": "just",
+       "feedback": "Not the chunk that says it's over.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "A main verb. Choose the chunk in front of the first one.",
+       "correct": false
+      },
+      {
+       "text": "regrets.",
+       "feedback": "A noun. Still here.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "used to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There ___ a video store on this corner.",
+     "options": [
+      "use to be",
+      "used to being",
+      "used to be",
+      "was used to be"
+     ],
+     "correctAnswer": "used to be"
+    },
+    {
+     "type": "gapFill",
+     "template": "Did you _____ to play any sports in school?",
+     "correctAnswers": [
+      "use",
+      "used"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "My dad ___ drive a taxi in Rome.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "When I was little, we ___ live on a farm.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "I've decided. I ___ learn to scuba dive.",
+       "blanks": [
+        "be going to"
+       ]
+      },
+      {
+       "header": "Thanks! I ___ pay you back tomorrow.",
+       "blanks": [
+        "will"
+       ]
+      },
+      {
+       "header": "There ___ be a lake here.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "Look at him wobble. He ___ fall off that bike.",
+       "blanks": [
+        "be going to"
+       ]
+      }
+     ],
+     "tokens": [
+      "be going to",
+      "used to",
+      "will"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one can't swap used to for would?",
+     "options": [
+      "I used to bike to work.",
+      "We used to swim every summer.",
+      "I used to have a beard.",
+      "She used to call every Sunday."
+     ],
+     "correctAnswer": "I used to have a beard."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "use",
+      "Did",
+      "you",
+      "to",
+      "smoke?"
+     ],
+     "correctOrder": [
+      "Did",
+      "you",
+      "use",
+      "to",
+      "smoke?"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ to like olives, but now I love them.",
+     "correctAnswers": [
+      "didn't use",
+      "never used",
+      "didn't used",
+      "did not use"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I used to live in Rome. Do I live there now?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I used to be shy.",
+       "right": "Now I sing karaoke."
+      },
+      {
+       "left": "We used to write letters.",
+       "right": "Now we send voice notes."
+      },
+      {
+       "left": "She used to hate coffee.",
+       "right": "Now she has three a day."
+      },
+      {
+       "left": "There used to be fields here.",
+       "right": "Now there's a mall."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "For a habit now, what do you use?",
+     "options": [
+      "use to",
+      "be used to",
+      "used to",
+      "the present simple"
+     ],
+     "correctAnswer": "the present simple"
+    }
+   ]
+  },
+  {
+   "title": "Habits: used to, will",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Habits: used to, will",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Used to describes past habits and past states. For present habits, will describes typical behavior, and always + continuous complains about it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences about a habit.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "He'll sit on the porch for hours, just watching cars.",
+       "feedback": "will for typical behavior.",
+       "correct": true
+      },
+      {
+       "text": "He'll call you tomorrow.",
+       "feedback": "One future event.",
+       "correct": false
+      },
+      {
+       "text": "She's always borrowing my chargers.",
+       "feedback": "always + -ing: a complaint.",
+       "correct": true
+      },
+      {
+       "text": "She's borrowing my charger right now.",
+       "feedback": "Happening now.",
+       "correct": false
+      },
+      {
+       "text": "We used to go to the beach every August.",
+       "feedback": "A past habit.",
+       "correct": true
+      },
+      {
+       "text": "We went to the beach last August.",
+       "feedback": "One time.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "He'll sit on the porch for hours, just watching cars.",
+      "She's always borrowing my chargers.",
+      "We used to go to the beach every August."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one complains?",
+     "options": [
+      "He leaves dishes in the sink.",
+      "He left dishes in the sink.",
+      "He's always leaving dishes in the sink.",
+      "He'll leave dishes in the sink tomorrow."
+     ],
+     "correctAnswer": "He's always leaving dishes in the sink."
+    },
+    {
+     "type": "gapFill",
+     "template": "When he's nervous, he _____ bite his nails.",
+     "correctAnswers": [
+      "'ll",
+      "will",
+      "tends to",
+      "always",
+      "likes to",
+      "starts to"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Habit"
+     ],
+     "rows": [
+      {
+       "header": "I used to bite my nails.",
+       "blanks": [
+        "past habit"
+       ]
+      },
+      {
+       "header": "He'll talk for hours if you let him.",
+       "blanks": [
+        "present habit"
+       ]
+      },
+      {
+       "header": "She's always losing her keys.",
+       "blanks": [
+        "complaint"
+       ]
+      },
+      {
+       "header": "I take the tram to work.",
+       "blanks": [
+        "present habit"
+       ]
+      },
+      {
+       "header": "We used to have a dog.",
+       "blanks": [
+        "past state"
+       ]
+      },
+      {
+       "header": "You're always checking your phone!",
+       "blanks": [
+        "complaint"
+       ]
+      }
+     ],
+     "tokens": [
+      "past state",
+      "complaint",
+      "present habit",
+      "present habit",
+      "past habit",
+      "complaint"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a past habit?",
+     "options": [
+      "My grandma will bake on Sunday.",
+      "My grandma would bake on Sundays.",
+      "My grandma would love to bake.",
+      "My grandma bakes on Sundays."
+     ],
+     "correctAnswer": "My grandma would bake on Sundays."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "finishing",
+      "always",
+      "You're",
+      "sentences.",
+      "my"
+     ],
+     "correctOrder": [
+      "You're",
+      "always",
+      "finishing",
+      "my",
+      "sentences."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Back in college, I _____ to sleep until noon.",
+     "correctAnswers": [
+      "used",
+      "liked",
+      "wanted",
+      "tried",
+      "loved"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is NOT about a habit?",
+     "options": [
+      "I'll call you later.",
+      "He'll eat anything.",
+      "She's always singing.",
+      "I used to run."
+     ],
+     "correctAnswer": "I'll call you later."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "He's always late!",
+       "right": "It annoys me."
+      },
+      {
+       "left": "He'll eat anything.",
+       "right": "It's typical of him."
+      },
+      {
+       "left": "He used to eat meat.",
+       "right": "He doesn't now."
+      },
+      {
+       "left": "He eats meat.",
+       "right": "It's a fact about now."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's always losing her keys. What does always + -ing add?",
+     "options": [
+      "a plan",
+      "a past habit",
+      "a prediction",
+      "a complaint"
+     ],
+     "correctAnswer": "a complaint"
+    }
+   ]
+  },
+  {
+   "title": "be used to, get used to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "be used to, get used to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Add be and it's a different structure: be used to + noun or -ing means be accustomed to. Get used to is the process of becoming accustomed. The to here is a preposition, so -ing follows. Used to and be used to are opposites in disguise.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the chunk where to is a preposition.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the preposition chunk.",
+       "correct": false
+      },
+      {
+       "text": "used to",
+       "feedback": "A past habit: to + root.",
+       "correct": false
+      },
+      {
+       "text": "hate",
+       "feedback": "The root after used to.",
+       "correct": false
+      },
+      {
+       "text": "jet lag,",
+       "feedback": "Not the preposition chunk.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the preposition chunk.",
+       "correct": false
+      },
+      {
+       "text": "now",
+       "feedback": "Not the preposition chunk.",
+       "correct": false
+      },
+      {
+       "text": "I'm used to",
+       "feedback": "be used to: accustomed. This to is a preposition, so -ing follows.",
+       "correct": true
+      },
+      {
+       "text": "flying.",
+       "feedback": "The -ing after the preposition to.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I'm used to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm used to ___ up early.",
+     "options": [
+      "get",
+      "got",
+      "getting",
+      "gets"
+     ],
+     "correctAnswer": "getting"
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't worry, you'll _____ used to the noise.",
+     "correctAnswers": [
+      "get",
+      "soon get",
+      "quickly get",
+      "eventually get"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "I ___ live in Oslo, so the cold doesn't scare me.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "She ___ working nights. She's done it for years.",
+       "blanks": [
+        "be used to"
+       ]
+      },
+      {
+       "header": "We ___ the noise by now.",
+       "blanks": [
+        "be used to"
+       ]
+      },
+      {
+       "header": "My dad ___ have a mustache.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "Last winter, I finally ___ the dark mornings.",
+       "blanks": [
+        "get used to"
+       ],
+       "tense": "past",
+       "subject": "I"
+      },
+      {
+       "header": "He ___ being the boss now.",
+       "blanks": [
+        "be used to"
+       ]
+      }
+     ],
+     "tokens": [
+      "be used to",
+      "get used to",
+      "used to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one means a past habit?",
+     "options": [
+      "I'm used to cooking.",
+      "I got used to cooking.",
+      "I used to cook.",
+      "I'm getting used to cooking."
+     ],
+     "correctAnswer": "I used to cook."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "used",
+      "get",
+      "to",
+      "You'll",
+      "it."
+     ],
+     "correctOrder": [
+      "You'll",
+      "get",
+      "used",
+      "to",
+      "it."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm not used to _____ with chopsticks.",
+     "correctAnswers": [
+      "eating",
+      "cooking",
+      "eating sushi",
+      "eating noodles"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It took her a year to ___ the accent.",
+     "options": [
+      "be used to",
+      "used to",
+      "getting used",
+      "get used to"
+     ],
+     "correctAnswer": "get used to"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I used to drive.",
+       "right": "I don't drive anymore."
+      },
+      {
+       "left": "I'm used to driving.",
+       "right": "Driving is normal for me."
+      },
+      {
+       "left": "I'm getting used to driving.",
+       "right": "Driving is still a bit new."
+      },
+      {
+       "left": "I'll get used to driving.",
+       "right": "Driving will feel normal soon."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which to is a preposition?",
+     "options": [
+      "I used to swim.",
+      "I have to go.",
+      "I want to stay.",
+      "I'm used to the cold."
+     ],
+     "correctAnswer": "I'm used to the cold."
+    }
+   ]
+  },
+  {
+   "title": "bound to, likely to, sure to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "bound to, likely to, sure to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Some phrases do the modals' job with more precision. Bound to and sure to are near-certain; likely to is probable. They also work where modals can't: after another verb.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that are almost certain.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The printer is bound to jam.",
+       "feedback": "bound to: almost certain.",
+       "correct": true
+      },
+      {
+       "text": "Prices are likely to rise.",
+       "feedback": "likely to: probable, not almost certain.",
+       "correct": false
+      },
+      {
+       "text": "She's sure to win.",
+       "feedback": "sure to: almost certain.",
+       "correct": true
+      },
+      {
+       "text": "He might call.",
+       "feedback": "might: maybe.",
+       "correct": false
+      },
+      {
+       "text": "They're likely to be late.",
+       "feedback": "Probable.",
+       "correct": false
+      },
+      {
+       "text": "You're bound to love it.",
+       "feedback": "Almost certain.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "She's sure to win.",
+      "The printer is bound to jam.",
+      "You're bound to love it."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one works after another verb?",
+     "options": [
+      "It seems might fail.",
+      "It seems must fail.",
+      "It seems likely to fail.",
+      "It seems will fail."
+     ],
+     "correctAnswer": "It seems likely to fail."
+    },
+    {
+     "type": "gapFill",
+     "template": "With this traffic, we're _____ to be late.",
+     "correctAnswers": [
+      "bound",
+      "likely",
+      "sure",
+      "going",
+      "certain"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "How sure"
+     ],
+     "rows": [
+      {
+       "header": "bound to",
+       "blanks": [
+        "almost certain"
+       ]
+      },
+      {
+       "header": "sure to",
+       "blanks": [
+        "almost certain"
+       ]
+      },
+      {
+       "header": "likely to",
+       "blanks": [
+        "probable"
+       ]
+      },
+      {
+       "header": "might",
+       "blanks": [
+        "possible"
+       ]
+      },
+      {
+       "header": "can't",
+       "blanks": [
+        "impossible"
+       ]
+      }
+     ],
+     "tokens": [
+      "possible",
+      "impossible",
+      "almost certain",
+      "almost certain",
+      "probable"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The new phone is ___ to sell out by Friday.",
+     "options": [
+      "bounded",
+      "bind",
+      "bounds",
+      "bound"
+     ],
+     "correctAnswer": "bound"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "likely",
+      "to",
+      "is",
+      "The",
+      "rise.",
+      "rent"
+     ],
+     "correctOrder": [
+      "The",
+      "rent",
+      "is",
+      "likely",
+      "to",
+      "rise."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's bound to happen means...",
+     "options": [
+      "It's almost certain.",
+      "It's forbidden.",
+      "It's tied up.",
+      "It's possible."
+     ],
+     "correctAnswer": "It's almost certain."
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't lend him money. He's _____ to forget.",
+     "correctAnswers": [
+      "bound",
+      "sure",
+      "likely",
+      "certain",
+      "going"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "It's bound to break.",
+       "right": "It almost certainly will."
+      },
+      {
+       "left": "It's likely to break.",
+       "right": "It probably will."
+      },
+      {
+       "left": "It might break.",
+       "right": "Maybe."
+      },
+      {
+       "left": "It can't break.",
+       "right": "No way."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "She's sure love it.",
+      "She sure to love it.",
+      "She's sure to love it.",
+      "She's sure to loves it."
+     ],
+     "correctAnswer": "She's sure to love it."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: what speech does to them",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: what speech does to them",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Semi-modals melt in speech, and natives hear them as single words. But gonna only replaces the future going to: when going is a real verb of movement, it stays.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where gonna works.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'm gonna call you.",
+       "feedback": "Future going to.",
+       "correct": true
+      },
+      {
+       "text": "I'm gonna the store.",
+       "feedback": "Movement: I'm going to the store.",
+       "correct": false
+      },
+      {
+       "text": "It's gonna rain.",
+       "feedback": "Future going to.",
+       "correct": true
+      },
+      {
+       "text": "We're gonna Paris next week.",
+       "feedback": "Movement: we're going to Paris.",
+       "correct": false
+      },
+      {
+       "text": "You're gonna love this.",
+       "feedback": "Future going to.",
+       "correct": true
+      },
+      {
+       "text": "Where are you gonna?",
+       "feedback": "Movement: where are you going?",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I'm gonna call you.",
+      "It's gonna rain.",
+      "You're gonna love this."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds natural in casual speech?",
+     "options": [
+      "I gotta to go.",
+      "I got go.",
+      "I gotta go.",
+      "I gotta going."
+     ],
+     "correctAnswer": "I gotta go."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one can't become gonna?",
+     "options": [
+      "I'm going to text him.",
+      "It's going to snow.",
+      "We're going to need more chairs.",
+      "I'm going to the gym."
+     ],
+     "correctAnswer": "I'm going to the gym."
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ go. My mom's calling.",
+     "correctAnswers": [
+      "gotta",
+      "'ve got to",
+      "have got to",
+      "have to",
+      "need to",
+      "got to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm gonna is the same as...",
+     "options": [
+      "I will",
+      "I'm going",
+      "I want to",
+      "I'm going to"
+     ],
+     "correctAnswer": "I'm going to"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "gonna",
+      "We're",
+      "a",
+      "need",
+      "bigger",
+      "boat."
+     ],
+     "correctOrder": [
+      "We're",
+      "gonna",
+      "need",
+      "a",
+      "bigger",
+      "boat."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one belongs in a written report?",
+     "options": [
+      "We have to submit it by Monday.",
+      "We gotta submit it by Monday.",
+      "We hafta submit it by Monday.",
+      "We gonna submit it by Monday."
+     ],
+     "correctAnswer": "We have to submit it by Monday."
+    },
+    {
+     "type": "gapFill",
+     "template": "Wanna means want _____.",
+     "correctAnswers": [
+      "to"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Speech",
+      "Written"
+     ],
+     "rows": [
+      {
+       "header": "gonna",
+       "blanks": [
+        "going to"
+       ]
+      },
+      {
+       "header": "gotta",
+       "blanks": [
+        "have got to"
+       ]
+      },
+      {
+       "header": "wanna",
+       "blanks": [
+        "want to"
+       ]
+      },
+      {
+       "header": "hafta",
+       "blanks": [
+        "have to"
+       ]
+      },
+      {
+       "header": "oughta",
+       "blanks": [
+        "ought to"
+       ]
+      }
+     ],
+     "tokens": [
+      "have to",
+      "have got to",
+      "going to",
+      "want to",
+      "ought to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can you say I'm gonna can come?",
+     "options": [
+      "Yes, it's fine.",
+      "No: I'm gonna be able to come.",
+      "No: I'm gonna could come.",
+      "Yes, in speech."
+     ],
+     "correctAnswer": "No: I'm gonna be able to come."
+    }
+   ]
+  },
+  {
+   "title": "Overview: half modal, half main verb",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: half modal, half main verb",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Today's morphology is yesterday's syntax. (Talmy Givón, linguist, 1971)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Semi-modals are verbs caught halfway through a change. Over centuries, going to stopped meaning movement and started meaning the future; have to stopped meaning possession and started meaning obligation. Linguists call this grammaticalization: a content word turning into a grammar word. The melted speech forms are the next step.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the going that's still about movement.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'm",
+       "feedback": "be: the helper of the continuous.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "Movement: I'm going to the beach. A real trip.",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "feedback": "A preposition here: to the beach.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not this one.",
+       "correct": false
+      },
+      {
+       "text": "beach,",
+       "feedback": "The place.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not this one.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "be again.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "The future going to: I'm going to swim. No movement needed.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Part of going to.",
+       "correct": false
+      },
+      {
+       "text": "swim.",
+       "feedback": "The root after going to.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "going"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Have to started out as have, meaning...",
+     "options": [
+      "be able",
+      "want",
+      "own something",
+      "must"
+     ],
+     "correctAnswer": "own something"
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "I ___ wake up at five for work.",
+       "blanks": [
+        "have to"
+       ]
+      },
+      {
+       "header": "Careful! You ___ drop that!",
+       "blanks": [
+        "be going to"
+       ]
+      },
+      {
+       "header": "We ___ have a cat named Sir Fluffington.",
+       "blanks": [
+        "used to"
+       ]
+      },
+      {
+       "header": "Kids ___ be in bed by nine, but nobody listens.",
+       "blanks": [
+        "be supposed to"
+       ]
+      },
+      {
+       "header": "Don't worry, I ___ water your plants.",
+       "blanks": [
+        "will"
+       ]
+      },
+      {
+       "header": "After the operation, she ___ see without glasses.",
+       "blanks": [
+        "be able to"
+       ],
+       "tense": "past"
+      }
+     ],
+     "tokens": [
+      "be able to",
+      "be going to",
+      "be supposed to",
+      "have to",
+      "used to",
+      "will"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a true modal, not a semi-modal?",
+     "options": [
+      "have to",
+      "be able to",
+      "used to",
+      "must"
+     ],
+     "correctAnswer": "must"
+    },
+    {
+     "type": "gapFill",
+     "template": "In speech, going to often becomes _____.",
+     "correctAnswers": [
+      "gonna"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why does have to need do in questions?",
+     "options": [
+      "It's in the past.",
+      "It still behaves like a main verb.",
+      "It has no subject.",
+      "It's a true modal."
+     ],
+     "correctAnswer": "It still behaves like a main verb."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "going",
+      "I'm",
+      "sleep",
+      "to",
+      "now."
+     ],
+     "correctOrder": [
+      "I'm",
+      "going",
+      "to",
+      "sleep",
+      "now."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "must",
+       "right": "have to"
+      },
+      {
+       "left": "can",
+       "right": "be able to"
+      },
+      {
+       "left": "should",
+       "right": "ought to"
+      },
+      {
+       "left": "will",
+       "right": "be going to"
+      },
+      {
+       "left": "would (past habits)",
+       "right": "used to"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm going to Paris. Here, going is a verb of _____.",
+     "correctAnswers": [
+      "movement",
+      "motion",
+      "travel",
+      "travelling",
+      "traveling"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the newest step of grammaticalization?",
+     "options": [
+      "go",
+      "going",
+      "went",
+      "gonna"
+     ],
+     "correctAnswer": "gonna"
+    }
+   ]
   }
  ]
 }
