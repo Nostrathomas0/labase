@@ -106,3 +106,50 @@ export function buildChain({ subject = 'she', tense = 'present', modal = '', per
 }
 
 function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+
+// ── Chunk conjugation ───────────────────────────────────────────────
+// conjugate('be going to', { subject: 'He', contract: true }) -> "'s going to"
+// Used by the conjugating Pop Box: the student drags a chunk ("be going to",
+// "will", "have to"...) into a gap, and the gap shows the form that agrees
+// with the subject in front of it.
+const PERSON = { i: '1s', you: '2', he: '3s', she: '3s', it: '3s', we: 'p', they: 'p' };
+const BE_FORMS = { present: { '1s': 'am', '2': 'are', '3s': 'is', p: 'are' }, past: { '1s': 'was', '2': 'were', '3s': 'was', p: 'were' } };
+const SHORT = { am: "'m", is: "'s", are: "'re", will: "'ll", would: "'d", have: "'ve", has: "'s", had: "'d" };
+const MODAL_PAST = { will: 'would', can: 'could', shall: 'should', may: 'might' };
+
+// plural: true or false from the lesson wins; otherwise a noun ending in -s
+// (not -ss, -us, -is) counts as plural: the kids, my parents
+export const personOf = (subject = '', plural) => {
+  const k = String(subject).trim().toLowerCase();
+  if (PERSON[k]) return PERSON[k];
+  if (typeof plural === 'boolean') return plural ? 'p' : '3s';
+  return /[^su]s$/.test(k.split(/\s+/).pop() || '') && !/is$/.test(k) ? 'p' : '3s';
+};
+const isPronoun = (subject = '') => !!PERSON[String(subject).trim().toLowerCase()];
+
+export function conjugate(lemma, { subject = '', tense = 'present', contract = false, plural } = {}) {
+  const p = personOf(subject, plural);
+  const past = tense === 'past';
+  const words = String(lemma).trim().split(/\s+/);
+  const head = words[0];
+  const rest = words.slice(1).join(' ');
+  let first;
+  if (head === 'be') first = BE_FORMS[past ? 'past' : 'present'][p];
+  else if (head === 'have' && rest === 'got to') first = past ? 'had' : (p === '3s' ? 'has' : 'have');
+  else if (head === 'have' || head === 'need') {
+    const base = head === 'have' ? { s: 'has', v2: 'had' } : { s: 'needs', v2: 'needed' };
+    first = past ? base.v2 : (p === '3s' ? base.s : head);
+  } else if (head === 'get') first = past ? 'got' : (p === '3s' ? 'gets' : 'get');
+  else if (MODALS.includes(head) || head === 'shall') first = past && MODAL_PAST[head] ? MODAL_PAST[head] : head;
+  else first = head; // used to, ought to, had better: no change
+  // Only pronouns contract (I'm, he's, they'll); a noun keeps the full form
+  const contracts = !(head === 'have' && rest === 'to') && head !== 'need';
+  if (contract && contracts && isPronoun(subject) && SHORT[first]) first = SHORT[first];
+  return rest ? `${first} ${rest}` : first;
+}
+
+// The word just before the gap is the subject unless the row says otherwise
+export const subjectBeforeGap = (header = '') => {
+  const before = header.split('___')[0].trim().split(/\s+/);
+  return before[before.length - 1] || '';
+};

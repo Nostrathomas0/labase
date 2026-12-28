@@ -66,6 +66,7 @@ content/vocab/PB0.md       vocabulary list, sent in the reminder email the day b
 | `sentenceBuilder` | `tokens`, `correctOrder` | same words in both, shuffled in `tokens` |
 | `matchingPairs` | `pairs`: list of `{ left, right }` | no repeated left or right items |
 | `popBox` | `columns`, `rows`: `{ header, blanks }`, `tokens` | blanks per row = columns − 1; `tokens` = all blanks once each |
+| `popBox` with `conjugate: true` | `columns`, `rows`: `{ header, blanks, subject?, tense?, plural?, contract? }`, `tokens` | each `header` has one `___`; `blanks` = [the chunk, e.g. `be going to`]; `tokens` = each chunk once (reusable). The gap shows the form that agrees with the word before `___` (or `subject`); `tense: past`, `plural: true/false` and `contract: false` override |
 | `click` | `instructions`, `words`: `{ text, feedback }`, `keyWords` | each `keyWords` entry must be a `words` text |
 | `imageDisplay` | `imagePath` (`altText` recommended) | path as in `src/imageMap.js` |
 

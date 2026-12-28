@@ -81,6 +81,7 @@ const QuestionRenderer = ({
           columns={props.columns}
           rows={props.rows}
           tokens={props.tokens}
+          conjugate={props.conjugate}
           {...commonProps}
         />
       );

@@ -724,12 +724,15 @@
      "correctAnswer": "The match kicks off at three."
     },
     {
-     "type": "gapFill",
-     "template": "What _____ you doing tonight? Anything fun?",
-     "correctAnswers": [
-      "are",
-      "'re"
-     ]
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Have I to wear a tie?",
+      "Must I to wear a tie?",
+      "Do I must wear a tie?",
+      "Do I have to wear a tie?"
+     ],
+     "correctAnswer": "Do I have to wear a tie?"
     },
     {
      "type": "multipleChoice",
@@ -907,55 +910,51 @@
     },
     {
      "type": "popBox",
+     "conjugate": true,
      "columns": [
-      "Sentence",
-      "Form"
+      "Sentence"
      ],
      "rows": [
       {
        "header": "The ice is cracking! He ___ fall in.",
        "blanks": [
-        "'s going to"
+        "be going to"
        ]
       },
       {
        "header": "I think you ___ like my cousin.",
        "blanks": [
-        "'ll"
+        "will"
        ]
       },
       {
        "header": "Look at that line. We ___ miss the movie.",
        "blanks": [
-        "'re going to"
+        "be going to"
        ]
       },
       {
        "header": "Don't worry, it ___ be fine.",
        "blanks": [
-        "'ll"
+        "will"
        ]
       },
       {
        "header": "My hands are shaking. I ___ drop it!",
        "blanks": [
-        "'m going to"
+        "be going to"
        ]
       },
       {
        "header": "I'm sure they ___ love the cake.",
        "blanks": [
-        "'ll"
+        "will"
        ]
       }
      ],
      "tokens": [
-      "'s going to",
-      "'ll",
-      "'ll",
-      "'ll",
-      "'re going to",
-      "'m going to"
+      "be going to",
+      "will"
      ]
     },
     {

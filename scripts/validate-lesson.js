@@ -60,6 +60,15 @@ const checks = {
     if (!isStrArr(q.columns) || !Array.isArray(q.rows) || !isStrArr(q.tokens)) {
       return err('needs `columns`, `rows` and `tokens`');
     }
+    if (q.conjugate) {
+      q.rows.forEach((row, r) => {
+        if (!row.header || (row.header.match(/___/g) || []).length !== 1) err(`row ${r + 1} needs a header with exactly one ___`);
+        if (!Array.isArray(row.blanks) || row.blanks.length !== 1) err(`row ${r + 1} needs exactly one blank (the chunk)`);
+        else if (!q.tokens.includes(row.blanks[0])) err(`row ${r + 1}: "${row.blanks[0]}" is not one of the tokens`);
+      });
+      if (new Set(q.tokens).size !== q.tokens.length) err('conjugating `tokens` should list each chunk once');
+      return;
+    }
     const blanks = [];
     q.rows.forEach((row, r) => {
       if (!row.header || !Array.isArray(row.blanks)) return err(`row ${r + 1} needs \`header\` and \`blanks\``);

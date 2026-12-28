@@ -5,6 +5,7 @@ import {
   MouseSensor, TouchSensor, KeyboardSensor, useSensor, useSensors,
 } from '@dnd-kit/core';
 import { QuestionHandler } from '../../utils/ProgressManager';
+import { conjugate as conjugateChunk, subjectBeforeGap } from '../glossary/verbChainModel';
 
 // ── Token in the bank ────────────────────────────────────────────
 const BankToken = ({ id, value, disabled }) => {
@@ -30,7 +31,7 @@ const BankToken = ({ id, value, disabled }) => {
 };
 
 // ── Token placed inside a cell (draggable back out) ──────────────
-const PlacedToken = ({ cellId, value, answered }) => {
+const PlacedToken = ({ cellId, value, label, answered }) => {
   const { attributes, listeners, setNodeRef, isDragging } = useDraggable({
     id: `placed-${cellId}`,
     disabled: answered,
@@ -47,13 +48,13 @@ const PlacedToken = ({ cellId, value, answered }) => {
       ].join(' ').trim()}
       title="Drag to move or drop here to remove"
     >
-      {value}
+      {label || value}
     </span>
   );
 };
 
 // ── Droppable cell — shows PlacedToken or dashed empty state ─────
-const DropCell = ({ id, filled, filledValue, answered, isCorrect }) => {
+const DropCell = ({ id, filled, filledValue, label, answered, isCorrect, inline }) => {
   const { setNodeRef, isOver } = useDroppable({ id });
   return (
     <div
@@ -63,10 +64,12 @@ const DropCell = ({ id, filled, filledValue, answered, isCorrect }) => {
         filled   ? 'filled'    : '',
         isOver   ? 'over'      : '',
         answered ? (isCorrect  ? 'correct' : 'incorrect') : '',
+        inline   ? 'inline-cell' : '',
       ].join(' ').trim()}
+      style={inline ? { display: 'inline-flex', minWidth: '7em', margin: '0 0.25em', verticalAlign: 'middle' } : undefined}
     >
       {filled
-        ? <PlacedToken cellId={id} value={filledValue} answered={answered} />
+        ? <PlacedToken cellId={id} value={filledValue} label={label} answered={answered} />
         : '·····'
       }
     </div>
@@ -91,6 +94,7 @@ const BoxPopActivity = ({
   columns = [],
   rows = [],
   tokens = [],
+  conjugate = false,
   onAnswer,
   questionId = 'popbox-default',
   progressManager,
@@ -208,6 +212,16 @@ const handleDragEnd = (event) => {
   };
 
   
+  // Conjugating mode: each row is a sentence with one gap (___). The student
+  // drags a chunk (be going to, will, have to...) and the gap shows the form
+  // that agrees with the subject before it. Answers are checked by chunk.
+  const labelFor = (row, value) => (value ? conjugateChunk(value, {
+    subject: row.subject || subjectBeforeGap(row.header),
+    tense: row.tense,
+    contract: row.contract !== false,
+    plural: row.plural,
+  }) : '');
+
   // Which bank token IDs are currently placed in cells
   const placedTokenValues = new Set(Object.values(filled));
 
@@ -220,41 +234,68 @@ const handleDragEnd = (event) => {
     >
       <div className="griddrop-container">
 
+        {conjugate ? (
+          <div className="griddrop-sentences">
+            {rows.map((row, r) => {
+              const cellId   = `${r}-0`;
+              const value    = filled[cellId] || '';
+              const label    = labelFor(row, value);
+              const [before = '', after = ''] = row.header.split('___');
+              const shownBefore = label.startsWith("'") ? before.replace(/\s+$/, '') : before;
+              return (
+                <div key={r} className="griddrop-sentence" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', margin: '0.5em 0' }}>
+                  <span>{shownBefore}</span>
+                  <DropCell
+                    id={cellId}
+                    inline
+                    filled={!!value}
+                    filledValue={value}
+                    label={label}
+                    answered={answered}
+                    isCorrect={value.toLowerCase() === (correctMap[cellId] || '').toLowerCase()}
+                  />
+                  <span>{after}</span>
+                </div>
+              );
+            })}
+          </div>
+        ) : (
         <table className="griddrop-table">
-          <thead>
-            <tr>
-              {columns.map((col, i) => (
-                <th key={i} className="griddrop-th">{col}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row, r) => (
-              <tr key={r}>
-                <td className="griddrop-row-header">{row.header}</td>
-                {row.blanks.map((_, c) => {
-                  const cellId    = `${r}-${c}`;
-                  const raw       = filled[cellId] || '';
-                  const placedVal = raw.replace(/-\d+$/, '');
-                  const expected  = correctMap[cellId];
-                  return (
-                    <td key={c} className="griddrop-td">
-                      <DropCell
-                        id={cellId}
-                        filled={!!placedVal}
-                        filledValue={placedVal}
-                        answered={answered}
-                        isCorrect={
-                          placedVal.toLowerCase() === expected.toLowerCase()
-                        }
-                      />
-                    </td>
-                  );
-                })}
+            <thead>
+              <tr>
+                {columns.map((col, i) => (
+                  <th key={i} className="griddrop-th">{col}</th>
+                ))}
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {rows.map((row, r) => (
+                <tr key={r}>
+                  <td className="griddrop-row-header">{row.header}</td>
+                  {row.blanks.map((_, c) => {
+                    const cellId    = `${r}-${c}`;
+                    const raw       = filled[cellId] || '';
+                    const placedVal = raw.replace(/-\d+$/, '');
+                    const expected  = correctMap[cellId];
+                    return (
+                      <td key={c} className="griddrop-td">
+                        <DropCell
+                          id={cellId}
+                          filled={!!placedVal}
+                          filledValue={placedVal}
+                          answered={answered}
+                          isCorrect={
+                            placedVal.toLowerCase() === expected.toLowerCase()
+                          }
+                        />
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
 
         <BankZone>
           {tokens.map((tok, i) => (
@@ -264,7 +305,7 @@ const handleDragEnd = (event) => {
               value={tok}
               disabled={
                 answered ||
-                placedTokenValues.has(`${tok}-${i}`)
+                (!conjugate && placedTokenValues.has(`${tok}-${i}`))
               }
             />
           ))}

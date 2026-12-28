@@ -540,6 +540,1873 @@
      "correctAnswer": "Yes, of course you can."
     }
    ]
+  },
+  {
+   "title": "Obligation and advice: must, have to, should",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Obligation and advice: must, have to, should",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Must and have to mean the same in positive statements, but their negatives split into opposite ideas. Must is a pure modal, so not attaches straight to it, and the action becomes forbidden. Have to behaves like a half modal, with to between have and the main verb. Its negative needs do, and it removes the obligation: the action becomes optional, not forbidden. Should is softer: a recommendation, not a rule.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the main verbs that are optional.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "mustn't",
+       "feedback": "The modal, not the main verb. It forbids.",
+       "correct": false
+      },
+      {
+       "text": "feed",
+       "feedback": "A main verb, but it's forbidden. The bears agree.",
+       "correct": false
+      },
+      {
+       "text": "the bears,",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "don't have to",
+       "feedback": "What makes it optional. Choose the main verb after it.",
+       "correct": false
+      },
+      {
+       "text": "stay",
+       "feedback": "Optional: don't have to stay. In the car or out, your call.",
+       "correct": true
+      },
+      {
+       "text": "in the car.",
+       "feedback": "Not a main verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "stay"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Form"
+     ],
+     "rows": [
+      {
+       "header": "You ___ smoke on the plane.",
+       "blanks": [
+        "mustn't"
+       ]
+      },
+      {
+       "header": "It's Sunday. I ___ get up early.",
+       "blanks": [
+        "don't have to"
+       ]
+      },
+      {
+       "header": "She ___ wear a uniform at work.",
+       "blanks": [
+        "has to"
+       ]
+      },
+      {
+       "header": "You look pale. You ___ see a doctor.",
+       "blanks": [
+        "should"
+       ]
+      },
+      {
+       "header": "Passengers ___ fasten their seat belts.",
+       "blanks": [
+        "must"
+       ]
+      },
+      {
+       "header": "It's free. He ___ pay.",
+       "blanks": [
+        "doesn't have to"
+       ]
+      }
+     ],
+     "tokens": [
+      "must",
+      "don't have to",
+      "doesn't have to",
+      "should",
+      "mustn't",
+      "has to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Entry is free. You ___ pay.",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "haven't to",
+      "don't must"
+     ],
+     "correctAnswer": "don't have to"
+    },
+    {
+     "type": "gapFill",
+     "template": "In most countries, you _____ drive on the right.",
+     "correctAnswers": [
+      "have to",
+      "must",
+      "'ve got to",
+      "need to",
+      "are supposed to",
+      "are required to",
+      "should"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "What _____ you doing tonight? Anything fun?",
+     "correctAnswers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "leave",
+      "so",
+      "you",
+      "Do",
+      "have",
+      "early?",
+      "to"
+     ],
+     "correctOrder": [
+      "Do",
+      "you",
+      "have",
+      "to",
+      "leave",
+      "so",
+      "early?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "May I come in? is about...",
+     "options": [
+      "certainty",
+      "permission",
+      "ability",
+      "obligation"
+     ],
+     "correctAnswer": "permission"
+    },
+    {
+     "type": "gapFill",
+     "template": "She _____ to wear a helmet on the construction site.",
+     "correctAnswers": [
+      "has",
+      "needs",
+      "has got",
+      "'s got",
+      "ought",
+      "is required",
+      "is told",
+      "is supposed"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "You mustn't.",
+       "right": "It's against the rules."
+      },
+      {
+       "left": "You don't have to.",
+       "right": "It's up to you."
+      },
+      {
+       "left": "You should.",
+       "right": "It's a good idea."
+      },
+      {
+       "left": "You must.",
+       "right": "It's a rule, or it's urgent."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "would and could",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "would and could",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Would and could are like other forms of will and can, used for the past or to be polite. They work for probability, conditions, permission and many other conversational jobs. In questions, they go before the subject.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the modals that soften the request.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Could",
+       "feedback": "Polite: softer than can.",
+       "correct": true
+      },
+      {
+       "text": "you",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "possibly",
+       "feedback": "It softens too, but it's an adverb, not a modal.",
+       "correct": false
+      },
+      {
+       "text": "move",
+       "feedback": "The root after could.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "car?",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "Would",
+       "feedback": "Polite: softer than will.",
+       "correct": true
+      },
+      {
+       "text": "you",
+       "feedback": "Not a modal.",
+       "correct": false
+      },
+      {
+       "text": "mind?",
+       "feedback": "The verb after would.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Could",
+      "Would"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "When I was a kid, my dad ___ read me the same book every night.",
+     "options": [
+      "will",
+      "could",
+      "would",
+      "would to"
+     ],
+     "correctAnswer": "would"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ you like some more cake?",
+     "correctAnswers": [
+      "Would"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Job"
+     ],
+     "rows": [
+      {
+       "header": "Would you like tea?",
+       "blanks": [
+        "an offer"
+       ]
+      },
+      {
+       "header": "Could you help me?",
+       "blanks": [
+        "a polite request"
+       ]
+      },
+      {
+       "header": "I could swim at four.",
+       "blanks": [
+        "past ability"
+       ]
+      },
+      {
+       "header": "Every summer we would camp by the lake.",
+       "blanks": [
+        "past habit"
+       ]
+      },
+      {
+       "header": "It could rain later.",
+       "blanks": [
+        "possibility"
+       ]
+      }
+     ],
+     "tokens": [
+      "a polite request",
+      "possibility",
+      "an offer",
+      "past ability",
+      "past habit"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "down?",
+      "Could",
+      "the",
+      "music",
+      "you",
+      "turn"
+     ],
+     "correctOrder": [
+      "Could",
+      "you",
+      "turn",
+      "the",
+      "music",
+      "down?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which chain is right?",
+     "options": [
+      "might is waiting",
+      "might be wait",
+      "mights be waiting",
+      "might be waiting"
+     ],
+     "correctAnswer": "might be waiting"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ come to the party, but I have to work.",
+     "correctAnswers": [
+      "would",
+      "could",
+      "'d",
+      "would love to",
+      "'d love to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'd love to can dance.",
+      "I'd love can dance.",
+      "I'd love to be able to dance.",
+      "I'd love to could dance."
+     ],
+     "correctAnswer": "I'd love to be able to dance."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Would you like a ride?",
+       "right": "Yes, please. That'd be great."
+      },
+      {
+       "left": "Could you hold this?",
+       "right": "Sure, no problem."
+      },
+      {
+       "left": "Would you mind if I sat here?",
+       "right": "Not at all. Go ahead."
+      },
+      {
+       "left": "Could I ask you something?",
+       "right": "Of course."
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "You might _____ to wait a bit.",
+     "correctAnswers": [
+      "have",
+      "need",
+      "want"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "must and can't: sure it is, sure it isn't",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "must and can't: sure it is, sure it isn't",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "When you have eliminated the impossible, whatever remains, however improbable, must be the truth. (Arthur Conan Doyle, 1890)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Must and can't are the two ends of the certainty scale. Must is a positive conclusion from evidence; can't is the negative one. The opposite of must for certainty is can't, not mustn't: mustn't is always a rule, never a guess.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the guess, not the rule.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "must",
+       "feedback": "A guess from evidence: a long flight.",
+       "correct": true
+      },
+      {
+       "text": "be",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "exhausted",
+       "feedback": "The adjective after must be.",
+       "correct": false
+      },
+      {
+       "text": "after",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "flight,",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "mustn't",
+       "feedback": "A rule. Never a guess.",
+       "correct": false
+      },
+      {
+       "text": "fall",
+       "feedback": "The root after mustn't.",
+       "correct": false
+      },
+      {
+       "text": "asleep",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the guess.",
+       "correct": false
+      },
+      {
+       "text": "wheel.",
+       "feedback": "Not the guess.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "must"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's only 19. She ___ be the teacher.",
+     "options": [
+      "mustn't",
+      "doesn't have to",
+      "won't",
+      "can't"
+     ],
+     "correctAnswer": "can't"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Modal"
+     ],
+     "rows": [
+      {
+       "header": "The lights are off. They ___ be out.",
+       "blanks": [
+        "must"
+       ]
+      },
+      {
+       "header": "He just ate. He ___ be hungry.",
+       "blanks": [
+        "can't"
+       ]
+      },
+      {
+       "header": "She's yawning. She ___ be tired.",
+       "blanks": [
+        "must"
+       ]
+      },
+      {
+       "header": "That ___ be Tom. Tom's on a boat.",
+       "blanks": [
+        "can't"
+       ]
+      },
+      {
+       "header": "You ___ be joking!",
+       "blanks": [
+        "must"
+       ]
+      }
+     ],
+     "tokens": [
+      "can't",
+      "can't",
+      "must",
+      "must",
+      "must"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "You've been driving for ten hours. You _____ be exhausted.",
+     "correctAnswers": [
+      "must",
+      "'ve got to",
+      "have got to",
+      "have to",
+      "must really"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which can is about ability?",
+     "options": [
+      "Can I go now?",
+      "She can juggle five balls.",
+      "You can't smoke here.",
+      "It can't be true."
+     ],
+     "correctAnswer": "She can juggle five balls."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "anything?",
+      "have",
+      "we",
+      "Do",
+      "bring",
+      "to"
+     ],
+     "correctOrder": [
+      "Do",
+      "we",
+      "have",
+      "to",
+      "bring",
+      "anything?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Someone's knocking. It ___ be the plumber; he said he'd come at ten.",
+     "options": [
+      "must",
+      "can't",
+      "mustn't",
+      "doesn't have to"
+     ],
+     "correctAnswer": "must"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Must I wear a suit? B: No, you ___.",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "can't",
+      "won't"
+     ],
+     "correctAnswer": "don't have to"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "His car isn't here.",
+       "right": "He can't be home."
+      },
+      {
+       "left": "She's speaking perfect Italian.",
+       "right": "She must be Italian."
+      },
+      {
+       "left": "The baby's crying.",
+       "right": "He must be hungry."
+      },
+      {
+       "left": "The restaurant is empty on a Saturday.",
+       "right": "The food can't be very good."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "might, may, could: maybe",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "might, may, could: maybe",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Might, may and could sit in the middle of the certainty scale: possibly. May is a little more formal, and well makes it more likely. Should sits higher: what you expect if everything goes normally. Their negatives aren't even: may not and might not leave the door open, while can't shuts it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that's more sure than maybe.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "might",
+       "feedback": "Maybe. The middle of the scale.",
+       "correct": false
+      },
+      {
+       "text": "snow",
+       "feedback": "The root after might.",
+       "correct": false
+      },
+      {
+       "text": "tonight,",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "roads",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "should",
+       "feedback": "What you expect if everything goes normally: higher than might.",
+       "correct": true
+      },
+      {
+       "text": "be",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "clear",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "by",
+       "feedback": "Not the surer word.",
+       "correct": false
+      },
+      {
+       "text": "morning.",
+       "feedback": "Not the surer word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "should"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He's not answering. He ___ be in the shower.",
+     "options": [
+      "mights",
+      "might to",
+      "might",
+      "can"
+     ],
+     "correctAnswer": "might"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Modal"
+     ],
+     "rows": [
+      {
+       "header": "Take an umbrella. It ___ rain.",
+       "blanks": [
+        "might"
+       ]
+      },
+      {
+       "header": "It shipped Monday. It ___ arrive today.",
+       "blanks": [
+        "should"
+       ]
+      },
+      {
+       "header": "She ___ well be right.",
+       "blanks": [
+        "may"
+       ]
+      },
+      {
+       "header": "That ___ be the answer, or not.",
+       "blanks": [
+        "could"
+       ]
+      },
+      {
+       "header": "He ___ not know about the party.",
+       "blanks": [
+        "may"
+       ]
+      }
+     ],
+     "tokens": [
+      "should",
+      "may",
+      "could",
+      "may",
+      "might"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm not sure. I _____ go to the gym later, or I might just nap.",
+     "correctAnswers": [
+      "might",
+      "may",
+      "could"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the most likely?",
+     "options": [
+      "She might win.",
+      "She could win.",
+      "She might not win.",
+      "She may well win."
+     ],
+     "correctAnswer": "She may well win."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "well",
+      "be",
+      "They",
+      "late.",
+      "may"
+     ],
+     "correctOrder": [
+      "They",
+      "may",
+      "well",
+      "be",
+      "late."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which negative shuts the door completely?",
+     "options": [
+      "It can't be true.",
+      "It might not be true.",
+      "It may not be true.",
+      "It mightn't be true."
+     ],
+     "correctAnswer": "It can't be true."
+    },
+    {
+     "type": "gapFill",
+     "template": "The flight left on time, so they _____ land around six.",
+     "correctAnswers": [
+      "should",
+      "will",
+      "'ll",
+      "ought to",
+      "are due to",
+      "are supposed to",
+      "might",
+      "may",
+      "could",
+      "are going to",
+      "'re going to"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "might",
+       "right": "maybe"
+      },
+      {
+       "left": "should",
+       "right": "probably, if all goes normally"
+      },
+      {
+       "left": "can't",
+       "right": "no way"
+      },
+      {
+       "left": "must",
+       "right": "almost certain"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which may is about permission?",
+     "options": [
+      "It may rain.",
+      "She may be late.",
+      "You may leave now.",
+      "They may well agree."
+     ],
+     "correctAnswer": "You may leave now."
+    }
+   ]
+  },
+  {
+   "title": "must be doing: certainty about now",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "must be doing: certainty about now",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To guess about something happening right now, put the continuous after the modal: modal + be + -ing, the same chain as anywhere else.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She must be sleeping.",
+       "feedback": "modal + be + -ing.",
+       "correct": true
+      },
+      {
+       "text": "She must sleeping.",
+       "feedback": "be is missing: must be sleeping.",
+       "correct": false
+      },
+      {
+       "text": "They can't be dating. They hate each other.",
+       "feedback": "can't + be + -ing.",
+       "correct": true
+      },
+      {
+       "text": "He might be cooking. Something smells amazing.",
+       "feedback": "might + be + -ing.",
+       "correct": true
+      },
+      {
+       "text": "You must be joke.",
+       "feedback": "-ing after be: must be joking.",
+       "correct": false
+      },
+      {
+       "text": "We could be waiting for hours.",
+       "feedback": "could + be + -ing.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "He might be cooking. Something smells amazing.",
+      "She must be sleeping.",
+      "They can't be dating. They hate each other.",
+      "We could be waiting for hours."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Listen to that noise. The neighbors ___ a party.",
+     "options": [
+      "must having",
+      "must have",
+      "must be having",
+      "must are having"
+     ],
+     "correctAnswer": "must be having"
+    },
+    {
+     "type": "gapFill",
+     "template": "There's no way. That _____ be right.",
+     "correctAnswers": [
+      "can't",
+      "cannot",
+      "couldn't",
+      "couldn't possibly",
+      "just can't"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Verb"
+     ],
+     "rows": [
+      {
+       "header": "The baby's quiet. She must be ___.",
+       "blanks": [
+        "sleeping"
+       ]
+      },
+      {
+       "header": "Something smells great. He must be ___.",
+       "blanks": [
+        "cooking"
+       ]
+      },
+      {
+       "header": "They can't be ___. It's 3 a.m.",
+       "blanks": [
+        "working"
+       ]
+      },
+      {
+       "header": "The floor's wet. Someone must be ___.",
+       "blanks": [
+        "mopping"
+       ]
+      },
+      {
+       "header": "You must be ___!",
+       "blanks": [
+        "joking"
+       ]
+      }
+     ],
+     "tokens": [
+      "working",
+      "cooking",
+      "joking",
+      "sleeping",
+      "mopping"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "She woulds never say that.",
+      "She would never to say that.",
+      "She would never says that.",
+      "She would never say that."
+     ],
+     "correctAnswer": "She would never say that."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "at",
+      "working",
+      "She",
+      "this",
+      "be",
+      "hour.",
+      "can't"
+     ],
+     "correctOrder": [
+      "She",
+      "can't",
+      "be",
+      "working",
+      "at",
+      "this",
+      "hour."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The screen is frozen. The computer ___ updating.",
+     "options": [
+      "must be",
+      "must",
+      "must is",
+      "must been"
+     ],
+     "correctAnswer": "must be"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "The phone rings and rings.",
+       "right": "She must be sleeping."
+      },
+      {
+       "left": "Loud music from next door",
+       "right": "They must be having a party."
+      },
+      {
+       "left": "He's grinning at his phone.",
+       "right": "He must be texting someone special."
+      },
+      {
+       "left": "The office is dark.",
+       "right": "They can't be working late."
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm not sure where Leo is. He _____ be walking the dog.",
+     "correctAnswers": [
+      "might",
+      "may",
+      "could",
+      "must"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What does modal + be + -ing make a guess about?",
+     "options": [
+      "a past habit",
+      "a schedule",
+      "something happening right now",
+      "a promise"
+     ],
+     "correctAnswer": "something happening right now"
+    }
+   ]
+  },
+  {
+   "title": "Filling in for the missing forms",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Filling in for the missing forms",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Modals have no infinitive, no -ing and no past participle, so they can't sit after another auxiliary. Semi-modals step in: be able to for can, have to for must, be allowed to for may.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the stand-in for can.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'll",
+       "feedback": "will, the auxiliary that needs the stand-in.",
+       "correct": false
+      },
+      {
+       "text": "be able to",
+       "feedback": "can has no root form, so be able to fills in after will.",
+       "correct": true
+      },
+      {
+       "text": "fix it",
+       "feedback": "Not the stand-in for can.",
+       "correct": false
+      },
+      {
+       "text": "tomorrow,",
+       "feedback": "Not the stand-in for can.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the stand-in for can.",
+       "correct": false
+      },
+      {
+       "text": "I've had to",
+       "feedback": "A stand-in too, but for must.",
+       "correct": false
+      },
+      {
+       "text": "order",
+       "feedback": "Not the stand-in for can.",
+       "correct": false
+      },
+      {
+       "text": "a part.",
+       "feedback": "Not the stand-in for can.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "be able to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I hope I ___ come to your wedding.",
+     "options": [
+      "will can",
+      "'ll be able to",
+      "can will",
+      "'ll can"
+     ],
+     "correctAnswer": "'ll be able to"
+    },
+    {
+     "type": "gapFill",
+     "template": "She's _____ to leave early twice this week.",
+     "correctAnswers": [
+      "had",
+      "been allowed",
+      "been able",
+      "needed",
+      "wanted",
+      "tried"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Broken pair",
+      "Stand-in"
+     ],
+     "rows": [
+      {
+       "header": "will + can",
+       "blanks": [
+        "will be able to"
+       ]
+      },
+      {
+       "header": "have + must",
+       "blanks": [
+        "have had to"
+       ]
+      },
+      {
+       "header": "will + may",
+       "blanks": [
+        "will be allowed to"
+       ]
+      },
+      {
+       "header": "might + can",
+       "blanks": [
+        "might be able to"
+       ]
+      },
+      {
+       "header": "to + must",
+       "blanks": [
+        "to have to"
+       ]
+      }
+     ],
+     "tokens": [
+      "will be able to",
+      "to have to",
+      "have had to",
+      "might be able to",
+      "will be allowed to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the most polite?",
+     "options": [
+      "Can you close the door?",
+      "Would you mind closing the door?",
+      "Close the door.",
+      "You close the door."
+     ],
+     "correctAnswer": "Would you mind closing the door?"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "won't",
+      "We",
+      "be",
+      "allowed",
+      "to",
+      "park",
+      "here."
+     ],
+     "correctOrder": [
+      "We",
+      "won't",
+      "be",
+      "allowed",
+      "to",
+      "park",
+      "here."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The door was jammed, but we ___ get out.",
+     "options": [
+      "could",
+      "can",
+      "might",
+      "were able to"
+     ],
+     "correctAnswer": "were able to"
+    },
+    {
+     "type": "gapFill",
+     "template": "My grandmother _____ always say, 'Eat your crusts.'",
+     "correctAnswers": [
+      "would",
+      "'d",
+      "used to"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I will can swim.",
+       "right": "I will be able to swim."
+      },
+      {
+       "left": "She has must go.",
+       "right": "She has had to go."
+      },
+      {
+       "left": "I want to can speak French.",
+       "right": "I want to be able to speak French."
+      },
+      {
+       "left": "You will may leave.",
+       "right": "You will be allowed to leave."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why can't you say I've must leave?",
+     "options": [
+      "must has no V3.",
+      "must needs to.",
+      "must is always past.",
+      "have and must mean the same."
+     ],
+     "correctAnswer": "must has no V3."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: the same verb, two meanings",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: the same verb, two meanings",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Most modals do two jobs. One is about the world: rules, permission, ability. The other is about the speaker's mind: how sure they are. The verb after the modal gives a clue: action verbs lean toward obligation; be, state verbs and the perfect lean toward certainty.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the must that's a guess.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Guests",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "must",
+       "feedback": "The first must: a rule. Check-out is at noon, no matter what anyone thinks.",
+       "correct": false
+      },
+      {
+       "text": "check",
+       "feedback": "An action verb: it leans toward a rule.",
+       "correct": false
+      },
+      {
+       "text": "out",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "by",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "noon,",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "they",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "must",
+       "feedback": "The second must: a guess about right now, from the evidence.",
+       "correct": true
+      },
+      {
+       "text": "be",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      },
+      {
+       "text": "packing",
+       "feedback": "be + -ing after must: it leans toward a guess.",
+       "correct": false
+      },
+      {
+       "text": "already.",
+       "feedback": "Not the guessing must.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "must"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You must be tired. Is it a rule or a guess?",
+     "options": [
+      "a rule",
+      "a guess"
+     ],
+     "correctAnswer": "a guess"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Meaning"
+     ],
+     "rows": [
+      {
+       "header": "You must wear a helmet.",
+       "blanks": [
+        "a rule"
+       ]
+      },
+      {
+       "header": "You must be cold.",
+       "blanks": [
+        "a guess"
+       ]
+      },
+      {
+       "header": "You can't park here.",
+       "blanks": [
+        "a rule"
+       ]
+      },
+      {
+       "header": "That can't be right.",
+       "blanks": [
+        "a guess"
+       ]
+      },
+      {
+       "header": "You may go now.",
+       "blanks": [
+        "permission"
+       ]
+      },
+      {
+       "header": "It may be closed.",
+       "blanks": [
+        "a guess"
+       ]
+      }
+     ],
+     "tokens": [
+      "a rule",
+      "a guess",
+      "a rule",
+      "a guess",
+      "a guess",
+      "permission"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Students _____ leave their phones in their lockers.",
+     "correctAnswers": [
+      "must",
+      "have to",
+      "need to",
+      "should",
+      "are to",
+      "are required to",
+      "are asked to",
+      "are told to",
+      "are supposed to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb after must makes it lean toward a guess?",
+     "options": [
+      "wear",
+      "pay",
+      "leave",
+      "be"
+     ],
+     "correctAnswer": "be"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "be",
+      "must",
+      "You",
+      "starving."
+     ],
+     "correctOrder": [
+      "You",
+      "must",
+      "be",
+      "starving."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which can is about certainty, not ability?",
+     "options": [
+      "I can't swim.",
+      "That can't be right.",
+      "You can't park here.",
+      "Can you hear me?"
+     ],
+     "correctAnswer": "That can't be right."
+    },
+    {
+     "type": "gapFill",
+     "template": "He _____ be home. His car's not in the driveway.",
+     "correctAnswers": [
+      "can't",
+      "cannot",
+      "couldn't",
+      "might not",
+      "may not",
+      "isn't"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "must, about the world",
+       "right": "You must sign here."
+      },
+      {
+       "left": "must, about the mind",
+       "right": "She must be in love."
+      },
+      {
+       "left": "may, about the world",
+       "right": "You may sit down."
+      },
+      {
+       "left": "may, about the mind",
+       "right": "It may snow."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The train should arrive at noon. What does should mean here?",
+     "options": [
+      "The train has a duty to arrive.",
+      "Someone is giving the train advice.",
+      "I expect it to arrive at noon.",
+      "The train arrived at noon."
+     ],
+     "correctAnswer": "I expect it to arrive at noon."
+    }
+   ]
+  },
+  {
+   "title": "Overview: obligation, likelihood and evidence",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: obligation, likelihood and evidence",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Every modal sits on two scales at once. One runs from must to may: how strongly something is required or allowed. The other runs from must to might: how sure the speaker is. That second scale isn't about facts; it's about the speaker's evidence. Linguists call these deontic and epistemic meaning.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the modal about how sure the speaker is.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "feedback": "Not the modal about how sure.",
+       "correct": false
+      },
+      {
+       "text": "may",
+       "feedback": "About the world: permission.",
+       "correct": false
+      },
+      {
+       "text": "leave",
+       "feedback": "The root after may.",
+       "correct": false
+      },
+      {
+       "text": "now,",
+       "feedback": "Not the modal about how sure.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the modal about how sure.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not the modal about how sure.",
+       "correct": false
+      },
+      {
+       "text": "might",
+       "feedback": "About the speaker's mind: maybe.",
+       "correct": true
+      },
+      {
+       "text": "rain",
+       "feedback": "The root after might.",
+       "correct": false
+      },
+      {
+       "text": "later.",
+       "feedback": "Not the modal about how sure.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "might"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "must",
+       "right": "sure it's true"
+      },
+      {
+       "left": "should",
+       "right": "expected"
+      },
+      {
+       "left": "might",
+       "right": "possible"
+      },
+      {
+       "left": "can't",
+       "right": "sure it isn't"
+      }
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Scale"
+     ],
+     "rows": [
+      {
+       "header": "You must leave.",
+       "blanks": [
+        "force"
+       ]
+      },
+      {
+       "header": "It must be true.",
+       "blanks": [
+        "certainty"
+       ]
+      },
+      {
+       "header": "You may leave.",
+       "blanks": [
+        "force"
+       ]
+      },
+      {
+       "header": "It might be true.",
+       "blanks": [
+        "certainty"
+       ]
+      },
+      {
+       "header": "You should apologize.",
+       "blanks": [
+        "force"
+       ]
+      },
+      {
+       "header": "It should be sunny.",
+       "blanks": [
+        "certainty"
+       ]
+      }
+     ],
+     "tokens": [
+      "force",
+      "force",
+      "certainty",
+      "force",
+      "certainty",
+      "certainty"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which pair shows the two scales?",
+     "options": [
+      "You must leave. / You have to leave.",
+      "It might be true. / It may be true.",
+      "You can swim. / You could swim.",
+      "You must leave. / It must be true."
+     ],
+     "correctAnswer": "You must leave. / It must be true."
+    },
+    {
+     "type": "gapFill",
+     "template": "It's 9 a.m. on a Monday. The bank _____ be open by now.",
+     "correctAnswers": [
+      "should",
+      "must",
+      "will",
+      "'ll",
+      "ought to",
+      "might",
+      "may"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She must be home; her light's on. What's the speaker's evidence?",
+     "options": [
+      "her light's on",
+      "she must",
+      "home",
+      "nothing"
+     ],
+     "correctAnswer": "her light's on"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "true?",
+      "that",
+      "Could",
+      "be"
+     ],
+     "correctOrder": [
+      "Could",
+      "that",
+      "be",
+      "true?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is advice, not a rule?",
+     "options": [
+      "You should try the fish here.",
+      "You must show your ID.",
+      "You have to be 18.",
+      "You mustn't park here."
+     ],
+     "correctAnswer": "You should try the fish here."
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't call him now. He might _____ driving.",
+     "correctAnswers": [
+      "be"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is about the speaker's mind, not the world?",
+     "options": [
+      "You might take the bus.",
+      "You must take the bus.",
+      "You can take the bus.",
+      "That might be our bus."
+     ],
+     "correctAnswer": "That might be our bus."
+    }
+   ]
   }
  ]
 }
