@@ -1,0 +1,404 @@
+{
+ "Auxiliaries": {
+  "1": {
+   "title": "Intro",
+   "paras": [
+    "An auxiliary verb helps the main verb follow grammar rules by taking forms and places that the main verb cannot. Negative sentences, questions, aspects and moods all need auxiliaries.",
+    "There are three primary verbs that act as auxiliaries, be, do and have. These auxiliaries must conjugate and agree with the subject and tense. There are a dozen or so more modal verbs that act as auxiliaries whenever they can. Most auxiliaries can take negative forms with -n’t. Except for simple, all the verb constructions require one or more auxiliary verbs."
+   ],
+   "stopped": true
+  },
+  "2": {
+   "title": "do in questions and negatives",
+   "paras": [
+    "Questions require an auxiliary before the subject. If there is no available auxiliary form, then do appears. Negative sentences strictly require the word not to follow an auxiliary verb. It cannot follow the main verb so in simple sentences, the verb do appears with contracts with not to form don’t.",
+    "In question and negative sentences, the verb do takes grammatical tenses and conjugations that go on the main verb in positive. This leaves the main verb as a bare root."
+   ],
+   "stopped": true
+  },
+  "3": {
+   "title": "do twice: What do you do?",
+   "paras": [
+    "Do works two jobs. As an auxiliary it carries the tense and the question; as a main verb it means perform or act. Nothing stops it doing both in one sentence: What do you do? I don't do mornings.",
+    "The first do is the operator. The second is the action. Take the first away and the question falls apart: What you do?"
+   ],
+   "stopped": false
+  },
+  "4": {
+   "title": "Short answers and echoes",
+   "paras": [
+    "Answers to closed questions can just be yes or no, but formal answers often includes the subject and auxiliary as well. The auxiliary conjugates to the subject, carries the tense and can take the negative form. These short answers do not repeat the main verb. They’re in the statement order (subject + auxiliary) and falling intonation of an answer.",
+    "An echo response is similar but uses the rising intonation and order (auxiliary + subject) of a question. It’s mainly used to continue the conversation without really saying anything."
+   ],
+   "stopped": false
+  },
+  "5": {
+   "title": "So do I, neither do I",
+   "paras": [
+    "To agree without repeating the whole sentence, use so or neither + operator + subject: \"I love jazz.\" \"So do I.\" \"I can't swim.\" \"Neither can I.\"",
+    "The operator matches the original: I've been there > So have I. I was tired > So was I. In speech, Me too and Me neither do the same job."
+   ],
+   "stopped": false
+  },
+  "6": {
+   "title": "I think so, I hope not",
+   "paras": [
+    "So and not can stand in for a whole clause after verbs of thinking: \"Is it raining?\" \"I think so.\" \"I hope not.\" I'm afraid so gives bad news politely.",
+    "With think, the negative usually moves to the verb: I don't think so is more natural than I think not."
+   ],
+   "stopped": false
+  },
+  "7": {
+   "title": "be and have as helpers",
+   "paras": [
+    "Using an auxiliary before the main verb creates a construction that adds voices and aspects. The auxiliary tells the next verb its form. Be + V-ing creates the continuous aspect. Be + V3 creates the passive voice. Have + V3 creates the perfect aspect. Have + obj + V3 creates the causative voice.",
+    "Be is also the head of other half-modal constructions like be going to and be supposed to. Have is the head of some moods expressing obligation like have to, and have got to."
+   ],
+   "stopped": true
+  },
+  "8": {
+   "title": "Question tags",
+   "paras": [
+    "Add a confirming question at the end of a statement by with the negated auxiliary, plus the subject in a rising tone. A negative statement usually has a positive tag and visa versa.",
+    "In simple tenses that don’t use auxiliary verbs, do supports the structure. In past tense, do is V2 and becomes did or didn’t."
+   ],
+   "stopped": false
+  },
+  "9": {
+   "title": "'s: is or has?",
+   "paras": [
+    "The little 's hides two different auxiliaries. He's going is he is going. He's gone is he has gone. The ending on the next verb tells you which: -ing follows is, a V3 follows has.",
+    "With no verb after it, look at what follows: She's tired (is), She's got a car (has). And then there's possession: Tom's car. Three jobs, one letter."
+   ],
+   "stopped": false
+  },
+  "10": {
+   "title": "Emphatic do",
+   "paras": [
+    "Do can appear to support emphasis in positive, simple sentences. Emphasis has a strong, meaningful effect in English, often contradiction a meaning implied by another word in the sentence. When someone says that someone didn’t do something, it can be emphasized that the thing did actually happen. Again, this strips the root of its tense and personal conjugation."
+   ],
+   "stopped": false
+  },
+  "11": {
+   "title": "Negative Questions",
+   "paras": [
+    "Put the negative on the auxiliary and the question changes direction: Don't you like it? You're not asking; you're expecting a yes, and you're a little surprised.",
+    "The answer follows the facts, not the question. If you like it: Yes, I do. If you don't: No, I don't. Yes, I don't is never right, however the question is built."
+   ],
+   "stopped": false
+  },
+  "12": {
+   "title": "The Operator",
+   "paras": [
+    "The operator is the verb that fills the first position in a verb chain and has the task of carrying the tense, polarity and personal conjugation. It’s a necessary position in all sentence constructions aside from positive, simple statements. Whether the verb chain has one auxiliary or a chain of four, the operator is the first one, that jumps before the sentence in a question, and takes the negative form in a sentence.",
+    "There are four tests a verb must pass to be considered an operator making the acronym NICE. Negation: it needs to stay grammatical and accept the word not after it. Inversion: it needs to jump in front of the subject in questions. Code: it needs to stand alone to represent the entire verb form as an echo or tag question. Emphasis: it needs to allow emphatic stress."
+   ],
+   "stopped": false
+  },
+  "13": {
+   "title": "Honorary Operators",
+   "paras": [
+    "The NICE’s doors open to our modals and all forms of our primary auxiliaries but they also swing open to quite a few other verbs from time to time. You needn’t use a dummy operator in this simple sentences. Had better and would rather both pass the NICE test. To invert, they split the subject in and keeping the operator fronted.",
+    "Some verbs used to have negative forms but can no longer can’t pass the Negative or Inversion parts of the NICE test, but they used to. Dare we go on? Suffice to say that only the strongest operators can front and negate."
+   ],
+   "stopped": false
+  }
+ },
+ "The Continuous Aspect": {
+  "1": {
+   "title": "Intro",
+   "paras": [
+    "An event taking time across a moment is expressed with the auxiliary be verb with the V-ing. The continuous aspect has a high priority, second only to passive. Unless the sentence is in passive, the main verb will take the -ing form, even in long verb chains. This aspect is used to describe present actions, as well as past and future actions with duration. It is not used with states.",
+    "Time and the duration of the action are emphasized, sometimes to describe a repeated action or habit, but it makes repeated actions sound boring or tedious."
+   ],
+   "stopped": false
+  },
+  "2": {
+   "title": "Form",
+   "paras": [
+    "Continuous sentences use the auxiliary verb to be and put the next verb in the -ing form. Their auxiliary conjugates irregularly."
+   ],
+   "stopped": false
+  },
+  "3": {
+   "title": "Present Continuous",
+   "paras": [
+    "Be in the present form plus the main verb in -ing form is used for actions happening in the moment. Use it for what’s happening now. You are reading this sentence.",
+    "Questions switch the subject and be. Negatives put not after be.",
+    "The silent -e at the end of many verbs drops before it gets the -ing. A short final consonant doubles, and -ie becomes -y"
+   ],
+   "stopped": false
+  },
+  "4": {
+   "title": "Habits and trends",
+   "paras": [
+    "The auxiliary verb to be stakes you in the situation, while the -ing inflection frames the verb as taking time. Add always and make an accusation on someone’s personal habits and you’ve got, You’re always complaining! perfect for whining about bad habits.",
+    "It’s a flat happening in the present moment, purely descriptive of the event happening at the moment; time passing right now. It describes trends. [ng at your post describes a repeated action a lot better than People look a t your post.] does in the context because present continuous captures a wave of separate, repeated events happening across a temporary window of time, whereas Present Simple would turn it into a permanent, timeless routine."
+   ],
+   "stopped": false
+  },
+  "5": {
+   "title": "State verbs that change meaning",
+   "paras": [
+    "State verbs avoid the -ing form, but some state verbs have a second meaning when they’re used as actions. The sense verbs see, smell, hear and feel all strictly avoid the Ving but they all have different meanings as actions. Then there's I'm loving it: a state pushed into continuous to make a feeling sound live, right now. Advertisers love it. Grammar teachers, less so.",
+    "[I think it's a good idea (opinion) / I'm thinking about it (the process)",
+    "She has a car (owns) / She's having lunch (eating)",
+    "I see what you mean (understand) / I'm seeing the doctor at three (meeting)",
+    "The soup tastes good (state) / The chef is tasting the soup (action)",
+    "]"
+   ],
+   "stopped": false
+  },
+  "6": {
+   "title": "Future arrangements",
+   "paras": [
+    "Present continuous can talk about the future when the plan’s already made and someone else knows. Events that are set on your agenda are talked about in the present continuous. [What are you doing > now. What are you doing tonight? > plans ]  Give it a time to ask about plans. It’s for things you arrange with people and places. It's raining tomorrow. The weather doesn't take bookings: It's going to rain tomorrow."
+   ],
+   "stopped": false
+  },
+  "7": {
+   "title": "Past continuous",
+   "paras": [
+    "A tense and an aspect both deal with time. The tense, past tells us it happened before the moment, and the aspect continuous tells us the event lasted a while. In continuous tenses the main verb is always in the -ing form.",
+    "Stories and other past actions often begin with past continuous. It also works well to frame an another event in a complex sentence with the connecting word while. It can also make a polite introduction with thoughtful verbs like,  I was wondering or I was thinking."
+   ],
+   "stopped": true
+  },
+  "8": {
+   "title": "Past continuous: form",
+   "paras": [
+    "The verb construction takes two functions P(V) = V2 and C(V) = be + Ving and combines them PC(V) = (be)2 + Ving. The auxiliary verb be in form 2 conjugates to the subject as was or were."
+   ],
+   "stopped": false
+  },
+  "9": {
+   "title": "Past simple or past continuous",
+   "paras": [
+    "Past simple describes the event. Past Continuous is the scene. Using the continuous aspect on an event stretches it out and creates a setting for something else to happen over. It works well with complex sentences that use the conjunctive adverb while. An action in progress at a moment takes past continuous [At nine, she was writing emails.]"
+   ],
+   "stopped": false
+  },
+  "10": {
+   "title": "Interrupted actions: when and while",
+   "paras": [
+    "Past Continuous can be one or both parts of a complex sentence happening in the past. Join two clauses with a connecting word like when, which interrupts an action in progress with another usually in past simple, or while, which adds an action happening at the same time.",
+    "This is a good narrative way to frame an action. It helps add scenery for the beginning of a story."
+   ],
+   "stopped": true
+  },
+  "11": {
+   "title": "Foreground and Background",
+   "paras": [
+    "A good story uses past continuous to creates a background and past simple for foreground events. Past continuous happens slowly and give the plot time to play out. Writers use the continuous aspect for setting details and to create a kind of scene for the plot details to play out on."
+   ],
+   "stopped": false
+  },
+  "12": {
+   "title": "Hard edge: past continuous to be polite",
+   "paras": [
+    "English uses distance to be more polite and less direct. I want to ask you something is direct. I wanted to ask you something steps back. I was wondering if I could ask you something steps back and takes its time. The more distance, the softer the request. [thinking verbs: I was wondering, I was hoping, I was thinking we could... ]"
+   ],
+   "stopped": false
+  },
+  "13": {
+   "title": "Future continuous: be after a modal",
+   "paras": [
+    "Modal verbs tell the following verb to take the root form, so the continuous auxiliary be stays as be.  It talks about a possible event rolling out in the future. [This time tomorrow, I'll be lying on a beach",
+    "] It’s also a polite way to ask about plans [Will you be using the car tonight?",
+    "]. Other modals give their particular flavor to future happenings."
+   ],
+   "stopped": false
+  },
+  "14": {
+   "title": "Overview: progressive aspect",
+   "paras": [
+    "Continuous is the progressive aspect. It gives no detail on when an event happens, only that it takes time. It puts the listener inside the event as it’s unrolling. Use it for events that you don’t promise to finish.[She was crossing the street doesn't promise she got to the other side, and She crossed the street does.",
+    "]",
+    "States don’t use the progressive aspect because they don’t change within the time they take. When they take their place an action, they change from a state to a behaviour. You're being silly."
+   ],
+   "stopped": false
+  }
+ },
+ "Clauses": {
+  "1": {
+   "title": "Intro",
+   "paras": [
+    "Every clause answers two questions: who? and what about them? My brother / works in a bakery. Find the verb, then ask who's doing it. That's your subject.",
+    "The subject can be one word or ten: She / sings. The woman who lives upstairs / sings. Same clause, bigger subject.",
+    "Commands hide their subject. Sit down! means (You) sit down!"
+   ],
+   "stopped": false
+  },
+  "2": {
+   "title": "Subject and Predicate",
+   "paras": [
+    "A clause is a subject and a predicate. The subject is who or what. The predicate is everything the subject does, is or has. A second clause can join as a dependent of the first by linking them with a conjunctive adverb. This creates a complex sentence. The first clause is independent. In conditionals the independent clause is the result. In reported speech, the independent clause contains said, told or another speaking verb."
+   ],
+   "stopped": false
+  },
+  "3": {
+   "title": "And, But & So for Compound sentences",
+   "paras": [
+    "Two full clauses can sit side by side, joined by a small word. Both still make sense alone.",
+    "I was hungry, so I made a sandwich. She called, but I was asleep. We can walk or we can take the bus.",
+    "When the subject's the same, English drops the second one: I ate the sandwich and (I) went to bed."
+   ],
+   "stopped": false
+  },
+  "4": {
+   "title": "Main and Dependent Clauses",
+   "paras": [
+    "A main clause can stand alone. A dependent clause can't: it needs a main clause to hang on. Because it was raining is a sentence that never finishes.",
+    "We stayed in because it was raining.",
+    "The dependent clause can come first or second. First, add a comma: Because it was raining, we stayed in. Second, no comma needed."
+   ],
+   "stopped": false
+  },
+  "5": {
+   "title": "When, While, Before, After & Until for Time clauses",
+   "paras": [
+    "Time clauses put two events on a timeline. I'll call you when I get home. Brush your teeth before you go to bed. Wait here until I come back.",
+    "One rule surprises everyone: no will in the time clause, even about the future. When I will get home. The main clause carries the future; the time clause stays in the present. I'll call you when I get home.",
+    "Why will disappears here: see Future, The Vanishing Will."
+   ],
+   "stopped": false
+  },
+  "6": {
+   "title": "Because, So, So … that",
+   "paras": [
+    "Because gives the reason: I left because I was bored. So gives the result: I was bored, so I left. Same story, told from the other end.",
+    "So... that adds how much: I was so bored that I left. It was such a long film that I fell asleep. So goes with adjectives; such goes with a noun.",
+    "For the full set of linking words, see Linking."
+   ],
+   "stopped": false
+  },
+  "7": {
+   "title": "Contrast",
+   "paras": [
+    "These clauses say what you'd expect, then the main clause breaks the expectation. Although it was raining, we went to the beach.",
+    "Even though is stronger: Even though she'd seen it ten times, she cried at the ending.",
+    "Don't double up. Although it was late, but we stayed. One clause gets the contrast word, not both.",
+    "While can be time or contrast: While I was cooking (time) / While I like cooking, I hate cleaning up (contrast).",
+    "For although, despite and however side by side, see Linking."
+   ],
+   "stopped": false
+  },
+  "8": {
+   "title": "Clauses acting as nouns",
+   "paras": [
+    "A whole clause can do a noun's job. I know that you're right. I don't know what she said. I wonder whether it's true.",
+    "The clause is the object, just like I know the answer. It can be the subject too: What she said surprised me.",
+    "In speech, that often disappears: I think (that) you're right.",
+    "Questions inside these clauses lose their question order: I don't know what did she say. I don't know what she said."
+   ],
+   "stopped": false
+  },
+  "9": {
+   "title": "Hard edge: the vanishing subject",
+   "paras": [
+    "Casual English drops subjects that grammar says are required: Hope you're well. Sounds good. Can't complain. Told you so. The subject is obvious, so it goes.",
+    "Students see it everywhere in messages and almost never in books. It only works at the start of a sentence, and only when the subject is I, it or a clear you."
+   ],
+   "stopped": false
+  },
+  "10": {
+   "title": "Overview: finite and non-finite clauses",
+   "paras": [
+    "A finite clause has a verb that shows tense: She left. A non-finite clause has a verb that doesn't: to leave, leaving, left.",
+    "I want to leave. Leaving the room, she turned off the light. Left alone, the dog howled.",
+    "Non-finite clauses borrow their subject and their time from the main clause. That's how a dangling clause goes wrong: Walking home, the rain started gives the rain legs.",
+    "Every topic in this book happens inside clauses. Tense, aspect, voice and mood are all decisions made about the verb of a clause."
+   ],
+   "stopped": false
+  }
+ },
+ "Adverbs": {
+  "1": {
+   "title": "Intro",
+   "paras": [
+    "Used to add information to a sentence, clause, phrase or word, adverbs don’t simply describe nouns. There are adverbs of frequency to say how often an event happens, place to say where it happens, manner to say how, time to say when, degree for quantity, focusing adverbs to say which exact part, conjugative adverbs to link ideas in different ways, moods for the speaker, and interrogatives for relative clauses and questions. Aside from adverbs of manner, these groups have few words.",
+    "Some groups, like opinion, time, and frequency adverbs, have very free movement and can go at the beginning, middle, or end of a sentence. Other groups, such as manner, place, and degree adverbs, are fixed tightly to the word or phrase they describe.",
+    "Adverbs of place (here, there, everywhere) have their own topic: Here, There & Anywhere."
+   ],
+   "stopped": false
+  },
+  "2": {
+   "title": "Frequency Adverbs & Position after be",
+   "paras": [
+    "Frequency adverbs work well in present simple sentences. They describe how often an action happens as a habit. If the verb is a form of to be, the adverb should come next. These verbs are often joined to the subject or in their negative form. Placing the adverb after them cleanly separates the adverb from these contraction forms."
+   ],
+   "stopped": false
+  },
+  "3": {
+   "title": "Time Adverbs",
+   "paras": [
+    "Familiar, everyday words for time give information about when a verb happens. They assist verb constructions to describe time. There are different groups of time adverbs that are used in each construct of tense and aspect.",
+    "These words usually describe sentences and can be used at the beginning, middle or end of them."
+   ],
+   "stopped": false
+  },
+  "4": {
+   "title": "Manner Adverbs and their Position",
+   "paras": [
+    "Used to describe how an action happens, manner adverbs are usually formed by -ly to the end of an adjective but a few have their irregular forms. Because they usually describe the action, they stay close to the verb. Sometimes they precede the main verb, splitting into the verb phrase. They often go after the verb, but they cannot split a verb and it’s direct object. They are an open class so new adverbs of manner can be made in this way.",
+    "Some adjectives can work as adverbs and leave off the -ly, (fast), but this makes them ungrammatical before the verb. It’s possible to use a regular adjective instead of an adverb at the end a sentence (He did the job bad.)"
+   ],
+   "stopped": false
+  },
+  "5": {
+   "title": "Link Adverbs",
+   "paras": [
+    "A linking adverb connects two full sentences: It was late. However, we stayed. Joining a dependent clause is the job of a conjunction (because, although). For the full set, see Linking."
+   ],
+   "stopped": false
+  },
+  "6": {
+   "title": "Degree Adverbs bind tight to Adjectives",
+   "paras": [
+    "Binding tightest to the words they describe are degree adverbs. This group consists of a small, practical group of everyday words: very, quite, rather, too, so, extremely."
+   ],
+   "stopped": false
+  },
+  "7": {
+   "title": "Adjective or adverb?",
+   "paras": [
+    "Most adverbs are adjectives plus -ly, but a few refuse the ending. Good becomes well: She's a good singer. She sings well. Fast and hard stay the same: He drives fast. She works hard.",
+    "Adding -ly to these doesn't make an adverb; it makes a different word. Hardly means almost not. Lately means recently. I hardly work and I work hard are opposites."
+   ],
+   "stopped": false
+  },
+  "8": {
+   "title": "Focusing adverbs: only, even, just, also",
+   "paras": [
+    "These adverbs don't describe the verb. They point a spotlight at one part of the sentence. Only shuts everything else out, even says more than you'd expect, just shrinks it, also adds one more.",
+    "In writing they sit before the main verb (I've only seen it once). In speech, stress shows what they're pointing at."
+   ],
+   "stopped": false
+  },
+  "9": {
+   "title": "Comment adverbs",
+   "paras": [
+    "Some adverbs step outside the sentence and comment on all of it: luckily, honestly, apparently, obviously, sadly. They tell the listener how the speaker feels about the news before the news arrives.",
+    "They usually open the sentence, set off by a comma: Luckily, nobody was hurt. Compare She spoke honestly (manner: how she spoke) with Honestly, she spoke (comment: what I think of it)."
+   ],
+   "stopped": false
+  },
+  "10": {
+   "title": "Hard edge: where only goes",
+   "paras": [
+    "Move only and the meaning moves with it.",
+    "Only I ate the cake. Nobody else did. I only ate the cake. I didn't do anything else to it. I ate only the cake. I didn't eat the biscuits.",
+    "In speech, natives park only before the verb and let stress do the work: I only ate the cake. In writing, there's no stress to help you, so put it right before the word it limits."
+   ],
+   "stopped": false
+  },
+  "11": {
+   "title": "Overview: adverbials",
+   "paras": [
+    "The job is bigger than the word. Anything that tells you when, where, how, why or how often is an adverbial, and it comes in three sizes: a word (then), a phrase (after lunch) or a whole clause (after we'd eaten).",
+    "They're the most movable parts in a sentence. Subject, verb and object hold their places; adverbials can open it, close it or slip between the operator and the main verb. That's why adverbs feel like they follow no rules: they follow the rules of position, not of form."
+   ],
+   "stopped": false
+  }
+ }
+}

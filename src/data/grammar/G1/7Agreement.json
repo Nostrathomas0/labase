@@ -1,0 +1,2520 @@
+{
+ "id": "en-grammar-g1-agreement",
+ "title": "Agreement",
+ "topic": "Agreement",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I am Groot. (Guardians of the Galaxy, 2014)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The verb has to match its subject. In the present simple that's one letter, the -s for he, she and it. With be it's three forms now and two in the past. Most agreement is automatic. Trouble starts when the subject doesn't look like what it is: a group, an amount, a long phrase or a word like everyone.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that doesn't match its subject.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the verb that doesn't match.",
+       "correct": false
+      },
+      {
+       "text": "sister",
+       "feedback": "Not the verb that doesn't match.",
+       "correct": false
+      },
+      {
+       "text": "run",
+       "feedback": "My sister is she: she runs.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not the verb that doesn't match.",
+       "correct": false
+      },
+      {
+       "text": "bakery,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the verb that doesn't match.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "Not the verb that doesn't match.",
+       "correct": false
+      },
+      {
+       "text": "croissants",
+       "feedback": "A plural subject.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "Matches: croissants are.",
+       "correct": false
+      },
+      {
+       "text": "famous.",
+       "feedback": "Not the verb that doesn't match.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "run"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Subject",
+      "be",
+      "have"
+     ],
+     "rows": [
+      {
+       "header": "I",
+       "blanks": [
+        "am",
+        "have"
+       ]
+      },
+      {
+       "header": "she",
+       "blanks": [
+        "is",
+        "has"
+       ]
+      },
+      {
+       "header": "they",
+       "blanks": [
+        "are",
+        "have"
+       ]
+      },
+      {
+       "header": "my dog",
+       "blanks": [
+        "is",
+        "has"
+       ]
+      },
+      {
+       "header": "the kids",
+       "blanks": [
+        "are",
+        "have"
+       ]
+      },
+      {
+       "header": "everyone",
+       "blanks": [
+        "is",
+        "has"
+       ]
+      }
+     ],
+     "tokens": [
+      "am",
+      "are",
+      "are",
+      "is",
+      "is",
+      "has",
+      "is",
+      "has",
+      "have",
+      "have",
+      "have",
+      "has"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The croissants ___ amazing.",
+     "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "He _____ in a band.",
+     "correctAnswers": [
+      "plays",
+      "sings",
+      "is",
+      "drums",
+      "works",
+      "performs"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one agrees?",
+     "options": [
+      "She has a dog.",
+      "She have a dog.",
+      "She haves a dog.",
+      "She having a dog."
+     ],
+     "correctAnswer": "She has a dog."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "work",
+      "My",
+      "parents",
+      "hospital.",
+      "at",
+      "a"
+     ],
+     "correctOrder": [
+      "My",
+      "parents",
+      "work",
+      "at",
+      "a",
+      "hospital."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My jeans ___ too tight.",
+     "options": [
+      "is",
+      "am",
+      "be",
+      "are"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "Everyone _____ here. Let's start.",
+     "correctAnswers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I",
+       "right": "am"
+      },
+      {
+       "left": "he",
+       "right": "is"
+      },
+      {
+       "left": "you, yesterday",
+       "right": "were"
+      },
+      {
+       "left": "she, yesterday",
+       "right": "was"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What does the -s in She runs show?",
+     "options": [
+      "plural",
+      "he, she or it, in the present",
+      "the past",
+      "possession"
+     ],
+     "correctAnswer": "he, she or it, in the present"
+    }
+   ]
+  },
+  {
+   "title": "Find the real subject",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Find the real subject",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The quality of mercy is not strained. (Shakespeare, The Merchant of Venice, c. 1597)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In a long subject, the verb agrees with the head noun, not the noun closest to it. Ignore everything after of, with or who, and ask what the sentence is really about.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the head noun: the one the verb agrees with.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the head noun.",
+       "correct": false
+      },
+      {
+       "text": "box",
+       "feedback": "The head. The box is under the bed.",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "feedback": "Not the head noun.",
+       "correct": false
+      },
+      {
+       "text": "old",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "photos",
+       "feedback": "Not the head. Skip what follows of.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The verb. It agrees with the head.",
+       "correct": false
+      },
+      {
+       "text": "under",
+       "feedback": "Not the head noun.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the head noun.",
+       "correct": false
+      },
+      {
+       "text": "bed.",
+       "feedback": "A noun of place.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "box"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Head noun",
+      "Verb"
+     ],
+     "rows": [
+      {
+       "header": "The box of chocolates ___ on the table.",
+       "blanks": [
+        "box",
+        "is"
+       ]
+      },
+      {
+       "header": "The keys to the car ___ missing.",
+       "blanks": [
+        "keys",
+        "are"
+       ]
+      },
+      {
+       "header": "The woman with the twins ___ my neighbor.",
+       "blanks": [
+        "woman",
+        "is"
+       ]
+      },
+      {
+       "header": "The players on the team ___ tired.",
+       "blanks": [
+        "players",
+        "are"
+       ]
+      },
+      {
+       "header": "The list of names ___ long.",
+       "blanks": [
+        "list",
+        "is"
+       ]
+      },
+      {
+       "header": "My friends from school ___ coming.",
+       "blanks": [
+        "friends",
+        "are"
+       ]
+      }
+     ],
+     "tokens": [
+      "are",
+      "players",
+      "friends",
+      "are",
+      "keys",
+      "woman",
+      "is",
+      "is",
+      "are",
+      "is",
+      "list",
+      "box"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The color of the walls ___ a little dark.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "gapFill",
+     "template": "The people in the apartment upstairs _____ really loud.",
+     "correctAnswers": [
+      "are",
+      "were",
+      "seem",
+      "sound",
+      "get"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The man with three dogs lives here. Who lives here?",
+     "options": [
+      "three dogs",
+      "the man and the dogs",
+      "the man",
+      "nobody"
+     ],
+     "correctAnswer": "the man"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "cost",
+      "The",
+      "the",
+      "of",
+      "repairs",
+      "high.",
+      "is"
+     ],
+     "correctOrder": [
+      "The",
+      "cost",
+      "of",
+      "the",
+      "repairs",
+      "is",
+      "high."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The students who ___ in the front row always ask questions.",
+     "options": [
+      "sits",
+      "sitting",
+      "is sit",
+      "sit"
+     ],
+     "correctAnswer": "sit"
+    },
+    {
+     "type": "gapFill",
+     "template": "The smell of fresh bread _____ amazing.",
+     "correctAnswers": [
+      "is",
+      "smells",
+      "was"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "The box of chocolates",
+       "right": "box"
+      },
+      {
+       "left": "The keys to the car",
+       "right": "keys"
+      },
+      {
+       "left": "The woman with the twins",
+       "right": "woman"
+      },
+      {
+       "left": "A bag of apples",
+       "right": "bag"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which words should you skip to find the head noun?",
+     "options": [
+      "everything after of, with or who",
+      "the first noun",
+      "the verb",
+      "the article"
+     ],
+     "correctAnswer": "everything after of, with or who"
+    }
+   ]
+  },
+  {
+   "title": "Amounts: two pounds is enough",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Amounts: two pounds is enough",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Two pounds is not enough, you have to take four. (Breaking Bad)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "An amount of money, time or distance takes a singular verb: it's one sum, not many units. A dish with and in its name works the same way. And some clothes and tools that come in two parts are always plural.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that treats an amount as one thing.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Ten",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "dollars",
+       "feedback": "Plural in form, but one amount.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Ten dollars: one sum of money, so is.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "lot",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "sandwich,",
+       "feedback": "A noun. Overpriced.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "these",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "jeans",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "jeans: always plural.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      },
+      {
+       "text": "bargain.",
+       "feedback": "Not the amount verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "is"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Subject",
+      "Verb",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "Twenty minutes",
+       "blanks": [
+        "is",
+        "an amount"
+       ]
+      },
+      {
+       "header": "My pants",
+       "blanks": [
+        "are",
+        "always plural"
+       ]
+      },
+      {
+       "header": "Five miles",
+       "blanks": [
+        "is",
+        "an amount"
+       ]
+      },
+      {
+       "header": "Mac and cheese",
+       "blanks": [
+        "is",
+        "one dish"
+       ]
+      },
+      {
+       "header": "These scissors",
+       "blanks": [
+        "are",
+        "always plural"
+       ]
+      },
+      {
+       "header": "Fifty dollars",
+       "blanks": [
+        "is",
+        "an amount"
+       ]
+      }
+     ],
+     "tokens": [
+      "always plural",
+      "is",
+      "is",
+      "an amount",
+      "one dish",
+      "an amount",
+      "is",
+      "is",
+      "an amount",
+      "are",
+      "always plural",
+      "are"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Two hours ___ too long to wait.",
+     "options": [
+      "are",
+      "am",
+      "is",
+      "be"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "gapFill",
+     "template": "My glasses _____ on the table. Can you pass them?",
+     "correctAnswers": [
+      "are",
+      "were"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "Fish and chips am my favorite.",
+      "Fish and chips be my favorite.",
+      "Fish and chips is being my favorite.",
+      "Fish and chips is my favorite."
+     ],
+     "correctAnswer": "Fish and chips is my favorite."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "is",
+      "Ten",
+      "miles",
+      "long",
+      "a",
+      "walk."
+     ],
+     "correctOrder": [
+      "Ten",
+      "miles",
+      "is",
+      "a",
+      "long",
+      "walk."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where ___ my scissors?",
+     "options": [
+      "are",
+      "is",
+      "am",
+      "does"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "Three days _____ not enough to see Rome.",
+     "correctAnswers": [
+      "is",
+      "'s",
+      "was",
+      "really is",
+      "just is"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "five dollars",
+       "right": "one sum of money"
+      },
+      {
+       "left": "five coins",
+       "right": "five separate things"
+      },
+      {
+       "left": "a pair of jeans",
+       "right": "one pair: singular"
+      },
+      {
+       "left": "jeans",
+       "right": "always plural"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A pair of shoes ___ by the door.",
+     "options": [
+      "am",
+      "is",
+      "be",
+      "were being"
+     ],
+     "correctAnswer": "is"
+    }
+   ]
+  },
+  {
+   "title": "Collective nouns: the team is, the team are",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Collective nouns: the team is, the team are",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The family that prays together stays together. (Al Scalpone, slogan, 1947)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Group nouns like team, family, government, staff and band can take either verb. Singular treats the group as one unit; plural thinks of the people in it. American English almost always uses the singular; British English uses both. Whichever you choose, stay with it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the group nouns.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not a group noun.",
+       "correct": false
+      },
+      {
+       "text": "band",
+       "feedback": "A group noun, here as one unit: is.",
+       "correct": true
+      },
+      {
+       "text": "is",
+       "feedback": "Not a group noun.",
+       "correct": false
+      },
+      {
+       "text": "playing",
+       "feedback": "The -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "tonight,",
+       "feedback": "A time word.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a group noun.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a group noun.",
+       "correct": false
+      },
+      {
+       "text": "crowd",
+       "feedback": "A group noun, as one unit: is.",
+       "correct": true
+      },
+      {
+       "text": "is",
+       "feedback": "Not a group noun.",
+       "correct": false
+      },
+      {
+       "text": "already",
+       "feedback": "Not a group noun.",
+       "correct": false
+      },
+      {
+       "text": "huge.",
+       "feedback": "An adjective.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "band",
+      "crowd"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Subject",
+      "Verb",
+      "Pronoun"
+     ],
+     "rows": [
+      {
+       "header": "The team (as one unit)",
+       "blanks": [
+        "is",
+        "its"
+       ]
+      },
+      {
+       "header": "The team (the players)",
+       "blanks": [
+        "are",
+        "their"
+       ]
+      },
+      {
+       "header": "The government (as one unit)",
+       "blanks": [
+        "has",
+        "its"
+       ]
+      },
+      {
+       "header": "The band (the members)",
+       "blanks": [
+        "are",
+        "their"
+       ]
+      },
+      {
+       "header": "My family (as one unit)",
+       "blanks": [
+        "is",
+        "its"
+       ]
+      },
+      {
+       "header": "The staff (the people)",
+       "blanks": [
+        "are",
+        "their"
+       ]
+      }
+     ],
+     "tokens": [
+      "their",
+      "its",
+      "are",
+      "is",
+      "their",
+      "its",
+      "has",
+      "is",
+      "are",
+      "its",
+      "their",
+      "are"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In American English: The government ___ announced new taxes.",
+     "options": [
+      "have",
+      "is",
+      "has",
+      "are"
+     ],
+     "correctAnswer": "has"
+    },
+    {
+     "type": "gapFill",
+     "template": "The audience _____ clapping.",
+     "correctAnswers": [
+      "is",
+      "are",
+      "was",
+      "were",
+      "started",
+      "kept",
+      "began"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the American choice?",
+     "options": [
+      "The band are on tour.",
+      "The band is on tour.",
+      "The band am on tour.",
+      "The band be on tour."
+     ],
+     "correctAnswer": "The band is on tour."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "is",
+      "My",
+      "family",
+      "big.",
+      "very"
+     ],
+     "correctOrder": [
+      "My",
+      "family",
+      "is",
+      "very",
+      "big."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The company changed ___ logo.",
+     "options": [
+      "it's",
+      "its'",
+      "it",
+      "its"
+     ],
+     "correctAnswer": "its"
+    },
+    {
+     "type": "gapFill",
+     "template": "The class _____ a test tomorrow.",
+     "correctAnswers": [
+      "has",
+      "have",
+      "is taking",
+      "are taking"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "team",
+       "right": "players"
+      },
+      {
+       "left": "band",
+       "right": "musicians"
+      },
+      {
+       "left": "staff",
+       "right": "employees"
+      },
+      {
+       "left": "audience",
+       "right": "people watching"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The staff are arguing about the schedule. Why plural?",
+     "options": [
+      "We're thinking of the people in it.",
+      "Staff is always plural.",
+      "It's a mistake.",
+      "Staff means sticks."
+     ],
+     "correctAnswer": "We're thinking of the people in it."
+    }
+   ]
+  },
+  {
+   "title": "everyone, nobody, each",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "everyone, nobody, each",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Everybody lies. (Dr. Gregory House, House M.D., 2004)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Everyone, everybody, someone, nobody and anything feel plural but are singular in grammar. Each and every work the same way. The pronoun that points back to them is usually they: singular in meaning, plural in form, and standard.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs after a subject that's singular in disguise.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Everybody",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "loves",
+       "feedback": "Everybody: singular, so -s.",
+       "correct": true
+      },
+      {
+       "text": "pizza,",
+       "feedback": "The object.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "nobody",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "wants",
+       "feedback": "nobody: singular, so -s.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "last",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "slice.",
+       "feedback": "A noun. Lonely.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "loves",
+      "wants"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Subject",
+      "Verb",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "everyone",
+       "blanks": [
+        "singular",
+        "Everyone is here."
+       ]
+      },
+      {
+       "header": "the kids",
+       "blanks": [
+        "plural",
+        "The kids are here."
+       ]
+      },
+      {
+       "header": "nobody",
+       "blanks": [
+        "singular",
+        "Nobody knows."
+       ]
+      },
+      {
+       "header": "each of them",
+       "blanks": [
+        "singular",
+        "Each of them has a key."
+       ]
+      },
+      {
+       "header": "both of them",
+       "blanks": [
+        "plural",
+        "Both of them have keys."
+       ]
+      },
+      {
+       "header": "every student",
+       "blanks": [
+        "singular",
+        "Every student has a book."
+       ]
+      }
+     ],
+     "tokens": [
+      "plural",
+      "Each of them has a key.",
+      "singular",
+      "The kids are here.",
+      "Every student has a book.",
+      "singular",
+      "singular",
+      "Nobody knows.",
+      "plural",
+      "singular",
+      "Both of them have keys.",
+      "Everyone is here."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Every student ___ a laptop.",
+     "options": [
+      "have",
+      "has",
+      "are having",
+      "having"
+     ],
+     "correctAnswer": "has"
+    },
+    {
+     "type": "gapFill",
+     "template": "Someone left _____ phone on the bus.",
+     "correctAnswers": [
+      "their",
+      "his",
+      "her",
+      "a"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Nobody ___ what happened.",
+     "options": [
+      "know",
+      "knowing",
+      "knows",
+      "are knowing"
+     ],
+     "correctAnswer": "knows"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "their",
+      "Everyone",
+      "did",
+      "best."
+     ],
+     "correctOrder": [
+      "Everyone",
+      "did",
+      "their",
+      "best."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Is Someone forgot their keys correct?",
+     "options": [
+      "Yes: they is standard for someone.",
+      "No: it must be his.",
+      "No: it must be its.",
+      "Only in speech."
+     ],
+     "correctAnswer": "Yes: they is standard for someone."
+    },
+    {
+     "type": "gapFill",
+     "template": "Each of the rooms _____ a view of the sea.",
+     "correctAnswers": [
+      "has",
+      "had",
+      "offers",
+      "gives"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Everybody lies.",
+       "right": "singular verb"
+      },
+      {
+       "left": "Both lie.",
+       "right": "plural verb"
+      },
+      {
+       "left": "Someone lied.",
+       "right": "past: nothing to agree"
+      },
+      {
+       "left": "Nobody cares.",
+       "right": "singular verb, negative meaning"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Every one of the windows ___ broken.",
+     "options": [
+      "were",
+      "are",
+      "be",
+      "was"
+     ],
+     "correctAnswer": "was"
+    }
+   ]
+  },
+  {
+   "title": "news, police, people",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "news, police, people",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "No news is good news. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some nouns look one way and act another. News, physics and politics end in -s but are singular. People, police and cattle have no -s but are plural. Person and people are a pair; peoples exists, but it means nations.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that agree.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The news is good.",
+       "feedback": "news: singular.",
+       "correct": true
+      },
+      {
+       "text": "The news are good.",
+       "feedback": "news is singular.",
+       "correct": false
+      },
+      {
+       "text": "The police are on their way.",
+       "feedback": "police: plural.",
+       "correct": true
+      },
+      {
+       "text": "The police is on its way.",
+       "feedback": "police is plural.",
+       "correct": false
+      },
+      {
+       "text": "Physics is my favorite subject.",
+       "feedback": "physics: singular.",
+       "correct": true
+      },
+      {
+       "text": "Three people was there.",
+       "feedback": "people is plural: were.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Physics is my favorite subject.",
+      "The news is good.",
+      "The police are on their way."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Noun",
+      "Verb",
+      "Behaves"
+     ],
+     "rows": [
+      {
+       "header": "news",
+       "blanks": [
+        "is",
+        "looks plural, acts singular"
+       ]
+      },
+      {
+       "header": "police",
+       "blanks": [
+        "are",
+        "looks singular, acts plural"
+       ]
+      },
+      {
+       "header": "politics",
+       "blanks": [
+        "is",
+        "looks plural, acts singular"
+       ]
+      },
+      {
+       "header": "people",
+       "blanks": [
+        "are",
+        "looks singular, acts plural"
+       ]
+      },
+      {
+       "header": "cattle",
+       "blanks": [
+        "are",
+        "looks singular, acts plural"
+       ]
+      },
+      {
+       "header": "physics",
+       "blanks": [
+        "is",
+        "looks plural, acts singular"
+       ]
+      }
+     ],
+     "tokens": [
+      "is",
+      "looks singular, acts plural",
+      "is",
+      "are",
+      "are",
+      "looks plural, acts singular",
+      "are",
+      "looks plural, acts singular",
+      "is",
+      "looks singular, acts plural",
+      "looks plural, acts singular",
+      "looks singular, acts plural"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The people next door ___ very friendly.",
+     "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "Politics _____ a dirty game.",
+     "correctAnswers": [
+      "is",
+      "can be",
+      "has always been",
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What's the everyday plural of person?",
+     "options": [
+      "persons",
+      "people",
+      "peoples",
+      "personnel"
+     ],
+     "correctAnswer": "people"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "is",
+      "The",
+      "news",
+      "on",
+      "TV."
+     ],
+     "correctOrder": [
+      "The",
+      "news",
+      "is",
+      "on",
+      "TV."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Peoples means...",
+     "options": [
+      "more than one person",
+      "a crowd",
+      "nations or ethnic groups",
+      "people's things"
+     ],
+     "correctAnswer": "nations or ethnic groups"
+    },
+    {
+     "type": "gapFill",
+     "template": "Cattle _____ grazing in the field.",
+     "correctAnswers": [
+      "are",
+      "were"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "news",
+       "right": "ends in -s, takes is"
+      },
+      {
+       "left": "police",
+       "right": "no -s, takes are"
+      },
+      {
+       "left": "people",
+       "right": "the plural of person"
+      },
+      {
+       "left": "peoples",
+       "right": "nations"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How ___ people came?",
+     "options": [
+      "many",
+      "much",
+      "a lot",
+      "lot of"
+     ],
+     "correctAnswer": "many"
+    }
+   ]
+  },
+  {
+   "title": "either, neither, none of",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "either, neither, none of",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "None of us is as smart as all of us. (attributed to Ken Blanchard)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "After either of and neither of, formal English uses a singular verb; speech uses the plural just as often. None of follows the noun: with an uncountable it's singular, with a plural it can be either. One of always takes the singular, because the subject is one.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that agrees with one.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "One",
+       "feedback": "The real subject. Choose its verb.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "cousins",
+       "feedback": "Not the subject: one is.",
+       "correct": false
+      },
+      {
+       "text": "lives",
+       "feedback": "The subject is one, so -s.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the verb.",
+       "correct": false
+      },
+      {
+       "text": "lighthouse.",
+       "feedback": "A noun. Excellent.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "lives"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Formal writing",
+      "Everyday speech"
+     ],
+     "rows": [
+      {
+       "header": "Neither of them ___ ready.",
+       "blanks": [
+        "is",
+        "are"
+       ]
+      },
+      {
+       "header": "Either of the dates ___ fine.",
+       "blanks": [
+        "is",
+        "are"
+       ]
+      },
+      {
+       "header": "None of the students ___ here.",
+       "blanks": [
+        "is",
+        "are"
+       ]
+      },
+      {
+       "header": "One of my friends ___ a pilot.",
+       "blanks": [
+        "is",
+        "is"
+       ]
+      },
+      {
+       "header": "None of the milk ___ left.",
+       "blanks": [
+        "is",
+        "is"
+       ]
+      }
+     ],
+     "tokens": [
+      "is",
+      "is",
+      "is",
+      "is",
+      "is",
+      "is",
+      "are",
+      "are",
+      "are",
+      "is"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "One of my brothers ___ in Canada.",
+     "options": [
+      "live",
+      "lives",
+      "living",
+      "are living"
+     ],
+     "correctAnswer": "lives"
+    },
+    {
+     "type": "gapFill",
+     "template": "None of the cake _____ left.",
+     "correctAnswers": [
+      "is",
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Neither of them are coming. Is it OK?",
+     "options": [
+      "Only in writing.",
+      "Only with either.",
+      "No, never.",
+      "Yes: in speech it's common."
+     ],
+     "correctAnswer": "Yes: in speech it's common."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "of",
+      "my",
+      "One",
+      "speaks",
+      "friends",
+      "Korean."
+     ],
+     "correctOrder": [
+      "One",
+      "of",
+      "my",
+      "friends",
+      "speaks",
+      "Korean."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Neither option ___ perfect.",
+     "options": [
+      "is",
+      "are",
+      "be",
+      "am"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "gapFill",
+     "template": "Either of these dresses _____ fine.",
+     "correctAnswers": [
+      "is",
+      "looks",
+      "would be",
+      "works",
+      "are",
+      "look"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "one of",
+       "right": "always singular"
+      },
+      {
+       "left": "neither of",
+       "right": "singular in writing, either in speech"
+      },
+      {
+       "left": "none of the milk",
+       "right": "singular: uncountable"
+      },
+      {
+       "left": "none of the cookies",
+       "right": "singular or plural"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The leader of the protesters ___ arrested.",
+     "options": [
+      "were",
+      "are",
+      "was",
+      "be"
+     ],
+     "correctAnswer": "was"
+    }
+   ]
+  },
+  {
+   "title": "there is / there are",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "there is / there are",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There's a sucker born every minute. (attributed to P. T. Barnum)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "After there, the verb agrees with what comes next. With a list, careful writing matches the first item, and speech often uses there's for everything. See Here, There & Anywhere.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that agree.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "There are two cats on the roof.",
+       "feedback": "Two cats: are.",
+       "correct": true
+      },
+      {
+       "text": "There are a cat on the roof.",
+       "feedback": "One cat: is.",
+       "correct": false
+      },
+      {
+       "text": "There's a cat and two dogs.",
+       "feedback": "A list: match the first item.",
+       "correct": true
+      },
+      {
+       "text": "There were a lot of people.",
+       "feedback": "People: were.",
+       "correct": true
+      },
+      {
+       "text": "There is many problems.",
+       "feedback": "Many problems: are.",
+       "correct": false
+      },
+      {
+       "text": "There have been a mistake.",
+       "feedback": "A mistake: has been.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "There are two cats on the roof.",
+      "There were a lot of people.",
+      "There's a cat and two dogs."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Writing",
+      "Speech"
+     ],
+     "rows": [
+      {
+       "header": "There ___ two problems.",
+       "blanks": [
+        "are",
+        "'s"
+       ]
+      },
+      {
+       "header": "There ___ a problem.",
+       "blanks": [
+        "is",
+        "'s"
+       ]
+      },
+      {
+       "header": "There ___ lots of people.",
+       "blanks": [
+        "are",
+        "'s"
+       ]
+      },
+      {
+       "header": "There ___ some milk.",
+       "blanks": [
+        "is",
+        "'s"
+       ]
+      },
+      {
+       "header": "There ___ three of us.",
+       "blanks": [
+        "are",
+        "'s"
+       ]
+      }
+     ],
+     "tokens": [
+      "are",
+      "'s",
+      "are",
+      "'s",
+      "is",
+      "is",
+      "'s",
+      "are",
+      "'s",
+      "'s"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In careful writing: There ___ a pen and two notebooks on the desk.",
+     "options": [
+      "are",
+      "is",
+      "have",
+      "has"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "gapFill",
+     "template": "There _____ been three earthquakes this year.",
+     "correctAnswers": [
+      "have",
+      "'ve"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How many chairs ___?",
+     "options": [
+      "there are",
+      "is there",
+      "there is",
+      "are there"
+     ],
+     "correctAnswer": "are there"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "of",
+      "There",
+      "hundreds",
+      "were",
+      "people."
+     ],
+     "correctOrder": [
+      "There",
+      "were",
+      "hundreds",
+      "of",
+      "people."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one would you hear in speech, but not see in an exam?",
+     "options": [
+      "There's three of us.",
+      "There are three of us.",
+      "Three of us there are.",
+      "There three of us are."
+     ],
+     "correctAnswer": "There's three of us."
+    },
+    {
+     "type": "gapFill",
+     "template": "There _____ no reason to panic.",
+     "correctAnswers": [
+      "is",
+      "'s",
+      "was"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "There is",
+       "right": "one thing, or uncountable"
+      },
+      {
+       "left": "There are",
+       "right": "more than one"
+      },
+      {
+       "left": "There's, in speech",
+       "right": "often for everything"
+      },
+      {
+       "left": "There have been",
+       "right": "the perfect, plural"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There ___ a lot of traffic today.",
+     "options": [
+      "are",
+      "have",
+      "is",
+      "has"
+     ],
+     "correctAnswer": "is"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: notional agreement",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: notional agreement",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The rest is history. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Sometimes meaning beats grammar. A number of means many and takes a plural verb; the number of is one number and takes a singular. A lot of and the rest of agree with what comes after them. An amount is one sum, not many units.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that follows the meaning, not the form.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "A",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "number",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "fans",
+       "feedback": "The people the meaning counts.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "A number of = many: plural.",
+       "correct": true
+      },
+      {
+       "text": "waiting",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "outside,",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "number",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "tickets",
+       "feedback": "Not the head: number is.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The number: one number, singular.",
+       "correct": false
+      },
+      {
+       "text": "tiny.",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "are"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Verb",
+      "Agrees with"
+     ],
+     "rows": [
+      {
+       "header": "A number of people ___ waiting.",
+       "blanks": [
+        "are",
+        "people"
+       ]
+      },
+      {
+       "header": "The number of people ___ growing.",
+       "blanks": [
+        "is",
+        "number"
+       ]
+      },
+      {
+       "header": "A lot of money ___ missing.",
+       "blanks": [
+        "is",
+        "money"
+       ]
+      },
+      {
+       "header": "A lot of people ___ missing.",
+       "blanks": [
+        "are",
+        "people"
+       ]
+      },
+      {
+       "header": "The rest of the cake ___ gone.",
+       "blanks": [
+        "is",
+        "cake"
+       ]
+      },
+      {
+       "header": "The rest of the cookies ___ gone.",
+       "blanks": [
+        "are",
+        "cookies"
+       ]
+      }
+     ],
+     "tokens": [
+      "is",
+      "are",
+      "are",
+      "number",
+      "are",
+      "cookies",
+      "is",
+      "is",
+      "people",
+      "money",
+      "cake",
+      "people"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A lot of my friends ___ vegan.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "The rest of the money _____ in the bank.",
+     "correctAnswers": [
+      "is",
+      "was",
+      "stays",
+      "sits"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why do we say A number of people are waiting?",
+     "options": [
+      "Number is plural.",
+      "It's a mistake.",
+      "People is singular.",
+      "A number of means many."
+     ],
+     "correctAnswer": "A number of means many."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "of",
+      "lot",
+      "a",
+      "is",
+      "traffic.",
+      "There"
+     ],
+     "correctOrder": [
+      "There",
+      "is",
+      "a",
+      "lot",
+      "of",
+      "traffic."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Fifty dollars ___ too much for a T-shirt.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "gapFill",
+     "template": "Half of the students _____ absent today.",
+     "correctAnswers": [
+      "are",
+      "were"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "a number of",
+       "right": "many: plural"
+      },
+      {
+       "left": "the number of",
+       "right": "one number: singular"
+      },
+      {
+       "left": "a lot of + a plural",
+       "right": "plural"
+      },
+      {
+       "left": "a lot of + an uncountable",
+       "right": "singular"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Half of the pizza ___ gone.",
+     "options": [
+      "are",
+      "am",
+      "be",
+      "is"
+     ],
+     "correctAnswer": "is"
+    }
+   ]
+  },
+  {
+   "title": "Overview: grammar and meaning",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: grammar and meaning",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Grammar is a piano I play by ear. (Joan Didion, 1976)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "English agreement has two systems pulling against each other. Grammatical agreement follows the form of the word: singular noun, singular verb. Notional agreement follows the meaning. Formal writing leans toward the form; speech leans toward the meaning. Most agreement mistakes are really speakers choosing meaning over form.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that follows the meaning.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "family",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "Meaning: the people in the family, so plural.",
+       "correct": true
+      },
+      {
+       "text": "all",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "doctors,",
+       "feedback": "A plural noun.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "family",
+       "feedback": "Not the meaning-based verb.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Form: the family as one unit.",
+       "correct": false
+      },
+      {
+       "text": "huge.",
+       "feedback": "An adjective.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "are"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Grammar or meaning?",
+      "Where"
+     ],
+     "rows": [
+      {
+       "header": "The committee has decided.",
+       "blanks": [
+        "grammar",
+        "formal writing"
+       ]
+      },
+      {
+       "header": "The committee have decided.",
+       "blanks": [
+        "meaning",
+        "British speech"
+       ]
+      },
+      {
+       "header": "A lot of people are here.",
+       "blanks": [
+        "meaning",
+        "everywhere"
+       ]
+      },
+      {
+       "header": "Neither of them are ready.",
+       "blanks": [
+        "meaning",
+        "speech"
+       ]
+      },
+      {
+       "header": "Neither of them is ready.",
+       "blanks": [
+        "grammar",
+        "formal writing"
+       ]
+      },
+      {
+       "header": "Two pounds is enough.",
+       "blanks": [
+        "meaning",
+        "everywhere"
+       ]
+      }
+     ],
+     "tokens": [
+      "everywhere",
+      "speech",
+      "formal writing",
+      "meaning",
+      "meaning",
+      "grammar",
+      "British speech",
+      "everywhere",
+      "meaning",
+      "formal writing",
+      "meaning",
+      "grammar"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Formal writing leans toward...",
+     "options": [
+      "the meaning",
+      "the form of the word",
+      "the sound",
+      "the stress"
+     ],
+     "correctAnswer": "the form of the word"
+    },
+    {
+     "type": "gapFill",
+     "template": "Speech leans toward the _____.",
+     "correctAnswers": [
+      "meaning"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Most agreement mistakes are really...",
+     "options": [
+      "typos",
+      "accents",
+      "speakers choosing meaning over form",
+      "bad teaching"
+     ],
+     "correctAnswer": "speakers choosing meaning over form"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "Everyone",
+      "has",
+      "phone.",
+      "their"
+     ],
+     "correctOrder": [
+      "Everyone",
+      "has",
+      "their",
+      "phone."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one follows meaning over form?",
+     "options": [
+      "The couple are getting married.",
+      "The couple is getting married.",
+      "The couple am getting married.",
+      "The couple be getting married."
+     ],
+     "correctAnswer": "The couple are getting married."
+    },
+    {
+     "type": "gapFill",
+     "template": "A pair of socks _____ on the floor.",
+     "correctAnswers": [
+      "is",
+      "was",
+      "lies",
+      "sits"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "grammatical agreement",
+       "right": "follows the form"
+      },
+      {
+       "left": "notional agreement",
+       "right": "follows the meaning"
+      },
+      {
+       "left": "formal writing",
+       "right": "leans toward form"
+      },
+      {
+       "left": "speech",
+       "right": "leans toward meaning"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which subject is singular in grammar but plural in meaning?",
+     "options": [
+      "people",
+      "the kids",
+      "both",
+      "everyone"
+     ],
+     "correctAnswer": "everyone"
+    }
+   ]
+  }
+ ]
+}

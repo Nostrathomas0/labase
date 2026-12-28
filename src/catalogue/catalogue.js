@@ -38,6 +38,15 @@ export const LESSONS = [
   { id: 'en-grammar-g1-adjectives', level: 'G1', slug: 'adjectives', title: 'Adjectives',
     layout: 'standard', premium: false, progress: { level: 'G1', topic: 'adjectives' },
     load: () => import('../data/grammar/G1/4Adjectives.json') },
+  { id: 'en-grammar-g1-here-there', level: 'G1', slug: 'here-there', title: 'Here, There & Anywhere',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'here-there' },
+    load: () => import('../data/grammar/G1/5HereThere.json') },
+  { id: 'en-grammar-g1-verbs', level: 'G1', slug: 'verbs', title: 'Verbs',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'verbs' },
+    load: () => import('../data/grammar/G1/6Verbs.json') },
+  { id: 'en-grammar-g1-agreement', level: 'G1', slug: 'agreement', title: 'Agreement',
+    layout: 'standard', premium: false, progress: { level: 'G1', topic: 'agreement' },
+    load: () => import('../data/grammar/G1/7Agreement.json') },
 
   // ── Group 2 (staging review) ────────────────────────
   { id: 'en-grammar-g2-auxiliaries', level: 'G2', slug: 'auxiliaries', title: 'Auxiliaries',

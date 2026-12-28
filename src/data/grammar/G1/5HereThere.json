@@ -1,0 +1,1456 @@
+{
+ "id": "en-grammar-g1-here-there",
+ "title": "Here, There & Anywhere",
+ "topic": "Here, There & Anywhere",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Wherever you go, there you are. (The Adventures of Buckaroo Banzai, 1984)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Here and there are words for near and far. There can also point back to a place someone already mentioned. Anywhere is any place at all: in a positive sentence, it means the choice doesn't matter.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words for places.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Put",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "bags",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "here,",
+       "feedback": "Near the speaker.",
+       "correct": true
+      },
+      {
+       "text": "hang",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "coat",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "anywhere,",
+       "feedback": "Any place: it doesn't matter.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "meet",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not a place word.",
+       "correct": false
+      },
+      {
+       "text": "over",
+       "feedback": "It sharpens there, but the place word is there.",
+       "correct": false
+      },
+      {
+       "text": "there.",
+       "feedback": "Far: over there.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "anywhere,",
+      "here,",
+      "there."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Your keys are in my hand. Your keys are ___.",
+     "options": [
+      "there",
+      "here",
+      "anywhere",
+      "nowhere"
+     ],
+     "correctAnswer": "here"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Word",
+      "Where"
+     ],
+     "rows": [
+      {
+       "header": "Come ___ and sit next to me.",
+       "blanks": [
+        "here",
+        "near"
+       ]
+      },
+      {
+       "header": "See that tower? We're going ___.",
+       "blanks": [
+        "there",
+        "far"
+       ]
+      },
+      {
+       "header": "Sit ___ you like; the seats aren't numbered.",
+       "blanks": [
+        "anywhere",
+        "any place"
+       ]
+      },
+      {
+       "header": "I'm ___ at last! Open the door.",
+       "blanks": [
+        "here",
+        "near"
+       ]
+      },
+      {
+       "header": "The pharmacy? I was just ___.",
+       "blanks": [
+        "there",
+        "far"
+       ]
+      },
+      {
+       "header": "You can park ___ on this street.",
+       "blanks": [
+        "anywhere",
+        "any place"
+       ]
+      }
+     ],
+     "tokens": [
+      "here",
+      "there",
+      "anywhere",
+      "here",
+      "there",
+      "near",
+      "anywhere",
+      "any place",
+      "any place",
+      "near",
+      "far",
+      "far"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I left my umbrella at the cafe. Can we go back _____?",
+     "correctAnswers": [
+      "there",
+      "there now",
+      "there quickly",
+      "to get it"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which word points back to a place someone already mentioned?",
+     "options": [
+      "here",
+      "anywhere",
+      "everywhere",
+      "there"
+     ],
+     "correctAnswer": "there"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "anywhere",
+      "can",
+      "You",
+      "sit",
+      "want.",
+      "you"
+     ],
+     "correctOrder": [
+      "You",
+      "can",
+      "sit",
+      "anywhere",
+      "you",
+      "want."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which pair goes together?",
+     "options": [
+      "this cup here",
+      "this cup there",
+      "that cup here",
+      "these cup here"
+     ],
+     "correctAnswer": "this cup here"
+    },
+    {
+     "type": "gapFill",
+     "template": "Hello? Is anybody _____?",
+     "correctAnswers": [
+      "there",
+      "here",
+      "home",
+      "in"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "here",
+       "right": "near me"
+      },
+      {
+       "left": "there",
+       "right": "away from me, or a place we just mentioned"
+      },
+      {
+       "left": "anywhere",
+       "right": "any place: it doesn't matter"
+      },
+      {
+       "left": "everywhere",
+       "right": "all places"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You can put your coat anywhere. What does it mean?",
+     "options": [
+      "There's only one place.",
+      "Put it far away.",
+      "It doesn't matter where.",
+      "Don't put it down."
+     ],
+     "correctAnswer": "It doesn't matter where."
+    }
+   ]
+  },
+  {
+   "title": "Fronting here and there",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Fronting here and there",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There are two types of people: those who come into a room and say, 'Well, here I am!' and those who say, 'Ah, there you are.' (Frederick L. Collins)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Here and there can start a sentence, and then the verb comes before the noun. It's how English announces things: something found, something handed over, something arriving. With a pronoun, the order stays normal. Ah, a little sound of surprise, often comes first.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that come before their subjects.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Ah,",
+       "feedback": "A sound of surprise. Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "here",
+       "feedback": "Not a fronted verb.",
+       "correct": false
+      },
+      {
+       "text": "comes",
+       "feedback": "here + verb + noun: the pizza arrives.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a fronted verb.",
+       "correct": false
+      },
+      {
+       "text": "pizza,",
+       "feedback": "The subject, after the verb.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a fronted verb.",
+       "correct": false
+      },
+      {
+       "text": "there",
+       "feedback": "Not a fronted verb.",
+       "correct": false
+      },
+      {
+       "text": "goes",
+       "feedback": "there + verb + noun: the diet leaves.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "Not a fronted verb.",
+       "correct": false
+      },
+      {
+       "text": "diet.",
+       "feedback": "The subject, after the verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "comes",
+      "goes"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The bus is coming! ___",
+     "options": [
+      "Here comes it!",
+      "Here it come!",
+      "It here comes!",
+      "Here it comes!"
+     ],
+     "correctAnswer": "Here it comes!"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Situation",
+      "You say",
+      "Order"
+     ],
+     "rows": [
+      {
+       "header": "You find your keys.",
+       "blanks": [
+        "Here they are!",
+        "pronoun first"
+       ]
+      },
+      {
+       "header": "You hand over a gift.",
+       "blanks": [
+        "Here's your present!",
+        "verb first"
+       ]
+      },
+      {
+       "header": "The bus pulls up.",
+       "blanks": [
+        "Here comes the bus!",
+        "verb first"
+       ]
+      },
+      {
+       "header": "Your friend finally walks in.",
+       "blanks": [
+        "There you are!",
+        "pronoun first"
+       ]
+      },
+      {
+       "header": "Your money's gone.",
+       "blanks": [
+        "There goes my money.",
+        "verb first"
+       ]
+      }
+     ],
+     "tokens": [
+      "verb first",
+      "Here they are!",
+      "verb first",
+      "There goes my money.",
+      "There you are!",
+      "Here comes the bus!",
+      "pronoun first",
+      "verb first",
+      "Here's your present!",
+      "pronoun first"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Ah, _____ you are! I've been looking everywhere.",
+     "correctAnswers": [
+      "there"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one hands something to someone?",
+     "options": [
+      "There's your coffee.",
+      "Here's your coffee.",
+      "Here comes your coffee.",
+      "Your coffee's here."
+     ],
+     "correctAnswer": "Here's your coffee."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "goes",
+      "There",
+      "the",
+      "bus.",
+      "last"
+     ],
+     "correctOrder": [
+      "There",
+      "goes",
+      "the",
+      "last",
+      "bus."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "There is she!",
+      "There she is!",
+      "There she are!",
+      "She there is!"
+     ],
+     "correctAnswer": "There she is!"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ comes the bride!",
+     "correctAnswers": [
+      "Here",
+      "There"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Here you are.",
+       "right": "Take this."
+      },
+      {
+       "left": "There you are!",
+       "right": "Finally, I found you."
+      },
+      {
+       "left": "Here we go.",
+       "right": "We're starting."
+      },
+      {
+       "left": "There you go.",
+       "right": "That's it, you did it."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Here comes ___!",
+     "options": [
+      "my sister",
+      "she",
+      "her",
+      "hers"
+     ],
+     "correctAnswer": "my sister"
+    }
+   ]
+  },
+  {
+   "title": "There is / there are",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "There is / there are",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The truth is out there. (The X-Files, 1993)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "There can be a place, or it can just fill the subject's seat to say that something exists. As a filler, there means nothing on its own, and the verb agrees with what comes after it: there's for one thing, there are for more.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the there that just fills the subject's seat.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "There's",
+       "feedback": "The filler: there is. It just says a spider exists.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "spider",
+       "feedback": "What exists. The verb agrees with it.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "bath,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "not",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the seat-filler there.",
+       "correct": false
+      },
+      {
+       "text": "there.",
+       "feedback": "A real place: the bathroom. You could point.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "There's"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "There ___ a spider in the bath.",
+       "blanks": [
+        "be"
+       ]
+      },
+      {
+       "header": "There ___ three spiders now.",
+       "blanks": [
+        "be"
+       ],
+       "plural": true,
+       "contract": false
+      },
+      {
+       "header": "My street ___ two bakeries.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "There ___ fifty people at the party.",
+       "blanks": [
+        "be"
+       ],
+       "tense": "past",
+       "plural": true
+      },
+      {
+       "header": "The fridge ___ no milk in it.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "There ___ some milk in the door.",
+       "blanks": [
+        "be"
+       ]
+      }
+     ],
+     "tokens": [
+      "be",
+      "have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There ___ two parks near my house.",
+     "options": [
+      "is",
+      "have",
+      "has",
+      "are"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "There _____ a great movie on TV tonight.",
+     "correctAnswers": [
+      "is",
+      "'s",
+      "will be",
+      "might be"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "There's a problem with the sink.",
+      "It has a problem with the sink.",
+      "Has a problem with the sink.",
+      "There have a problem with the sink."
+     ],
+     "correctAnswer": "There's a problem with the sink."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "are",
+      "There",
+      "too",
+      "many",
+      "tourists",
+      "here."
+     ],
+     "correctOrder": [
+      "There",
+      "are",
+      "too",
+      "many",
+      "tourists",
+      "here."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There isn't ___ milk left.",
+     "options": [
+      "many",
+      "a",
+      "any",
+      "some"
+     ],
+     "correctAnswer": "any"
+    },
+    {
+     "type": "gapFill",
+     "template": "Is _____ a bank near here?",
+     "correctAnswers": [
+      "there"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "There's a cat.",
+       "right": "a cat exists"
+      },
+      {
+       "left": "The cat's there.",
+       "right": "the cat is in that place"
+      },
+      {
+       "left": "There are cats.",
+       "right": "more than one"
+      },
+      {
+       "left": "There's some cat food.",
+       "right": "an amount, with a singular verb"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In There are three cats, the verb agrees with...",
+     "options": [
+      "there",
+      "three cats",
+      "the speaker",
+      "nothing"
+     ],
+     "correctAnswer": "three cats"
+    }
+   ]
+  },
+  {
+   "title": "Questions, negatives and other tenses",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Questions, negatives and other tenses",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There's no place like home. (Dorothy, The Wizard of Oz, 1939)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "For questions, the verb jumps in front of there. For negatives, add not, or put no before the noun. Change the tense on be and there stays put. To ask how many, start with the question word and keep there right after the verb.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that jumped in front of there.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Are",
+       "feedback": "be jumps in front of there to make the question.",
+       "correct": true
+      },
+      {
+       "text": "there",
+       "feedback": "The filler. It stays put.",
+       "correct": false
+      },
+      {
+       "text": "any",
+       "feedback": "Questions take any.",
+       "correct": false
+      },
+      {
+       "text": "tickets",
+       "feedback": "What exists, so the verb is are.",
+       "correct": false
+      },
+      {
+       "text": "left",
+       "feedback": "Not the word that jumped.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "Not the word that jumped.",
+       "correct": false
+      },
+      {
+       "text": "Saturday?",
+       "feedback": "Not the word that jumped.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Are"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Statement",
+      "Question",
+      "Negative"
+     ],
+     "rows": [
+      {
+       "header": "There is a gym.",
+       "blanks": [
+        "Is there a gym?",
+        "There isn't a gym."
+       ]
+      },
+      {
+       "header": "There are seats.",
+       "blanks": [
+        "Are there seats?",
+        "There aren't any seats."
+       ]
+      },
+      {
+       "header": "There was a fire.",
+       "blanks": [
+        "Was there a fire?",
+        "There wasn't a fire."
+       ]
+      },
+      {
+       "header": "There will be snow.",
+       "blanks": [
+        "Will there be snow?",
+        "There won't be snow."
+       ]
+      }
+     ],
+     "tokens": [
+      "There aren't any seats.",
+      "There wasn't a fire.",
+      "Is there a gym?",
+      "Will there be snow?",
+      "There isn't a gym.",
+      "There won't be snow.",
+      "Are there seats?",
+      "Was there a fire?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How many people ___?",
+     "options": [
+      "there are",
+      "is there",
+      "are there",
+      "there is"
+     ],
+     "correctAnswer": "are there"
+    },
+    {
+     "type": "gapFill",
+     "template": "There _____ been an accident on the highway.",
+     "correctAnswers": [
+      "has",
+      "'s",
+      "may have",
+      "might have",
+      "must have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which negative is correct?",
+     "options": [
+      "There's not no sugar.",
+      "There no is sugar.",
+      "There isn't no sugar.",
+      "There's no sugar."
+     ],
+     "correctAnswer": "There's no sugar."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "there",
+      "Will",
+      "be",
+      "food",
+      "at",
+      "the",
+      "party?"
+     ],
+     "correctOrder": [
+      "Will",
+      "there",
+      "be",
+      "food",
+      "at",
+      "the",
+      "party?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Is there ___ bread?",
+     "options": [
+      "any",
+      "many",
+      "a",
+      "an"
+     ],
+     "correctAnswer": "any"
+    },
+    {
+     "type": "gapFill",
+     "template": "There _____ fifty people at the wedding.",
+     "correctAnswers": [
+      "were",
+      "will be",
+      "might be",
+      "are going to be",
+      "should be",
+      "are"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Is there?",
+       "right": "a question about one thing"
+      },
+      {
+       "left": "Are there?",
+       "right": "a question about more than one"
+      },
+      {
+       "left": "There isn't.",
+       "right": "a negative"
+      },
+      {
+       "left": "There will be.",
+       "right": "the future"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Are there any eggs? B: Yes, ___.",
+     "options": [
+      "there is",
+      "they are",
+      "it is",
+      "there are"
+     ],
+     "correctAnswer": "there are"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: two theres",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: two theres",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There's no I in team. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Two theres can share a sentence, with two jobs and two sounds. The dummy subject is unstressed and weak, close to thuh. The place there is stressed and full. Swap the stress and it sounds wrong. The test: if you can point while you say it, it's the place.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the there you could point at.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "There's",
+       "feedback": "The filler: weak, no pointing.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the place there.",
+       "correct": false
+      },
+      {
+       "text": "weird",
+       "feedback": "Not the place there.",
+       "correct": false
+      },
+      {
+       "text": "guy",
+       "feedback": "What exists.",
+       "correct": false
+      },
+      {
+       "text": "over",
+       "feedback": "It sharpens the place. Choose the place word.",
+       "correct": false
+      },
+      {
+       "text": "there",
+       "feedback": "The place: stressed, and you could point. Over there.",
+       "correct": true
+      },
+      {
+       "text": "staring",
+       "feedback": "Not the place there.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "Not the place there.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Not the place there.",
+       "correct": false
+      },
+      {
+       "text": "sandwich.",
+       "feedback": "A noun. In danger.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "there"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Which there?",
+      "Stressed?"
+     ],
+     "rows": [
+      {
+       "header": "There's a problem.",
+       "blanks": [
+        "filler",
+        "no"
+       ]
+      },
+      {
+       "header": "Put it there.",
+       "blanks": [
+        "place",
+        "yes"
+       ]
+      },
+      {
+       "header": "There it is!",
+       "blanks": [
+        "place",
+        "yes"
+       ]
+      },
+      {
+       "header": "There are two exits.",
+       "blanks": [
+        "filler",
+        "no"
+       ]
+      },
+      {
+       "header": "Is there a bus?",
+       "blanks": [
+        "filler",
+        "no"
+       ]
+      },
+      {
+       "header": "Sit over there.",
+       "blanks": [
+        "place",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "filler",
+      "no",
+      "place",
+      "yes",
+      "yes",
+      "filler",
+      "filler",
+      "yes",
+      "place",
+      "place",
+      "no",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In There's a man over there, which there is stressed?",
+     "options": [
+      "the first",
+      "both",
+      "the second",
+      "neither"
+     ],
+     "correctAnswer": "the second"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ it is! I knew I left it in the car.",
+     "correctAnswers": [
+      "There"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which there could you point at while you say it?",
+     "options": [
+      "There's no time.",
+      "There was a fire.",
+      "Is there any tea?",
+      "Leave it there."
+     ],
+     "correctAnswer": "Leave it there."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "over",
+      "There's",
+      "a",
+      "there.",
+      "cat"
+     ],
+     "correctOrder": [
+      "There's",
+      "a",
+      "cat",
+      "over",
+      "there."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There's ___ cat in the garden.",
+     "options": [
+      "a",
+      "an",
+      "some",
+      "many"
+     ],
+     "correctAnswer": "a"
+    },
+    {
+     "type": "gapFill",
+     "template": "Is _____ anything I can do?",
+     "correctAnswers": [
+      "there"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "There's a cat.",
+       "right": "the filler there"
+      },
+      {
+       "left": "The cat's over there.",
+       "right": "the place there"
+      },
+      {
+       "left": "There you go.",
+       "right": "a fixed phrase: you did it"
+      },
+      {
+       "left": "There, there.",
+       "right": "comfort"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why does the filler there stay weak?",
+     "options": [
+      "It's a pronoun.",
+      "It doesn't point anywhere.",
+      "It's always at the end.",
+      "It's plural."
+     ],
+     "correctAnswer": "It doesn't point anywhere."
+    }
+   ]
+  },
+  {
+   "title": "Overview: there as a dummy subject",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: there as a dummy subject",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "There's no such thing as a free lunch. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "English sentences need a subject, even when there's nothing to put in the seat. There fills it so the real subject can come after the verb, where new information sounds natural; it does the same job for weather and time. Grammar describes how people speak; people don't speak according to rules of grammar.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that come after the verb because they're new.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "There's",
+       "feedback": "The filler subject and the verb.",
+       "correct": false
+      },
+      {
+       "text": "a new bakery",
+       "feedback": "The real subject: new information, after the verb.",
+       "correct": true
+      },
+      {
+       "text": "on our street.",
+       "feedback": "The place.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "a new bakery"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why does English say There's a fly in my soup, not A fly is in my soup?",
+     "options": [
+      "A fly is in my soup is wrong.",
+      "Fly is plural.",
+      "There is more polite.",
+      "New information sounds better after the verb."
+     ],
+     "correctAnswer": "New information sounds better after the verb."
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Filler subject",
+      "Real subject"
+     ],
+     "rows": [
+      {
+       "header": "There's a fly in my soup.",
+       "blanks": [
+        "there",
+        "a fly"
+       ]
+      },
+      {
+       "header": "It's raining.",
+       "blanks": [
+        "it",
+        "none"
+       ]
+      },
+      {
+       "header": "There are two problems.",
+       "blanks": [
+        "there",
+        "two problems"
+       ]
+      },
+      {
+       "header": "It's late.",
+       "blanks": [
+        "it",
+        "none"
+       ]
+      },
+      {
+       "header": "There was a crash.",
+       "blanks": [
+        "there",
+        "a crash"
+       ]
+      }
+     ],
+     "tokens": [
+      "a crash",
+      "there",
+      "there",
+      "none",
+      "there",
+      "it",
+      "a fly",
+      "it",
+      "none",
+      "two problems"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ is raining again.",
+     "correctAnswers": [
+      "It"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There ___ a lot of noise last night.",
+     "options": [
+      "was",
+      "were",
+      "is",
+      "be"
+     ],
+     "correctAnswer": "was"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "a",
+      "There's",
+      "my",
+      "in",
+      "fly",
+      "soup."
+     ],
+     "correctOrder": [
+      "There's",
+      "a",
+      "fly",
+      "in",
+      "my",
+      "soup."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one has a dummy subject?",
+     "options": [
+      "It's my phone.",
+      "It's cold outside.",
+      "The cold is outside.",
+      "Cold it is."
+     ],
+     "correctAnswer": "It's cold outside."
+    },
+    {
+     "type": "gapFill",
+     "template": "There _____ many reasons to stay.",
+     "correctAnswers": [
+      "are",
+      "were",
+      "could be",
+      "might be"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "There's a party.",
+       "right": "says something exists"
+      },
+      {
+       "left": "It's late.",
+       "right": "means nothing: time and weather"
+      },
+      {
+       "left": "It's my bag.",
+       "right": "means the thing"
+      },
+      {
+       "left": "There it is!",
+       "right": "points at a place"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Grammar describes...",
+     "options": [
+      "how people should speak",
+      "only written English",
+      "how people speak",
+      "one correct way"
+     ],
+     "correctAnswer": "how people speak"
+    }
+   ]
+  }
+ ]
+}

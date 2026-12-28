@@ -1,0 +1,2640 @@
+{
+ "id": "en-grammar-g1-verbs",
+ "title": "Verbs",
+ "topic": "Verbs",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Just do it. (Nike slogan, 1988)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Verbs continue a sentence after the subject. Intransitive verbs don't need an object; transitive verbs do. Every sentence has one main verb, and up to four auxiliary verbs can stand in front of it; the auxiliaries also make the negatives with -n't.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "English verbs have five forms: the root (V0), the present (V1), the past (V2), the past participle (V3) and the -ing form. The two tenses make the simple forms. The aspects use auxiliaries that tell the next verb which form to take: be + -ing makes the continuous, have + V3 the perfect, and be + V3 the passive.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the main verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "cat",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "sleeps",
+       "feedback": "The action: no object needed.",
+       "correct": true
+      },
+      {
+       "text": "all",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "day",
+       "feedback": "A noun of time.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "steals",
+       "feedback": "The action: steals what? socks.",
+       "correct": true
+      },
+      {
+       "text": "socks",
+       "feedback": "The object of steals.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "Not a main verb.",
+       "correct": false
+      },
+      {
+       "text": "night.",
+       "feedback": "Not a main verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "sleeps",
+      "steals"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My brother bakes amazing bread. Which word is the verb?",
+     "options": [
+      "bread",
+      "amazing",
+      "bakes",
+      "brother"
+     ],
+     "correctAnswer": "bakes"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Main verb",
+      "Needs an object?"
+     ],
+     "rows": [
+      {
+       "header": "She laughed.",
+       "blanks": [
+        "laughed",
+        "no"
+       ]
+      },
+      {
+       "header": "He fixed the sink.",
+       "blanks": [
+        "fixed",
+        "yes"
+       ]
+      },
+      {
+       "header": "They arrived late.",
+       "blanks": [
+        "arrived",
+        "no"
+       ]
+      },
+      {
+       "header": "I love pizza.",
+       "blanks": [
+        "love",
+        "yes"
+       ]
+      },
+      {
+       "header": "The baby slept.",
+       "blanks": [
+        "slept",
+        "no"
+       ]
+      },
+      {
+       "header": "We bought a sofa.",
+       "blanks": [
+        "bought",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "laughed",
+      "slept",
+      "arrived",
+      "love",
+      "fixed",
+      "yes",
+      "bought",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Birds _____ south in winter.",
+     "correctAnswers": [
+      "fly",
+      "go",
+      "migrate",
+      "head",
+      "travel"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb needs an object?",
+     "options": [
+      "sleep",
+      "arrive",
+      "laugh",
+      "carry"
+     ],
+     "correctAnswer": "carry"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "every",
+      "walks",
+      "dog",
+      "The",
+      "morning."
+     ],
+     "correctOrder": [
+      "The",
+      "dog",
+      "walks",
+      "every",
+      "morning."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one has no verb?",
+     "options": [
+      "What a beautiful day!",
+      "It's a beautiful day.",
+      "The day is beautiful.",
+      "I love this day."
+     ],
+     "correctAnswer": "What a beautiful day!"
+    },
+    {
+     "type": "gapFill",
+     "template": "She _____ three languages.",
+     "correctAnswers": [
+      "speaks",
+      "knows",
+      "understands",
+      "learns",
+      "teaches",
+      "studies"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "action verb",
+       "right": "run, write, cook"
+      },
+      {
+       "left": "state verb",
+       "right": "love, know, own"
+      },
+      {
+       "left": "object",
+       "right": "what the verb acts on"
+      },
+      {
+       "left": "subject",
+       "right": "who or what does the verb"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In The soup smells good, good is...",
+     "options": [
+      "a verb",
+      "an adjective",
+      "an object",
+      "a noun"
+     ],
+     "correctAnswer": "an adjective"
+    }
+   ]
+  },
+  {
+   "title": "To be",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "To be",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I think, therefore I am. (René Descartes, 1637)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Be has more forms than any other verb: am, is and are for now, was and were for the past, plus be, been and being. It says what something is, where it is or how it is, and each form goes with its own subjects. As an auxiliary, be builds the continuous and the passive.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the forms of be.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not a form of be.",
+       "correct": false
+      },
+      {
+       "text": "am",
+       "feedback": "be with I, now.",
+       "correct": true
+      },
+      {
+       "text": "late,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not a form of be.",
+       "correct": false
+      },
+      {
+       "text": "boss",
+       "feedback": "Not a form of be.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "be with he, she, it: my boss.",
+       "correct": true
+      },
+      {
+       "text": "angry,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a form of be.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not a form of be.",
+       "correct": false
+      },
+      {
+       "text": "excuses",
+       "feedback": "Not a form of be.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "be in the past, with plurals.",
+       "correct": true
+      },
+      {
+       "text": "terrible.",
+       "feedback": "An adjective.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "am",
+      "is",
+      "were"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Subject",
+      "Now",
+      "Past"
+     ],
+     "rows": [
+      {
+       "header": "I",
+       "blanks": [
+        "am",
+        "was"
+       ]
+      },
+      {
+       "header": "you",
+       "blanks": [
+        "are",
+        "were"
+       ]
+      },
+      {
+       "header": "she",
+       "blanks": [
+        "is",
+        "was"
+       ]
+      },
+      {
+       "header": "we",
+       "blanks": [
+        "are",
+        "were"
+       ]
+      },
+      {
+       "header": "it",
+       "blanks": [
+        "is",
+        "was"
+       ]
+      },
+      {
+       "header": "they",
+       "blanks": [
+        "are",
+        "were"
+       ]
+      }
+     ],
+     "tokens": [
+      "were",
+      "are",
+      "are",
+      "were",
+      "are",
+      "is",
+      "was",
+      "was",
+      "were",
+      "was",
+      "is",
+      "am"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The flowers ___ beautiful.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "correctAnswer": "are"
+    },
+    {
+     "type": "gapFill",
+     "template": "Where _____ you yesterday?",
+     "correctAnswers": [
+      "were"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "I have 30 years.",
+      "I am 30 years.",
+      "I'm having 30 years.",
+      "I'm 30 years old."
+     ],
+     "correctAnswer": "I'm 30 years old."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "is",
+      "sister",
+      "My",
+      "doctor.",
+      "a"
+     ],
+     "correctOrder": [
+      "My",
+      "sister",
+      "is",
+      "a",
+      "doctor."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which form of be is past?",
+     "options": [
+      "were",
+      "are",
+      "am",
+      "is"
+     ],
+     "correctAnswer": "were"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ cold. Can you close the window?",
+     "correctAnswers": [
+      "'m",
+      "am",
+      "feel",
+      "'m so",
+      "am really",
+      "'m a bit"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I",
+       "right": "am"
+      },
+      {
+       "left": "she",
+       "right": "is"
+      },
+      {
+       "left": "you, yesterday",
+       "right": "were"
+      },
+      {
+       "left": "he, yesterday",
+       "right": "was"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ this your phone?",
+     "options": [
+      "Are",
+      "Am",
+      "Is",
+      "Be"
+     ],
+     "correctAnswer": "Is"
+    }
+   ]
+  },
+  {
+   "title": "To have & have got",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "To have & have got",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Houston, we've had a problem here. (Jack Swigert, Apollo 13, 1970)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Have is the verb for what you own, your family and your body. Have got means the same and is common in speech, mostly in the present. With have, questions and negatives need do; with have got, have does the work itself.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that mean own.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I've got",
+       "feedback": "have got: own, in speech.",
+       "correct": true
+      },
+      {
+       "text": "two cats,",
+       "feedback": "What I own.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a word for own.",
+       "correct": false
+      },
+      {
+       "text": "my neighbor",
+       "feedback": "Not a word for own.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "have with he or she: own.",
+       "correct": true
+      },
+      {
+       "text": "a parrot",
+       "feedback": "What the neighbor owns.",
+       "correct": false
+      },
+      {
+       "text": "that swears.",
+       "feedback": "Not a word for own.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I've got",
+      "has"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "She ___ blue eyes.",
+       "blanks": [
+        "have"
+       ],
+       "contract": false
+      },
+      {
+       "header": "I ___ 30 years old.",
+       "blanks": [
+        "be"
+       ]
+      },
+      {
+       "header": "My car ___ four doors.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "We ___ hungry.",
+       "blanks": [
+        "be"
+       ]
+      },
+      {
+       "header": "My dog ___ a funny bark.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "It ___ cold today.",
+       "blanks": [
+        "be"
+       ]
+      }
+     ],
+     "tokens": [
+      "be",
+      "have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ you got a pen?",
+     "options": [
+      "Do",
+      "Have",
+      "Are",
+      "Has"
+     ],
+     "correctAnswer": "Have"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ you have any brothers or sisters?",
+     "correctAnswers": [
+      "Do"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Have you a car?",
+      "Are you have a car?",
+      "Do you have a car?",
+      "Do you has a car?"
+     ],
+     "correctAnswer": "Do you have a car?"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "got",
+      "She's",
+      "brown",
+      "hair.",
+      "long"
+     ],
+     "correctOrder": [
+      "She's",
+      "got",
+      "long",
+      "brown",
+      "hair."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's got a cold. 's means...",
+     "options": [
+      "has",
+      "is",
+      "was",
+      "does"
+     ],
+     "correctAnswer": "has"
+    },
+    {
+     "type": "gapFill",
+     "template": "I don't _____ any cash. Can you pay?",
+     "correctAnswers": [
+      "have"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I have a car.",
+       "right": "I've got a car."
+      },
+      {
+       "left": "Do you have time?",
+       "right": "Have you got time?"
+      },
+      {
+       "left": "She doesn't have a dog.",
+       "right": "She hasn't got a dog."
+      },
+      {
+       "left": "I had a bike.",
+       "right": "In the past, no got: I had a bike."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My grandparents ___ eleven grandchildren.",
+     "options": [
+      "has",
+      "is",
+      "are",
+      "have"
+     ],
+     "correctAnswer": "have"
+    }
+   ]
+  },
+  {
+   "title": "Present simple",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Present simple",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Money talks. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The present simple is for habits, routines, facts and feelings: what's true in general, not just this second. With he, she and it, the verb takes -s. Questions and negatives use do or does, and the main verb goes back to its root.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs with the -s for he, she and it.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not a verb with -s.",
+       "correct": false
+      },
+      {
+       "text": "grandma",
+       "feedback": "The subject: she.",
+       "correct": false
+      },
+      {
+       "text": "drinks",
+       "feedback": "She drinks: -s.",
+       "correct": true
+      },
+      {
+       "text": "espresso,",
+       "feedback": "Not a verb with -s.",
+       "correct": false
+      },
+      {
+       "text": "watches",
+       "feedback": "She watches: -es after ch.",
+       "correct": true
+      },
+      {
+       "text": "horror",
+       "feedback": "Not a verb with -s.",
+       "correct": false
+      },
+      {
+       "text": "movies",
+       "feedback": "A plural noun, not a verb.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a verb with -s.",
+       "correct": false
+      },
+      {
+       "text": "never",
+       "feedback": "An adverb of frequency.",
+       "correct": false
+      },
+      {
+       "text": "sleeps.",
+       "feedback": "She sleeps: -s.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "drinks",
+      "sleeps.",
+      "watches"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "___ you like sushi?",
+       "blanks": [
+        "do"
+       ],
+       "subject": "you"
+      },
+      {
+       "header": "___ she work on Sundays?",
+       "blanks": [
+        "do"
+       ],
+       "subject": "she"
+      },
+      {
+       "header": "___ you hungry?",
+       "blanks": [
+        "be"
+       ],
+       "subject": "you"
+      },
+      {
+       "header": "Where ___ they live?",
+       "blanks": [
+        "do"
+       ],
+       "subject": "they"
+      },
+      {
+       "header": "___ she a nurse?",
+       "blanks": [
+        "be"
+       ],
+       "subject": "she"
+      },
+      {
+       "header": "What time ___ the store open?",
+       "blanks": [
+        "do"
+       ],
+       "subject": "store"
+      }
+     ],
+     "tokens": [
+      "be",
+      "do"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She ___ to work every day.",
+     "options": [
+      "walks",
+      "walk",
+      "walking",
+      "is walk"
+     ],
+     "correctAnswer": "walks"
+    },
+    {
+     "type": "gapFill",
+     "template": "The sun _____ in the east.",
+     "correctAnswers": [
+      "rises",
+      "comes up"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "He don't like spinach.",
+      "He doesn't likes spinach.",
+      "He doesn't like spinach.",
+      "He not like spinach."
+     ],
+     "correctAnswer": "He doesn't like spinach."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "does",
+      "What",
+      "your",
+      "do?",
+      "brother"
+     ],
+     "correctOrder": [
+      "What",
+      "does",
+      "your",
+      "brother",
+      "do?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a habit?",
+     "options": [
+      "I'm going to the gym now.",
+      "I went to the gym.",
+      "I'll go to the gym.",
+      "I go to the gym on Mondays."
+     ],
+     "correctAnswer": "I go to the gym on Mondays."
+    },
+    {
+     "type": "gapFill",
+     "template": "When my dad _____ up, he makes coffee before he says a word.",
+     "correctAnswers": [
+      "wakes",
+      "gets"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I work.",
+       "right": "a habit or a fact"
+      },
+      {
+       "left": "Do you work?",
+       "right": "a question with do"
+      },
+      {
+       "left": "She works.",
+       "right": "he, she, it: -s"
+      },
+      {
+       "left": "She doesn't work.",
+       "right": "a negative: does + root"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "There ___ a bakery that opens at 5 a.m.",
+     "options": [
+      "are",
+      "is",
+      "have",
+      "has"
+     ],
+     "correctAnswer": "is"
+    }
+   ]
+  },
+  {
+   "title": "Action vs state verbs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Action vs state verbs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I'm lovin' it. (McDonald's slogan, 2003)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Action verbs have progress: they happen and change. State verbs stay the same from beginning to end: feelings, senses, knowing and owning. The test: does it sound right in the continuous? States usually avoid -ing, and when they take it, the meaning shifts.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound natural.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'm loving this weather.",
+       "feedback": "A state turned into a feeling in progress: casual, common.",
+       "correct": true
+      },
+      {
+       "text": "I'm knowing the answer.",
+       "feedback": "know is a state: I know.",
+       "correct": false
+      },
+      {
+       "text": "She's having lunch.",
+       "feedback": "have = eat: an action.",
+       "correct": true
+      },
+      {
+       "text": "He's owning three cars.",
+       "feedback": "own is a state: he owns.",
+       "correct": false
+      },
+      {
+       "text": "We're thinking about moving.",
+       "feedback": "think about: an action.",
+       "correct": true
+      },
+      {
+       "text": "This soup is tasting great.",
+       "feedback": "taste as a state: it tastes great.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I'm loving this weather.",
+      "She's having lunch.",
+      "We're thinking about moving."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "State or action?",
+      "-ing OK?"
+     ],
+     "rows": [
+      {
+       "header": "know",
+       "blanks": [
+        "state",
+        "no"
+       ]
+      },
+      {
+       "header": "run",
+       "blanks": [
+        "action",
+        "yes"
+       ]
+      },
+      {
+       "header": "own",
+       "blanks": [
+        "state",
+        "no"
+       ]
+      },
+      {
+       "header": "cook",
+       "blanks": [
+        "action",
+        "yes"
+       ]
+      },
+      {
+       "header": "belong",
+       "blanks": [
+        "state",
+        "no"
+       ]
+      },
+      {
+       "header": "think about",
+       "blanks": [
+        "action",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "state",
+      "yes",
+      "action",
+      "yes",
+      "yes",
+      "state",
+      "action",
+      "no",
+      "action",
+      "state",
+      "no",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I ___ what you mean.",
+     "options": [
+      "am seeing",
+      "seeing",
+      "see",
+      "sees"
+     ],
+     "correctAnswer": "see"
+    },
+    {
+     "type": "gapFill",
+     "template": "This bag _____ to my sister.",
+     "correctAnswers": [
+      "belongs"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is an action?",
+     "options": [
+      "The sauce tastes salty.",
+      "I know the recipe.",
+      "I own a wok.",
+      "I'm tasting the sauce."
+     ],
+     "correctAnswer": "I'm tasting the sauce."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "having",
+      "We're",
+      "party",
+      "a",
+      "Saturday.",
+      "on"
+     ],
+     "correctOrder": [
+      "We're",
+      "having",
+      "a",
+      "party",
+      "on",
+      "Saturday."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's having a baby. Have here is...",
+     "options": [
+      "an action: giving birth soon",
+      "a state: owning",
+      "a mistake",
+      "the perfect"
+     ],
+     "correctAnswer": "an action: giving birth soon"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ you're right.",
+     "correctAnswers": [
+      "think",
+      "guess",
+      "believe",
+      "suppose",
+      "know"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I think it's good.",
+       "right": "an opinion"
+      },
+      {
+       "left": "I'm thinking about it.",
+       "right": "the process"
+      },
+      {
+       "left": "I see the problem.",
+       "right": "I understand"
+      },
+      {
+       "left": "I'm seeing the doctor.",
+       "right": "I have an appointment"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What's the test for an action verb?",
+     "options": [
+      "It has an object.",
+      "It sounds right with -ing.",
+      "It's irregular.",
+      "It ends in -ed."
+     ],
+     "correctAnswer": "It sounds right with -ing."
+    }
+   ]
+  },
+  {
+   "title": "Transitive vs intransitive verbs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Transitive vs intransitive verbs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The eagle has landed. (Neil Armstrong, 1969)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A transitive verb needs a direct object; an intransitive verb stands alone. Some verbs do both. Some swap roles: the doer can be the subject, or the thing it happened to. A few, like look, change meaning with each pattern: alone, with a preposition, or with a direct object.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb with a direct object.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "broke",
+       "feedback": "Transitive: broke what? the window.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "window,",
+       "feedback": "The direct object.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "glass",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "shattered,",
+       "feedback": "Intransitive: nothing after it.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "dog",
+       "feedback": "Not the transitive verb.",
+       "correct": false
+      },
+      {
+       "text": "barked.",
+       "feedback": "Intransitive.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "broke"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Transitive?",
+      "Who did it?"
+     ],
+     "rows": [
+      {
+       "header": "I broke the vase.",
+       "blanks": [
+        "yes",
+        "I"
+       ]
+      },
+      {
+       "header": "The vase broke.",
+       "blanks": [
+        "no",
+        "not said"
+       ]
+      },
+      {
+       "header": "She opened the door.",
+       "blanks": [
+        "yes",
+        "she"
+       ]
+      },
+      {
+       "header": "The door opened.",
+       "blanks": [
+        "no",
+        "not said"
+       ]
+      },
+      {
+       "header": "He melted the chocolate.",
+       "blanks": [
+        "yes",
+        "he"
+       ]
+      },
+      {
+       "header": "The chocolate melted.",
+       "blanks": [
+        "no",
+        "not said"
+       ]
+      }
+     ],
+     "tokens": [
+      "yes",
+      "he",
+      "no",
+      "no",
+      "yes",
+      "not said",
+      "no",
+      "she",
+      "yes",
+      "not said",
+      "I",
+      "not said"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb can't take a direct object?",
+     "options": [
+      "eat",
+      "open",
+      "break",
+      "arrive"
+     ],
+     "correctAnswer": "arrive"
+    },
+    {
+     "type": "gapFill",
+     "template": "She looked _____ the painting for an hour.",
+     "correctAnswers": [
+      "at",
+      "closely at",
+      "carefully at"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She looks her age. What does it mean?",
+     "options": [
+      "She seems as old as she is.",
+      "She looks at her age.",
+      "She searches for her age.",
+      "She watches."
+     ],
+     "correctAnswer": "She seems as old as she is."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "the",
+      "boiled",
+      "water.",
+      "I"
+     ],
+     "correctOrder": [
+      "I",
+      "boiled",
+      "the",
+      "water."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is wrong?",
+     "options": [
+      "I reached the airport.",
+      "I arrived at the airport.",
+      "I arrived the airport.",
+      "I got to the airport."
+     ],
+     "correctAnswer": "I arrived the airport."
+    },
+    {
+     "type": "gapFill",
+     "template": "The kids _____ the whole cake before the party.",
+     "correctAnswers": [
+      "ate",
+      "finished",
+      "devoured",
+      "demolished"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "eat",
+       "right": "both: I ate. I ate pizza."
+      },
+      {
+       "left": "arrive",
+       "right": "never takes a direct object"
+      },
+      {
+       "left": "need",
+       "right": "always takes an object"
+      },
+      {
+       "left": "break",
+       "right": "both, and the object can become the subject"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In The eagle has landed, landed is...",
+     "options": [
+      "transitive",
+      "intransitive",
+      "a noun",
+      "an adjective"
+     ],
+     "correctAnswer": "intransitive"
+    }
+   ]
+  },
+  {
+   "title": "Past simple, regular",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Past simple, regular",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Reader, I married him. (Charlotte Brontë, Jane Eyre, 1847)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The past simple uses V2. Regular verbs add -ed; verbs ending in e just add -d; short verbs ending in one vowel and one consonant double it; a consonant + y becomes -ied. The -ed has three sounds, and the next page sorts them.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We stopped for coffee.",
+       "feedback": "stop > stopped: double the p.",
+       "correct": true
+      },
+      {
+       "text": "We stoped for coffee.",
+       "feedback": "One vowel + one consonant: double it.",
+       "correct": false
+      },
+      {
+       "text": "She studied all night.",
+       "feedback": "study > studied.",
+       "correct": true
+      },
+      {
+       "text": "She studyed all night.",
+       "feedback": "Consonant + y: -ied.",
+       "correct": false
+      },
+      {
+       "text": "They planned a picnic.",
+       "feedback": "plan > planned.",
+       "correct": true
+      },
+      {
+       "text": "He loveed it.",
+       "feedback": "Ends in e: just add -d.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "She studied all night.",
+      "They planned a picnic.",
+      "We stopped for coffee."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Root",
+      "V2",
+      "Rule"
+     ],
+     "rows": [
+      {
+       "header": "walk",
+       "blanks": [
+        "walked",
+        "add -ed"
+       ]
+      },
+      {
+       "header": "love",
+       "blanks": [
+        "loved",
+        "add -d"
+       ]
+      },
+      {
+       "header": "stop",
+       "blanks": [
+        "stopped",
+        "double the consonant"
+       ]
+      },
+      {
+       "header": "study",
+       "blanks": [
+        "studied",
+        "y to -ied"
+       ]
+      },
+      {
+       "header": "play",
+       "blanks": [
+        "played",
+        "add -ed"
+       ]
+      },
+      {
+       "header": "plan",
+       "blanks": [
+        "planned",
+        "double the consonant"
+       ]
+      }
+     ],
+     "tokens": [
+      "walked",
+      "played",
+      "double the consonant",
+      "stopped",
+      "y to -ied",
+      "double the consonant",
+      "add -d",
+      "studied",
+      "planned",
+      "loved",
+      "add -ed",
+      "add -ed"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Yesterday I ___ my grandma.",
+     "options": [
+      "visit",
+      "visitted",
+      "visited",
+      "visiting"
+     ],
+     "correctAnswer": "visited"
+    },
+    {
+     "type": "gapFill",
+     "template": "We _____ (try) the new taco place last night.",
+     "correctAnswers": [
+      "tried"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which spelling is correct?",
+     "options": [
+      "shopped",
+      "shoped",
+      "shopd",
+      "shoppd"
+     ],
+     "correctAnswer": "shopped"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "the",
+      "We",
+      "whole",
+      "danced",
+      "night."
+     ],
+     "correctOrder": [
+      "We",
+      "danced",
+      "the",
+      "whole",
+      "night."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Did you ___ the email?",
+     "options": [
+      "sent",
+      "sending",
+      "sends",
+      "send"
+     ],
+     "correctAnswer": "send"
+    },
+    {
+     "type": "gapFill",
+     "template": "She _____ (cry) at the end of the movie.",
+     "correctAnswers": [
+      "cried"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "walk",
+       "right": "walked"
+      },
+      {
+       "left": "carry",
+       "right": "carried"
+      },
+      {
+       "left": "drop",
+       "right": "dropped"
+      },
+      {
+       "left": "agree",
+       "right": "agreed"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one isn't a regular past?",
+     "options": [
+      "wanted",
+      "worked",
+      "went",
+      "waited"
+     ],
+     "correctAnswer": "went"
+    }
+   ]
+  },
+  {
+   "title": "Pronouncing -ed and -s",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Pronouncing -ed and -s",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The ending copies the last sound of the root. After a voiceless sound, -ed is /t/; after a voiced sound or a vowel, it's /d/; after t or d, it gets its own syllable, /ɪd/. The -s works the same way, /s/, /z/ or /ɪz/, on plurals, possessives and the third person.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the -ed that gets its own syllable.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the extra syllable.",
+       "correct": false
+      },
+      {
+       "text": "waited,",
+       "feedback": "After t: /ɪd/, its own syllable.",
+       "correct": true
+      },
+      {
+       "text": "laughed",
+       "feedback": "After a voiceless f sound: /t/.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the extra syllable.",
+       "correct": false
+      },
+      {
+       "text": "finally",
+       "feedback": "Not the extra syllable.",
+       "correct": false
+      },
+      {
+       "text": "smiled.",
+       "feedback": "After a voiced l: /d/.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "waited,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Ending sounds like",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "walked",
+       "blanks": [
+        "/t/",
+        "after a voiceless sound"
+       ]
+      },
+      {
+       "header": "played",
+       "blanks": [
+        "/d/",
+        "after a vowel"
+       ]
+      },
+      {
+       "header": "wanted",
+       "blanks": [
+        "/ɪd/",
+        "after t or d"
+       ]
+      },
+      {
+       "header": "watches",
+       "blanks": [
+        "/ɪz/",
+        "after ch, sh, s or z"
+       ]
+      },
+      {
+       "header": "dogs",
+       "blanks": [
+        "/z/",
+        "after a voiced sound"
+       ]
+      },
+      {
+       "header": "cats",
+       "blanks": [
+        "/s/",
+        "after a voiceless sound"
+       ]
+      }
+     ],
+     "tokens": [
+      "after a voiceless sound",
+      "/d/",
+      "after ch, sh, s or z",
+      "after a vowel",
+      "/t/",
+      "after t or d",
+      "after a voiceless sound",
+      "/ɪd/",
+      "/s/",
+      "after a voiced sound",
+      "/z/",
+      "/ɪz/"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How many syllables does needed have?",
+     "options": [
+      "one",
+      "two",
+      "three",
+      "four"
+     ],
+     "correctAnswer": "two"
+    },
+    {
+     "type": "gapFill",
+     "template": "Washed has _____ syllable.",
+     "correctAnswers": [
+      "one",
+      "1"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which -ed sounds like /t/?",
+     "options": [
+      "hugged",
+      "painted",
+      "loved",
+      "kissed"
+     ],
+     "correctAnswer": "kissed"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "jumped",
+      "The",
+      "fence.",
+      "over",
+      "cat",
+      "the"
+     ],
+     "correctOrder": [
+      "The",
+      "cat",
+      "jumped",
+      "over",
+      "the",
+      "fence."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which -s sounds like /ɪz/?",
+     "options": [
+      "boxes",
+      "books",
+      "pens",
+      "cars"
+     ],
+     "correctAnswer": "boxes"
+    },
+    {
+     "type": "gapFill",
+     "template": "Decided has _____ syllables.",
+     "correctAnswers": [
+      "three",
+      "3"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "/t/",
+       "right": "laughed"
+      },
+      {
+       "left": "/d/",
+       "right": "cleaned"
+      },
+      {
+       "left": "/ɪd/",
+       "right": "started"
+      },
+      {
+       "left": "/ɪz/",
+       "right": "kisses"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "James's car: how does the 's sound?",
+     "options": [
+      "/s/",
+      "/z/",
+      "/ɪz/",
+      "silent"
+     ],
+     "correctAnswer": "/ɪz/"
+    }
+   ]
+  },
+  {
+   "title": "Past simple, irregular",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Past simple, irregular",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I came, I saw, I conquered. (Julius Caesar, 47 BC)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "About a hundred common verbs have their own V2. Families help: if stand becomes stood, understand becomes understood. Some never change at all, and read changes its sound but not its spelling.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the irregular past verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not an irregular past.",
+       "correct": false
+      },
+      {
+       "text": "came,",
+       "feedback": "come > came.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not an irregular past.",
+       "correct": false
+      },
+      {
+       "text": "saw,",
+       "feedback": "see > saw.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not an irregular past.",
+       "correct": false
+      },
+      {
+       "text": "then",
+       "feedback": "Not an irregular past.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not an irregular past.",
+       "correct": false
+      },
+      {
+       "text": "accidentally",
+       "feedback": "An adverb. Clearly.",
+       "correct": false
+      },
+      {
+       "text": "bought",
+       "feedback": "buy > bought.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not an irregular past.",
+       "correct": false
+      },
+      {
+       "text": "llama.",
+       "feedback": "A noun. Now yours.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "bought",
+      "came,",
+      "saw,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Root",
+      "V2",
+      "Same family"
+     ],
+     "rows": [
+      {
+       "header": "stand",
+       "blanks": [
+        "stood",
+        "understand > understood"
+       ]
+      },
+      {
+       "header": "take",
+       "blanks": [
+        "took",
+        "mistake > mistook"
+       ]
+      },
+      {
+       "header": "come",
+       "blanks": [
+        "came",
+        "become > became"
+       ]
+      },
+      {
+       "header": "give",
+       "blanks": [
+        "gave",
+        "forgive > forgave"
+       ]
+      },
+      {
+       "header": "get",
+       "blanks": [
+        "got",
+        "forget > forgot"
+       ]
+      }
+     ],
+     "tokens": [
+      "stood",
+      "mistake > mistook",
+      "forget > forgot",
+      "gave",
+      "got",
+      "understand > understood",
+      "came",
+      "become > became",
+      "forgive > forgave",
+      "took"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She ___ the bus to work.",
+     "options": [
+      "taked",
+      "took",
+      "tooks",
+      "taken"
+     ],
+     "correctAnswer": "took"
+    },
+    {
+     "type": "gapFill",
+     "template": "We _____ (begin) at nine.",
+     "correctAnswers": [
+      "began"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb doesn't change in the past?",
+     "options": [
+      "run",
+      "sit",
+      "win",
+      "cut"
+     ],
+     "correctAnswer": "cut"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "I",
+      "my",
+      "lost",
+      "keys",
+      "again."
+     ],
+     "correctOrder": [
+      "I",
+      "lost",
+      "my",
+      "keys",
+      "again."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I read the news this morning. How does read sound?",
+     "options": [
+      "like red",
+      "like reed",
+      "like raid",
+      "like ride"
+     ],
+     "correctAnswer": "like red"
+    },
+    {
+     "type": "gapFill",
+     "template": "He _____ (choose) the blue one.",
+     "correctAnswers": [
+      "chose"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "see",
+       "right": "saw"
+      },
+      {
+       "left": "run",
+       "right": "ran"
+      },
+      {
+       "left": "fly",
+       "right": "flew"
+      },
+      {
+       "left": "teach",
+       "right": "taught"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Did you ___ the movie?",
+     "options": [
+      "saw",
+      "seen",
+      "seeing",
+      "see"
+     ],
+     "correctAnswer": "see"
+    }
+   ]
+  },
+  {
+   "title": "Verb 3",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Verb 3",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Shaken, not stirred. (James Bond, Goldfinger, 1964)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The past participle, V3, is the verb frozen out of time. It never stands alone as the main verb: it follows have for the perfect, be for the passive, or sits before a noun as an adjective. Regular verbs share V2 and V3; irregular verbs often split them. The test: if it's the only verb in the clause, it's a V2.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the V3s.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not a V3.",
+       "correct": false
+      },
+      {
+       "text": "cake",
+       "feedback": "A noun. Gone.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "be, the auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "eaten",
+       "feedback": "be + V3: the passive.",
+       "correct": true
+      },
+      {
+       "text": "before",
+       "feedback": "Not a V3.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a V3.",
+       "correct": false
+      },
+      {
+       "text": "guests",
+       "feedback": "Not a V3.",
+       "correct": false
+      },
+      {
+       "text": "had",
+       "feedback": "have, the auxiliary.",
+       "correct": false
+      },
+      {
+       "text": "arrived.",
+       "feedback": "had + V3: the perfect.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "arrived.",
+      "eaten"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Root",
+      "V2",
+      "V3"
+     ],
+     "rows": [
+      {
+       "header": "eat",
+       "blanks": [
+        "ate",
+        "eaten"
+       ]
+      },
+      {
+       "header": "go",
+       "blanks": [
+        "went",
+        "gone"
+       ]
+      },
+      {
+       "header": "write",
+       "blanks": [
+        "wrote",
+        "written"
+       ]
+      },
+      {
+       "header": "walk",
+       "blanks": [
+        "walked",
+        "walked"
+       ]
+      },
+      {
+       "header": "break",
+       "blanks": [
+        "broke",
+        "broken"
+       ]
+      },
+      {
+       "header": "sing",
+       "blanks": [
+        "sang",
+        "sung"
+       ]
+      }
+     ],
+     "tokens": [
+      "written",
+      "walked",
+      "broken",
+      "sang",
+      "walked",
+      "ate",
+      "gone",
+      "sung",
+      "wrote",
+      "eaten",
+      "went",
+      "broke"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She has ___ three books.",
+     "options": [
+      "wrote",
+      "writed",
+      "written",
+      "writes"
+     ],
+     "correctAnswer": "written"
+    },
+    {
+     "type": "gapFill",
+     "template": "The window was _____ (break) in the storm.",
+     "correctAnswers": [
+      "broken"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In a broken phone, broken is...",
+     "options": [
+      "an adjective",
+      "the main verb",
+      "a V2",
+      "a noun"
+     ],
+     "correctAnswer": "an adjective"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "I",
+      "never",
+      "sushi.",
+      "eaten"
+     ],
+     "correctOrder": [
+      "I",
+      "have",
+      "never",
+      "eaten",
+      "sushi."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses a V2?",
+     "options": [
+      "She has gone home.",
+      "It was stolen.",
+      "She went home.",
+      "We bought a frozen pizza."
+     ],
+     "correctAnswer": "She went home."
+    },
+    {
+     "type": "gapFill",
+     "template": "Have you ever _____ (ride) a camel?",
+     "correctAnswers": [
+      "ridden"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "have + V3",
+       "right": "the perfect"
+      },
+      {
+       "left": "be + V3",
+       "right": "the passive"
+      },
+      {
+       "left": "V3 + noun",
+       "right": "an adjective"
+      },
+      {
+       "left": "V2 alone",
+       "right": "the past simple"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Shaken, not stirred. Shaken and stirred are...",
+     "options": [
+      "V2s",
+      "roots",
+      "-ing forms",
+      "V3s"
+     ],
+     "correctAnswer": "V3s"
+    }
+   ]
+  },
+  {
+   "title": "Overview: two tenses, five verb forms",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: two tenses, five verb forms",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Language is the dress of thought. (Samuel Johnson, 1779)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "English has only two tenses that change the verb: present and past. Everything else, the future, the continuous, the perfect, the passive, is built with auxiliaries. Be has eight forms, most verbs four or five. English is a language of syntax more than inflection: the verb chain works like a nested function, each auxiliary telling the next verb its form.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that carries the tense.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the tense carrier.",
+       "correct": false
+      },
+      {
+       "text": "might",
+       "feedback": "The first verb: it carries the tense and tells have its form.",
+       "correct": true
+      },
+      {
+       "text": "have",
+       "feedback": "Root after the modal.",
+       "correct": false
+      },
+      {
+       "text": "been",
+       "feedback": "V3 of be, after have.",
+       "correct": false
+      },
+      {
+       "text": "sleeping.",
+       "feedback": "The main verb, -ing after be.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "might"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "Forms",
+      "How many"
+     ],
+     "rows": [
+      {
+       "header": "be",
+       "blanks": [
+        "be, am, is, are, was, were, been, being",
+        "8"
+       ]
+      },
+      {
+       "header": "go",
+       "blanks": [
+        "go, goes, went, gone, going",
+        "5"
+       ]
+      },
+      {
+       "header": "walk",
+       "blanks": [
+        "walk, walks, walked, walking",
+        "4"
+       ]
+      },
+      {
+       "header": "cut",
+       "blanks": [
+        "cut, cuts, cutting",
+        "3"
+       ]
+      }
+     ],
+     "tokens": [
+      "cut, cuts, cutting",
+      "go, goes, went, gone, going",
+      "3",
+      "walk, walks, walked, walking",
+      "4",
+      "5",
+      "be, am, is, are, was, were, been, being",
+      "8"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How many tenses change the form of the verb itself?",
+     "options": [
+      "one",
+      "three",
+      "twelve",
+      "two"
+     ],
+     "correctAnswer": "two"
+    },
+    {
+     "type": "gapFill",
+     "template": "The future uses an auxiliary: _____ + root.",
+     "correctAnswers": [
+      "will",
+      "'ll"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb has the most forms?",
+     "options": [
+      "be",
+      "have",
+      "go",
+      "do"
+     ],
+     "correctAnswer": "be"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "been",
+      "has",
+      "She",
+      "working."
+     ],
+     "correctOrder": [
+      "She",
+      "has",
+      "been",
+      "working."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In She has been working, which verb tells working to take -ing?",
+     "options": [
+      "has",
+      "been",
+      "she",
+      "working"
+     ],
+     "correctAnswer": "been"
+    },
+    {
+     "type": "gapFill",
+     "template": "be + -ing makes the _____.",
+     "correctAnswers": [
+      "continuous",
+      "progressive",
+      "continuous aspect",
+      "progressive aspect"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "be + -ing",
+       "right": "continuous"
+      },
+      {
+       "left": "have + V3",
+       "right": "perfect"
+      },
+      {
+       "left": "be + V3",
+       "right": "passive"
+      },
+      {
+       "left": "will + root",
+       "right": "future"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb in a chain agrees with the subject?",
+     "options": [
+      "the main verb",
+      "all of them",
+      "the last one",
+      "the first one"
+     ],
+     "correctAnswer": "the first one"
+    }
+   ]
+  }
+ ]
+}
