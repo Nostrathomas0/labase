@@ -1,0 +1,536 @@
+{
+ "id": "en-grammar-g4-phrasal-verbs",
+ "title": "Phrasal verbs",
+ "topic": "Phrasal verbs",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Keep calm and carry on. (British poster, 1939)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A phrasal verb is a verb plus a small word, a particle, that together make a new meaning. You often can't guess the meaning from the parts. They're everywhere in speech: natives pick them over the one-word verb a textbook would use.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the phrasal verbs: small words pretending to be one big one.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not a phrasal verb.",
+       "correct": false
+      },
+      {
+       "text": "gave up",
+       "feedback": "give up = stop. Neither give nor up means stop by itself.",
+       "correct": true
+      },
+      {
+       "text": "coffee,",
+       "feedback": "A noun. Gone now.",
+       "correct": false
+      },
+      {
+       "text": "ran out of",
+       "feedback": "Three parts: run + out + of = have none left.",
+       "correct": true
+      },
+      {
+       "text": "patience,",
+       "feedback": "A noun. Also gone.",
+       "correct": false
+      },
+      {
+       "text": "and then",
+       "feedback": "Not a phrasal verb.",
+       "correct": false
+      },
+      {
+       "text": "made up with",
+       "feedback": "make up with = be friends again.",
+       "correct": true
+      },
+      {
+       "text": "my barista.",
+       "feedback": "The lucky person.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "gave up",
+      "made up with",
+      "ran out of"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can you look after my plants? means...",
+     "options": [
+      "search for my plants",
+      "take care of my plants",
+      "admire my plants",
+      "look behind my plants"
+     ],
+     "correctAnswer": "take care of my plants"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which is the everyday way to say discover?",
+     "options": [
+      "find up",
+      "find over",
+      "find in",
+      "find out"
+     ],
+     "correctAnswer": "find out"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She gave up. Up is a...",
+     "options": [
+      "particle.",
+      "preposition."
+     ],
+     "correctAnswer": "particle."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We've run ___ of milk again.",
+     "options": [
+      "out",
+      "off",
+      "away",
+      "down"
+     ],
+     "correctAnswer": "out"
+    }
+   ]
+  },
+  {
+   "title": "Separable",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Separable",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Have you tried turning it off and on again? (Roy, The IT Crowd, 2006)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Many phrasal verbs can split around their object: the object goes in the middle or after the particle. If the object is a pronoun, it must go in the middle. The test is movement: a particle can move, a preposition can't.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that pass the pronoun test.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Turn it down.",
+       "feedback": "The pronoun goes in the middle.",
+       "correct": true
+      },
+      {
+       "text": "Turn down it.",
+       "feedback": "A pronoun can't go after the particle: turn it down.",
+       "correct": false
+      },
+      {
+       "text": "Pick the kids up at five.",
+       "feedback": "A noun can go in the middle.",
+       "correct": true
+      },
+      {
+       "text": "Pick up the kids at five.",
+       "feedback": "Or after the particle.",
+       "correct": true
+      },
+      {
+       "text": "Take off them.",
+       "feedback": "take them off.",
+       "correct": false
+      },
+      {
+       "text": "Put your shoes on.",
+       "feedback": "A noun in the middle.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "Pick the kids up at five.",
+      "Pick up the kids at five.",
+      "Put your shoes on.",
+      "Turn it down."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My phone is dead. Can you ___?",
+     "options": [
+      "plug in it",
+      "plug it into",
+      "plug it in",
+      "in plug it"
+     ],
+     "correctAnswer": "plug it in"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is wrong?",
+     "options": [
+      "Throw it away.",
+      "Throw away it.",
+      "Throw the pizza box away.",
+      "Throw away the pizza box."
+     ],
+     "correctAnswer": "Throw away it."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can turn the TV off also be turn off the TV?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "correctAnswer": "Yes"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wrote the address down. > I wrote ___.",
+     "options": [
+      "down it",
+      "it",
+      "down",
+      "it down"
+     ],
+     "correctAnswer": "it down"
+    }
+   ]
+  },
+  {
+   "title": "Inseparable",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Inseparable",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "All your base are belong to us. (Zero Wing, video game, 1991)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some phrasal verbs never split. The object always comes after the particle, even a pronoun. No rule tells you which kind a verb is, so learn each one with an object.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the small words glued to their verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "ran",
+       "feedback": "The verb. Choose the small word glued to it.",
+       "correct": false
+      },
+      {
+       "text": "into",
+       "feedback": "run into = meet by chance. The object comes after: ran into my ex.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "ex",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "A preposition of place.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "gym,",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "made",
+       "feedback": "The verb of make out. Choose the small word glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "out",
+       "feedback": "make out = kiss, a lot. A phrasal verb, but with no object, so there's nothing to glue.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "A preposition of place. Steamy, but not glued.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "sauna,",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "The verb. Choose the small word glued to it.",
+       "correct": false
+      },
+      {
+       "text": "over",
+       "feedback": "get over = recover. Even a pronoun goes after: got over it.",
+       "correct": true
+      },
+      {
+       "text": "it",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      },
+      {
+       "text": "by",
+       "feedback": "A preposition of time.",
+       "correct": false
+      },
+      {
+       "text": "lunch.",
+       "feedback": "Not glued to a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "into",
+      "over"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Who's going to ___ while I'm away?",
+     "options": [
+      "look the cat after",
+      "look after the cat",
+      "look it after",
+      "look after for the cat"
+     ],
+     "correctAnswer": "look after the cat"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I came across two pink lines this morning. Can you say I came two pink lines across?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "She takes her dad after.",
+      "She takes him after.",
+      "She takes after her dad.",
+      "She takes after him dad."
+     ],
+     "correctAnswer": "She takes after her dad."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It took me weeks to get ___ that cold.",
+     "options": [
+      "off",
+      "out",
+      "up",
+      "over"
+     ],
+     "correctAnswer": "over"
+    }
+   ]
+  },
+  {
+   "title": "Three-part",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Three-part",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "What did you bring that book I didn't want to be read to out of up for? (old schoolroom joke)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some phrasal verbs take two small words: a particle and a preposition. These never split, and the object always comes at the very end.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the three-part phrasal verbs, all three parts at once.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "Not a phrasal verb.",
+       "correct": false
+      },
+      {
+       "text": "came up with",
+       "feedback": "come up with = invent.",
+       "correct": true
+      },
+      {
+       "text": "a plan",
+       "feedback": "The object. It comes at the very end.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "A linker.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not a phrasal verb.",
+       "correct": false
+      },
+      {
+       "text": "ran out of",
+       "feedback": "run out of = have none left.",
+       "correct": true
+      },
+      {
+       "text": "ideas.",
+       "feedback": "The object.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "came up with",
+      "ran out of"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm looking forward ___ the weekend.",
+     "options": [
+      "to",
+      "for",
+      "at",
+      "on"
+     ],
+     "correctAnswer": "to"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She gets ___ her coworkers.",
+     "options": [
+      "on",
+      "along",
+      "on with",
+      "with on"
+     ],
+     "correctAnswer": "on with"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can a three-part phrasal verb split? I put up with it > I put it up with.",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which three-part verb means tolerate?",
+     "options": [
+      "come up with",
+      "get on with",
+      "run out of",
+      "put up with"
+     ],
+     "correctAnswer": "put up with"
+    }
+   ]
+  }
+ ]
+}

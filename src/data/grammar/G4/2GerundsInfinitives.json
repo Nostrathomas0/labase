@@ -1,0 +1,508 @@
+{
+ "id": "en-grammar-g4-gerunds-infinitives",
+ "title": "Gerunds & infinitives",
+ "topic": "Gerunds & infinitives",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To be, or not to be, that is the question. (Shakespeare, Hamlet, c. 1600)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When one verb follows another, the second one has to choose a form: -ing or to + root. Some verbs take one, some take the other, and some take both. The -ing form used as a noun is called a gerund. The to form is the infinitive. Neither carries tense; the first verb does that.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that had to pick a form because another verb went first.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "cat",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "refuses",
+       "feedback": "A first verb. It carries the tense and decides: to.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "The marker, not the verb. Choose wear.",
+       "correct": false
+      },
+      {
+       "text": "wear",
+       "feedback": "to + root, because refuse said so.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "hat",
+       "feedback": "A noun. Also the victim.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "enjoys",
+       "feedback": "A first verb. It decides: -ing.",
+       "correct": false
+      },
+      {
+       "text": "eating",
+       "feedback": "-ing, because enjoy said so.",
+       "correct": true
+      },
+      {
+       "text": "it.",
+       "feedback": "Not a second verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "eating",
+      "wear"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Do you mind ___ the window?",
+     "options": [
+      "to open",
+      "open",
+      "opening",
+      "opened"
+     ],
+     "correctAnswer": "opening"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She wanted to dance. Which part carries the tense?",
+     "options": [
+      "to dance",
+      "dance",
+      "She",
+      "wanted"
+     ],
+     "correctAnswer": "wanted"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Napping is my cardio. Napping is...",
+     "options": [
+      "a gerund.",
+      "an infinitive."
+     ],
+     "correctAnswer": "a gerund."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We decided ___ a goat.",
+     "options": [
+      "to adopt",
+      "adopting",
+      "adopt",
+      "adopted"
+     ],
+     "correctAnswer": "to adopt"
+    }
+   ]
+  },
+  {
+   "title": "Gerund as subject",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Gerund as subject",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To err is human, to forgive divine. (Alexander Pope, An Essay on Criticism, 1711)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "To make an action the subject of a sentence, use the gerund. It behaves like any noun: it can take the, adjectives and an object. The infinitive can do the job too, but it sounds formal or old-fashioned.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the gerund sitting in the subject's chair.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Arguing",
+       "feedback": "The subject. A verb wearing a noun's clothes.",
+       "correct": true
+      },
+      {
+       "text": "with",
+       "feedback": "Not the gerund in the subject's chair.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the gerund in the subject's chair.",
+       "correct": false
+      },
+      {
+       "text": "toddler",
+       "feedback": "A noun. The winner.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "like",
+       "feedback": "Not the gerund in the subject's chair.",
+       "correct": false
+      },
+      {
+       "text": "wrestling",
+       "feedback": "A gerund too, but it sits after like, not in the subject's chair.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the gerund in the subject's chair.",
+       "correct": false
+      },
+      {
+       "text": "greased",
+       "feedback": "A V3 doing an adjective's job.",
+       "correct": false
+      },
+      {
+       "text": "octopus.",
+       "feedback": "Not the gerund in the subject's chair.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Arguing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ is the hardest part of moving.",
+     "options": [
+      "Pack",
+      "To packing",
+      "Packed",
+      "Packing"
+     ],
+     "correctAnswer": "Packing"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence sounds formal, or a little old-fashioned?",
+     "options": [
+      "Forgiving is hard.",
+      "To forgive is divine.",
+      "Forgiving people takes time.",
+      "Is forgiving hard?"
+     ],
+     "correctAnswer": "To forgive is divine."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Loud chewing drives me crazy. Can a gerund take an adjective?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "correctAnswer": "Yes"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one does NOT have a gerund as its subject?",
+     "options": [
+      "Cooking relaxes me.",
+      "Cooking for twelve people is chaos.",
+      "My brother is cooking.",
+      "Cooking with garlic keeps vampires away."
+     ],
+     "correctAnswer": "My brother is cooking."
+    }
+   ]
+  },
+  {
+   "title": "Verb + -ing & Verb + to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Verb + -ing & Verb + to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Just keep swimming. (Dory, Finding Nemo, 2003)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Verbs about enjoying, avoiding and finishing usually take -ing. A rough guide: -ing looks at an action that's already real or happening.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Verbs about wanting, planning and deciding usually take to. The rough guide again: to points forward, at an action that hasn't happened yet.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that follow another verb.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "suggested",
+       "feedback": "The first verb. It decides: -ing.",
+       "correct": false
+      },
+      {
+       "text": "ordering",
+       "feedback": "-ing, because suggest looks at the idea now.",
+       "correct": true
+      },
+      {
+       "text": "pizza,",
+       "feedback": "A noun. The point of the argument.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "Not a second verb.",
+       "correct": false
+      },
+      {
+       "text": "refused",
+       "feedback": "The first verb. It decides: to.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "The marker. Choose the verb after it.",
+       "correct": false
+      },
+      {
+       "text": "share.",
+       "feedback": "to + root, because refuse points forward.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "ordering",
+      "share."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The robot vacuum keeps ___ into the same wall.",
+     "options": [
+      "bumping",
+      "to bump",
+      "bump",
+      "bumped"
+     ],
+     "correctAnswer": "bumping"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He agreed ___ the drums in the garage.",
+     "options": [
+      "playing",
+      "play",
+      "to play",
+      "played"
+     ],
+     "correctAnswer": "to play"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We should consider ___ a bigger boat.",
+     "options": [
+      "to buy",
+      "buying"
+     ],
+     "correctAnswer": "buying"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb takes to?",
+     "options": [
+      "enjoy",
+      "avoid",
+      "finish",
+      "promise"
+     ],
+     "correctAnswer": "promise"
+    }
+   ]
+  },
+  {
+   "title": "Verb + object + to",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Verb + object + to",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Let my people go. (Exodus 5:1, King James Bible)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When you want, ask or tell someone else to act, the person goes between the two verbs. After want, a that-clause can't do this job. Make and let step further and drop the to.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the correct sentences.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I want you to stay.",
+       "feedback": "want + person + to.",
+       "correct": true
+      },
+      {
+       "text": "I want that you stay.",
+       "feedback": "Not after want: I want you to stay.",
+       "correct": false
+      },
+      {
+       "text": "My boss told me to relax.",
+       "feedback": "tell + person + to.",
+       "correct": true
+      },
+      {
+       "text": "She let me to drive.",
+       "feedback": "let drops the to: let me drive.",
+       "correct": false
+      },
+      {
+       "text": "They made us wait an hour.",
+       "feedback": "make drops the to.",
+       "correct": true
+      },
+      {
+       "text": "He asked to me to sing.",
+       "feedback": "No to before the person: asked me to sing.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I want you to stay.",
+      "My boss told me to relax.",
+      "They made us wait an hour."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My parents want ___ a doctor.",
+     "options": [
+      "that I become",
+      "me to become",
+      "me become",
+      "me becoming"
+     ],
+     "correctAnswer": "me to become"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The teacher let us ___ early.",
+     "options": [
+      "leave",
+      "to leave",
+      "leaving",
+      "left"
+     ],
+     "correctAnswer": "leave"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She made him ___ the song again.",
+     "options": [
+      "to sing",
+      "sing"
+     ],
+     "correctAnswer": "sing"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "I asked to her to stop humming.",
+      "I asked her stop humming.",
+      "I asked her for stop humming.",
+      "I asked her to stop humming."
+     ],
+     "correctAnswer": "I asked her to stop humming."
+    }
+   ]
+  }
+ ]
+}

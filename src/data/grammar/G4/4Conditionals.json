@@ -1,0 +1,483 @@
+{
+ "id": "en-grammar-g4-conditionals",
+ "title": "Conditionals",
+ "topic": "Conditionals",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If you can keep your head when all about you / Are losing theirs... (Rudyard Kipling, If—, 1910)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A conditional is a complex sentence: a dependent clause with if sets a condition, and the independent clause gives the result. Together they make cause and effect: the result depends on whether the condition is met. The clauses can come in either order. Lead with the condition and put a comma before the result, or start with the result and add the if-clause with no comma. Each kind of conditional uses its own pair of verb forms.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the condition. The other half is what happens to the cactus.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If you water a cactus every day,",
+       "feedback": "The condition: the dependent clause with if.",
+       "correct": true
+      },
+      {
+       "text": "it dies of kindness.",
+       "feedback": "The result. Sad, but true.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "If you water a cactus every day,"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one follows the comma rule?",
+     "options": [
+      "If, it snows we stay inside.",
+      "If it snows we, stay inside.",
+      "We stay inside if it snows.",
+      "We stay, inside if it snows."
+     ],
+     "correctAnswer": "We stay inside if it snows."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You'll get wet if you forget your umbrella. Which part is the condition?",
+     "options": [
+      "You'll get wet",
+      "if you forget your umbrella",
+      "your umbrella",
+      "wet"
+     ],
+     "correctAnswer": "if you forget your umbrella"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I'm hungry, I get grumpy. > I get grumpy if I'm hungry. Same meaning?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "correctAnswer": "Yes"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which word starts a condition?",
+     "options": [
+      "because",
+      "so",
+      "if",
+      "but"
+     ],
+     "correctAnswer": "if"
+    }
+   ]
+  },
+  {
+   "title": "Zero conditional: always true",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Zero conditional: always true",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If we teach today's students as we taught yesterday's, we rob them of tomorrow. (attributed to John Dewey, educator)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When the result always follows, both halves stay in the present simple. These are rules, facts and habits. You can swap if for when and nothing changes.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that are true every single time.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If you heat butter, it melts.",
+       "feedback": "A fact: present + present.",
+       "correct": true
+      },
+      {
+       "text": "If you mix red and blue, you get purple.",
+       "feedback": "A fact.",
+       "correct": true
+      },
+      {
+       "text": "If it rains tomorrow, we'll cancel.",
+       "feedback": "One future event, with will. That's the next page.",
+       "correct": false
+      },
+      {
+       "text": "If my cat hears a can opener, she appears.",
+       "feedback": "A habit. Every time.",
+       "correct": true
+      },
+      {
+       "text": "If I see Sam, I'll tell him.",
+       "feedback": "One possible event, with will.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "If my cat hears a can opener, she appears.",
+      "If you heat butter, it melts.",
+      "If you mix red and blue, you get purple."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If you ___ water to 100 degrees Celsius, it boils.",
+     "options": [
+      "will heat",
+      "heated",
+      "heating",
+      "heat"
+     ],
+     "correctAnswer": "heat"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I drink coffee after five, I don't sleep. Which word can replace if with no change?",
+     "options": [
+      "When",
+      "Unless",
+      "Because",
+      "Although"
+     ],
+     "correctAnswer": "When"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If you freeze water, it ___ ice.",
+     "options": [
+      "became",
+      "becomes"
+     ],
+     "correctAnswer": "becomes"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a zero conditional?",
+     "options": [
+      "If the baby cries, I'll get up.",
+      "If babies are tired, they cry.",
+      "If she cried, nobody heard.",
+      "The baby cries a lot."
+     ],
+     "correctAnswer": "If babies are tired, they cry."
+    }
+   ]
+  },
+  {
+   "title": "First conditional: a real possibility",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "First conditional: a real possibility",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If you build it, he will come. (Field of Dreams, film, 1989)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The condition might happen, and the result is what follows. The if-clause stays in the present; will waits in the main clause. Will in the if-clause sounds wrong to natives, for the same reason it vanishes after when: the clause already points at the future.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that's waiting for the condition to come true.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "It opens the condition.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "pizza",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "arrives",
+       "feedback": "A present form with a future meaning: no will in the if-clause.",
+       "correct": false
+      },
+      {
+       "text": "before",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "nine,",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "I will: the result, waiting for the pizza.",
+       "correct": true
+      },
+      {
+       "text": "tip",
+       "feedback": "The root after will. Choose the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "like",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      },
+      {
+       "text": "millionaire.",
+       "feedback": "Not the word that's waiting.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I'll"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If it ___ tomorrow, the picnic is off.",
+     "options": [
+      "will rain",
+      "rained",
+      "rains",
+      "raining"
+     ],
+     "correctAnswer": "rains"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If you eat that, you ___ sorry.",
+     "options": [
+      "'ll be",
+      "are",
+      "were",
+      "being"
+     ],
+     "correctAnswer": "'ll be"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I see a spider, I'll scream. Is the spider possible?",
+     "options": [
+      "No: it's imaginary.",
+      "Yes: it could really happen."
+     ],
+     "correctAnswer": "Yes: it could really happen."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a first conditional?",
+     "options": [
+      "If you text me, I come.",
+      "If you texted, I came.",
+      "If you texting me, I'll come.",
+      "If you text me, I'll come."
+     ],
+     "correctAnswer": "If you text me, I'll come."
+    }
+   ]
+  },
+  {
+   "title": "Second conditional",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Second conditional",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If wishes were horses, beggars would ride. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The second conditional imagines a situation that isn't true now, or probably won't be. The if-clause takes a past form, but the time is now or later; the main clause takes would + root. The past is distance: it pushes the idea away from reality.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs in this daydream. One of them is past, but nothing has happened.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "A past form for a present daydream: the past is distance.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "cat,",
+       "feedback": "A noun. The dream.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "would",
+       "feedback": "The result's helper.",
+       "correct": true
+      },
+      {
+       "text": "sleep",
+       "feedback": "The root after would.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "laundry",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "basket",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "all",
+       "feedback": "Not a verb.",
+       "correct": false
+      },
+      {
+       "text": "day.",
+       "feedback": "Not a verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "sleep",
+      "were",
+      "would"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is a second conditional?",
+     "options": [
+      "If I see him, I will tell him.",
+      "If you heat ice, it melts.",
+      "If I were you, I would apologize.",
+      "If it rains, we will cancel the trip."
+     ],
+     "correctAnswer": "If I were you, I would apologize."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I ___ a dragon, I'd fly to work.",
+     "options": [
+      "had",
+      "have",
+      "would have",
+      "will have"
+     ],
+     "correctAnswer": "had"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I spoke ten languages, I'd work at the UN. Do I speak ten languages?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "They ___ so many mistakes if they paid attention.",
+     "options": [
+      "won't make",
+      "don't make",
+      "wouldn't make",
+      "didn't make"
+     ],
+     "correctAnswer": "wouldn't make"
+    }
+   ]
+  }
+ ]
+}

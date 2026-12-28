@@ -1,0 +1,679 @@
+{
+ "id": "en-grammar-g4-participles",
+ "title": "Participles",
+ "topic": "Participles",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I once was lost, but now am found. (John Newton, Amazing Grace, 1779)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Every verb has two participles: the -ing form and the V3. They don’t have time nor subject; they borrow from the phrase they’re in. After an auxiliary, they make verb functions; in front of a noun, they act as adjectives; at the start of a sentence they shrink a whole clause.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the four participles at the scene of the crime.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not a participle.",
+       "correct": false
+      },
+      {
+       "text": "stolen",
+       "feedback": "A V3 in front of a noun, doing an adjective's job.",
+       "correct": true
+      },
+      {
+       "text": "cookies",
+       "feedback": "The victims. A noun.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "The helper. It has the tense; found doesn't.",
+       "correct": false
+      },
+      {
+       "text": "found",
+       "feedback": "A V3 after were: it builds the verb.",
+       "correct": true
+      },
+      {
+       "text": "under",
+       "feedback": "Not a participle.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not a participle.",
+       "correct": false
+      },
+      {
+       "text": "sleeping",
+       "feedback": "An -ing in front of a noun: another adjective job.",
+       "correct": true
+      },
+      {
+       "text": "dog",
+       "feedback": "The suspect. A noun.",
+       "correct": false
+      },
+      {
+       "text": "wearing",
+       "feedback": "An -ing shrinking a clause: a dog (that was) wearing...",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not a participle.",
+       "correct": false
+      },
+      {
+       "text": "guilty",
+       "feedback": "An adjective, but born that way. Not a participle.",
+       "correct": false
+      },
+      {
+       "text": "face.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "found",
+      "sleeping",
+      "stolen",
+      "wearing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "On a spinning wheel, what's the function of spinning?",
+     "options": [
+      "It describes the wheel: a spinning WHEEL is turning.",
+      "It names the machine: a SPINning wheel makes yarn.",
+      "Both: the stress decides. WHEEL, it's turning; SPIN, it makes yarn.",
+      "It builds the continuous."
+     ],
+     "correctAnswer": "Both: the stress decides. WHEEL, it's turning; SPIN, it makes yarn."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Does a participle carry its own time?",
+     "options": [
+      "Yes: -ing is present, V3 is past.",
+      "No: it borrows the time."
+     ],
+     "correctAnswer": "No: it borrows the time."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses an -ing participle to build a verb?",
+     "options": [
+      "The baby is screaming.",
+      "Screaming babies ruin flights.",
+      "Screaming, the baby woke the whole plane.",
+      "The baby has a scream like a fire alarm."
+     ],
+     "correctAnswer": "The baby is screaming."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which is the V3 of write?",
+     "options": [
+      "wrote",
+      "writing",
+      "writed",
+      "written"
+     ],
+     "correctAnswer": "written"
+    }
+   ]
+  },
+  {
+   "title": "Participle clauses",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Participle clauses",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Having the Stitch character, the villain that becomes a hero, coming from outer space, it took a very difficult and complex story and put it into a simpler, kinder time. (Tia Carrere, 2003)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A relative clause can drop its pronoun and its be and keep just the participle. The -ing version describes what the noun is doing; the V3 version describes what was done to it. Newspapers do this all the time to save space.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "A participle can replace a whole clause when both clauses share a subject. The -ing precipitates the main clause. The earlier V3 action describes something done to the subject. To emphasize completion on the earlier of two actions, use having + V3, and simple main clause.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the participles that each replace a whole clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Tired",
+       "feedback": "Because she was tired: she and was are gone.",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "waiting,",
+       "feedback": "An -ing after of. It doesn't replace a clause here.",
+       "correct": false
+      },
+      {
+       "text": "Nora",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "left",
+       "feedback": "The finite verb: it carries the tense.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "party,",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "humming",
+       "feedback": "While she was humming.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "song",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "about",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "guy",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "dancing",
+       "feedback": "The guy (who was) dancing.",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a participle replacing a clause.",
+       "correct": false
+      },
+      {
+       "text": "table.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Tired",
+      "dancing",
+      "humming"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Shrink it: Because she was tired of waiting, she ordered without us.",
+     "options": [
+      "Tired of wait, she ordered without us.",
+      "She tired of waiting, ordered without us.",
+      "Tired of waiting, she ordered without us.",
+      "Was tired of waiting, she ordered without us."
+     ],
+     "correctAnswer": "Tired of waiting, she ordered without us."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one shows the first action was finished before the second?",
+     "options": [
+      "Having packed the car, we left.",
+      "Packing the car, we sang.",
+      "Packed the car, we left.",
+      "Having pack the car, we left."
+     ],
+     "correctAnswer": "Having packed the car, we left."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The phone ___ in the taxi was never seen again.",
+     "options": [
+      "leaving",
+      "was left",
+      "that left",
+      "left"
+     ],
+     "correctAnswer": "left"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The man sitting next to me snored the whole flight. Who was sitting?",
+     "options": [
+      "me",
+      "the man"
+     ],
+     "correctAnswer": "the man"
+    }
+   ]
+  },
+  {
+   "title": "Dangling participles",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Dangling participles",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "One morning I shot an elephant in my pajamas. How he got in my pajamas, I don't know. (Groucho Marx, Animal Crackers, 1930)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A participle clause borrows the subject of the main clause, so the two have to match. If they don't, the participle dangles and grabs the wrong subject. Fix it by giving the main clause the right one. Natives make this mistake too; the dangling version usually just sounds funny.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that just got blamed for crossing the street.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Crossing",
+       "feedback": "The participle. It needs a subject, and it grabs the bus.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the one getting blamed.",
+       "correct": false
+      },
+      {
+       "text": "street,",
+       "feedback": "Not the one getting blamed.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the one getting blamed.",
+       "correct": false
+      },
+      {
+       "text": "bus",
+       "feedback": "Yes. The participle grabs the main subject, so grammatically the bus was crossing the street. Poor bus.",
+       "correct": true
+      },
+      {
+       "text": "almost",
+       "feedback": "Not the one getting blamed.",
+       "correct": false
+      },
+      {
+       "text": "hit",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the one getting blamed.",
+       "correct": false
+      },
+      {
+       "text": "grandmother.",
+       "feedback": "She was the one crossing, but she isn't the subject. That's the dangle.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "bus"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence doesn't dangle?",
+     "options": [
+      "Running for the train, my sandwich fell.",
+      "Running for the train, the doors closed.",
+      "Running for the train, my coffee spilled everywhere.",
+      "Running for the train, I dropped my sandwich."
+     ],
+     "correctAnswer": "Running for the train, I dropped my sandwich."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The dog is the one covered in chocolate. Fix it: Covered in chocolate, my mom found the dog.",
+     "options": [
+      "My mom found the dog covered in chocolate.",
+      "My mom, covered in chocolate, found the dog.",
+      "Covered in chocolate, my mom happily found the dog.",
+      "Covered in chocolate, found my mom the dog."
+     ],
+     "correctAnswer": "My mom found the dog covered in chocolate."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Having finished my homework, the TV looked very inviting. Does it dangle?",
+     "options": [
+      "Yes: the TV didn't do any homework.",
+      "No: it's fine."
+     ],
+     "correctAnswer": "Yes: the TV didn't do any homework."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is funny for the wrong reason?",
+     "options": [
+      "A strange painting was hanging on the wall.",
+      "I noticed a strange painting hanging on the wall.",
+      "Hanging on the wall, I noticed a strange painting.",
+      "Hanging on the wall, a strange painting caught my eye."
+     ],
+     "correctAnswer": "Hanging on the wall, I noticed a strange painting."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: old -ed adjectives",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: old -ed adjectives",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Dearly beloved, we are gathered together here in the sight of God... (Book of Common Prayer, 1662)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A handful of -ed adjectives keep an old pronunciation with an extra syllable, -id. The same spelling used as a verb drops the syllable. Some of these adjectives don't have a verb any more.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the -ed words that get the extra syllable, -id.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "a learned professor",
+       "feedback": "LEARN-id: an adjective.",
+       "correct": true
+      },
+      {
+       "text": "She learned to juggle.",
+       "feedback": "A verb: one syllable.",
+       "correct": false
+      },
+      {
+       "text": "my beloved cactus",
+       "feedback": "be-LOV-id.",
+       "correct": true
+      },
+      {
+       "text": "a crooked smile",
+       "feedback": "CROOK-id.",
+       "correct": true
+      },
+      {
+       "text": "He crooked his finger at me.",
+       "feedback": "A verb: one syllable.",
+       "correct": false
+      },
+      {
+       "text": "my aged grandfather",
+       "feedback": "AGE-id: old.",
+       "correct": true
+      },
+      {
+       "text": "an aged cheddar",
+       "feedback": "One syllable here: the cheese was aged, like a verb.",
+       "correct": false
+      },
+      {
+       "text": "a three-legged race",
+       "feedback": "LEG-id, usually. Some say one syllable; both are fine.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "a crooked smile",
+      "a learned professor",
+      "a three-legged race",
+      "my aged grandfather",
+      "my beloved cactus"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which blessed has two syllables?",
+     "options": [
+      "The priest blessed the bread.",
+      "I feel so blessed.",
+      "The bread was blessed.",
+      "Blessed are the meek."
+     ],
+     "correctAnswer": "Blessed are the meek."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Naked has no verb today. How many syllables does it have?",
+     "options": [
+      "two",
+      "one"
+     ],
+     "correctAnswer": "two"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A learned professor is one who...",
+     "options": [
+      "has just learned something.",
+      "knows a lot.",
+      "is still learning.",
+      "teaches learning."
+     ],
+     "correctAnswer": "knows a lot."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is said with one syllable?",
+     "options": [
+      "dogged determination",
+      "a rugged coastline",
+      "She dogged him for weeks.",
+      "a ragged shirt"
+     ],
+     "correctAnswer": "She dogged him for weeks."
+    }
+   ]
+  },
+  {
+   "title": "Overview: finite vs non-finite",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Overview: finite vs non-finite",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The horse raced past the barn fell. (Thomas Bever, linguist, 1970)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A finite verb carries tense and agrees with a subject. It operates forward through non-finite forms like the -ing participle and the V3. Every verb chain has exactly one finite verb, the first. Everything after it is non-finite. A participle clause is what you get when a clause drops its finite verb and keeps the rest.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where a clause dropped its finite verb.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Bored out of his mind, Kevin alphabetized the spice rack.",
+       "feedback": "Because he was bored: was and he are gone.",
+       "correct": true
+      },
+      {
+       "text": "Kevin was bored, so he alphabetized the spice rack.",
+       "feedback": "Two full clauses. Nothing shrank.",
+       "correct": false
+      },
+      {
+       "text": "The guy dancing on the table is my boss.",
+       "feedback": "The guy (who is) dancing.",
+       "correct": true
+      },
+      {
+       "text": "Having eaten the whole pizza, Nora regretted nothing.",
+       "feedback": "having + V3: she ate it first.",
+       "correct": true
+      },
+      {
+       "text": "Nora ate the whole pizza and regretted nothing.",
+       "feedback": "Two full verbs. Nothing shrank.",
+       "correct": false
+      },
+      {
+       "text": "A sandwich left in the fridge since June is now a science project.",
+       "feedback": "A sandwich (that was) left: done to it.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "A sandwich left in the fridge since June is now a science project.",
+      "Bored out of his mind, Kevin alphabetized the spice rack.",
+      "Having eaten the whole pizza, Nora regretted nothing.",
+      "The guy dancing on the table is my boss."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She might have been working. Which verb is finite?",
+     "options": [
+      "have",
+      "might",
+      "been",
+      "working"
+     ],
+     "correctAnswer": "might"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The horse raced past the barn fell. Which verb is finite?",
+     "options": [
+      "fell",
+      "raced"
+     ],
+     "correctAnswer": "fell"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one has no finite verb?",
+     "options": [
+      "She was exhausted.",
+      "They play on Sundays.",
+      "He'd been running.",
+      "Exhausted after the match."
+     ],
+     "correctAnswer": "Exhausted after the match."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Having finished the report, Ana went home. Which verb carries the tense?",
+     "options": [
+      "Having",
+      "finished",
+      "went",
+      "None: participle clauses have no tense."
+     ],
+     "correctAnswer": "went"
+    }
+   ]
+  }
+ ]
+}
