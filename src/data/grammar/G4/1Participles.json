@@ -672,6 +672,58 @@
       "None: participle clauses have no tense."
      ],
      "correctAnswer": "went"
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "She ___ been promoted twice.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "The kids ___ playing outside.",
+       "blanks": [
+        "be"
+       ]
+      },
+      {
+       "header": "We ___ invited to the wedding.",
+       "blanks": [
+        "be"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "I ___ never seen snow.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "The window ___ broken when we got home.",
+       "blanks": [
+        "be"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "___ you finished yet?",
+       "blanks": [
+        "have"
+       ],
+       "subject": "you"
+      }
+     ],
+     "tokens": [
+      "be",
+      "have"
+     ]
     }
    ]
   }

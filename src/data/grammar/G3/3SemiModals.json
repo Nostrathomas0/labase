@@ -1406,14 +1406,14 @@
     },
     {
      "type": "multipleChoice",
-     "question": "\"You said you'd call by ten. When you ignored my call at 10:15, I thought you'd gone to bed, so I canceled the transfer.\" \"Oh, I was going to, but I had to take my kid to the doctor.\" Which sentence means the same as the reply?",
+     "question": "Complete the dialogue. \"You were supposed to be at the store at 8:30 this morning.\" \"I know, I was ___ to call, but I had to take my kid to the doctor.\"",
      "options": [
-      "Sorry, I was about to, but I had to take my kid to the doctor.",
-      "Sorry, I was due to, but I had to take my kid to the doctor.",
-      "Sorry, I was supposed to call you, but I had to take my kid to the doctor.",
-      "Sorry, I used to, but I had to take my kid to the doctor."
+      "used",
+      "about",
+      "ought",
+      "doing"
      ],
-     "correctAnswer": "Sorry, I was supposed to call you, but I had to take my kid to the doctor."
+     "correctAnswer": "about"
     },
     {
      "type": "gapFill",

@@ -215,12 +215,21 @@ const handleDragEnd = (event) => {
   // Conjugating mode: each row is a sentence with one gap (___). The student
   // drags a chunk (be going to, will, have to...) and the gap shows the form
   // that agrees with the subject before it. Answers are checked by chunk.
-  const labelFor = (row, value) => (value ? conjugateChunk(value, {
-    subject: row.subject || subjectBeforeGap(row.header),
-    tense: row.tense,
-    contract: row.contract !== false,
-    plural: row.plural,
-  }) : '');
+  // The tile can be a whole chunk (be going to) or just the operator (be,
+  // have, do): either way the gap shows the form that agrees with the subject.
+  // A gap that opens the sentence (___ you finished?) needs row.subject and
+  // gets a capital letter.
+  const labelFor = (row, value) => {
+    if (!value) return '';
+    const atStart = row.header.trim().startsWith('___');
+    const label = conjugateChunk(value, {
+      subject: row.subject || subjectBeforeGap(row.header),
+      tense: row.tense,
+      contract: !atStart && row.contract !== false,
+      plural: row.plural,
+    });
+    return atStart ? label.charAt(0).toUpperCase() + label.slice(1) : label;
+  };
 
   // Which bank token IDs are currently placed in cells
   const placedTokenValues = new Set(Object.values(filled));

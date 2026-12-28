@@ -141,7 +141,8 @@ export function conjugate(lemma, { subject = '', tense = 'present', contract = f
   else if (head === 'have' || head === 'need') {
     const base = head === 'have' ? { s: 'has', v2: 'had' } : { s: 'needs', v2: 'needed' };
     first = past ? base.v2 : (p === '3s' ? base.s : head);
-  } else if (head === 'get') first = past ? 'got' : (p === '3s' ? 'gets' : 'get');
+  } else if (head === 'do') first = past ? 'did' : (p === '3s' ? 'does' : 'do');
+  else if (head === 'get') first = past ? 'got' : (p === '3s' ? 'gets' : 'get');
   else if (MODALS.includes(head) || head === 'shall') first = past && MODAL_PAST[head] ? MODAL_PAST[head] : head;
   else first = head; // used to, ought to, had better: no change
   // Only pronouns contract (I'm, he's, they'll); a noun keeps the full form

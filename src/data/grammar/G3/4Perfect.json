@@ -510,6 +510,3555 @@
      "correctAnswer": "lost"
     }
    ]
+  },
+  {
+   "title": "been or gone?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "been or gone?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Go has two third forms. Gone means the person is still away; been means they went and came back. Been is the experience; gone is the absence.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where the person is still away.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Mia has gone to Lisbon for a month.",
+       "feedback": "gone: she's still there.",
+       "correct": true
+      },
+      {
+       "text": "Mia has been to Lisbon twice.",
+       "feedback": "been: she went and came back.",
+       "correct": false
+      },
+      {
+       "text": "Where's Dad? He's gone to the hardware store.",
+       "feedback": "gone: not back yet.",
+       "correct": true
+      },
+      {
+       "text": "I've been to the post office already.",
+       "feedback": "been: I'm back.",
+       "correct": false
+      },
+      {
+       "text": "They've gone on vacation, so I'm feeding their cat.",
+       "feedback": "gone: still away.",
+       "correct": true
+      },
+      {
+       "text": "Have you ever been to Iceland?",
+       "feedback": "been: experience.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Mia has gone to Lisbon for a month.",
+      "They've gone on vacation, so I'm feeding their cat.",
+      "Where's Dad? He's gone to the hardware store."
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "Where's Leo? He ___ to buy milk.",
+       "blanks": [
+        "have gone"
+       ]
+      },
+      {
+       "header": "I ___ to Mexico three times.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "They ___ home already. The party's over.",
+       "blanks": [
+        "have gone"
+       ]
+      },
+      {
+       "header": "She ___ to that restaurant, so she knows the menu.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "We ___ to the beach. Ask us about the jellyfish!",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "The kids ___ to bed, so keep it down.",
+       "blanks": [
+        "have gone"
+       ]
+      }
+     ],
+     "tokens": [
+      "have been",
+      "have gone"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Where's your sister? B: She ___ to the gym.",
+     "options": [
+      "'s been",
+      "'s go",
+      "'s went",
+      "'s gone"
+     ],
+     "correctAnswer": "'s gone"
+    },
+    {
+     "type": "gapFill",
+     "template": "Have you ever _____ to a music festival?",
+     "correctAnswers": [
+      "been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I've been to Morocco. What does it tell you?",
+     "options": [
+      "I went and came back.",
+      "I'm in Morocco now.",
+      "I'm going to Morocco.",
+      "I live in Morocco."
+     ],
+     "correctAnswer": "I went and came back."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "been",
+      "you",
+      "Have",
+      "Iceland?",
+      "ever",
+      "to"
+     ],
+     "correctOrder": [
+      "Have",
+      "you",
+      "ever",
+      "been",
+      "to",
+      "Iceland?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Sorry I'm late. I ___ to the bank.",
+     "options": [
+      "'ve gone",
+      "'ve been",
+      "'m been",
+      "was gone"
+     ],
+     "correctAnswer": "'ve been"
+    },
+    {
+     "type": "gapFill",
+     "template": "She's not here; she's _____ to Berlin for work.",
+     "correctAnswers": [
+      "gone"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "for and since",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "for and since",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The perfect measures how long something has lasted up to now. For gives the length; since gives the starting point. Both describe the same stretch of time.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the starting point.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We've",
+       "feedback": "Not the starting point.",
+       "correct": false
+      },
+      {
+       "text": "been dating",
+       "feedback": "Not the starting point.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "The word that brings in the length.",
+       "correct": false
+      },
+      {
+       "text": "six months,",
+       "feedback": "A length: it goes with for.",
+       "correct": false
+      },
+      {
+       "text": "since",
+       "feedback": "The word that brings in the start. Choose what comes after it.",
+       "correct": false
+      },
+      {
+       "text": "that disastrous karaoke night.",
+       "feedback": "The starting point: since + a moment.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "that disastrous karaoke night."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I've had this phone ___ 2021.",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "ago"
+     ],
+     "correctAnswer": "since"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Time",
+      "for or since"
+     ],
+     "rows": [
+      {
+       "header": "three weeks",
+       "blanks": [
+        "for"
+       ]
+      },
+      {
+       "header": "Monday",
+       "blanks": [
+        "since"
+       ]
+      },
+      {
+       "header": "my birthday",
+       "blanks": [
+        "since"
+       ]
+      },
+      {
+       "header": "ages",
+       "blanks": [
+        "for"
+       ]
+      },
+      {
+       "header": "I was a kid",
+       "blanks": [
+        "since"
+       ]
+      },
+      {
+       "header": "half an hour",
+       "blanks": [
+        "for"
+       ]
+      }
+     ],
+     "tokens": [
+      "for",
+      "for",
+      "for",
+      "since",
+      "since",
+      "since"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "She's worked here _____ ten years.",
+     "correctAnswers": [
+      "for",
+      "for almost",
+      "for over",
+      "for about",
+      "for nearly",
+      "for more than"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is correct?",
+     "options": [
+      "I live here for ten years.",
+      "I'm living here since ten years.",
+      "I lived here since 2016.",
+      "I've lived here for ten years."
+     ],
+     "correctAnswer": "I've lived here for ten years."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "other",
+      "known",
+      "since",
+      "We've",
+      "each",
+      "school."
+     ],
+     "correctOrder": [
+      "We've",
+      "known",
+      "each",
+      "other",
+      "since",
+      "school."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "How _____ have you been waiting?",
+     "correctAnswers": [
+      "long"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's been ages ___ I saw you!",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "that"
+     ],
+     "correctAnswer": "since"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "for ten years",
+       "right": "the length"
+      },
+      {
+       "left": "since 2016",
+       "right": "the starting point"
+      },
+      {
+       "left": "ten years ago",
+       "right": "a finished point in the past"
+      },
+      {
+       "left": "until 2016",
+       "right": "the end point"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is still true now?",
+     "options": [
+      "I worked here for five years.",
+      "I used to work here.",
+      "I've worked here for five years.",
+      "I had worked here for five years."
+     ],
+     "correctAnswer": "I've worked here for five years."
+    }
+   ]
+  },
+  {
+   "title": "just, already, yet",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "just, already, yet",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Three small words that sit inside the perfect. Just is very recent; already is sooner than expected; yet asks or denies, and goes at the end. Just and already slide between have and the V3, where adverbs always slip in.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that's sooner than expected.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "kids",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "The helper. already slides in after it.",
+       "correct": false
+      },
+      {
+       "text": "already",
+       "feedback": "Sooner than expected. Much sooner.",
+       "correct": true
+      },
+      {
+       "text": "eaten",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "all",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "cookies,",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "guests",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "haven't",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "arrived",
+       "feedback": "Not the sooner-than-expected word.",
+       "correct": false
+      },
+      {
+       "text": "yet.",
+       "feedback": "Yet: up to now, in a negative. It goes at the end.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "already"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Have you replied to the landlord ___?",
+     "options": [
+      "just",
+      "still",
+      "since",
+      "yet"
+     ],
+     "correctAnswer": "yet"
+    },
+    {
+     "type": "gapFill",
+     "template": "I've _____ cleaned the floor, so watch your step!",
+     "correctAnswers": [
+      "just",
+      "only just"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Word"
+     ],
+     "rows": [
+      {
+       "header": "I haven't decided ___.",
+       "blanks": [
+        "yet"
+       ]
+      },
+      {
+       "header": "She's ___ left; you missed her by a minute.",
+       "blanks": [
+        "just"
+       ]
+      },
+      {
+       "header": "We've ___ seen this episode. Twice.",
+       "blanks": [
+        "already"
+       ]
+      },
+      {
+       "header": "Has the package arrived ___?",
+       "blanks": [
+        "yet"
+       ]
+      },
+      {
+       "header": "He's ___ woken up. Give him a minute.",
+       "blanks": [
+        "just"
+       ]
+      }
+     ],
+     "tokens": [
+      "yet",
+      "just",
+      "already",
+      "just",
+      "yet"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where does just go?",
+     "options": [
+      "I just've finished.",
+      "I've just finished.",
+      "I've finished just.",
+      "Just I've finished."
+     ],
+     "correctAnswer": "I've just finished."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "yet?",
+      "Have",
+      "the",
+      "you",
+      "news",
+      "heard"
+     ],
+     "correctOrder": [
+      "Have",
+      "you",
+      "heard",
+      "the",
+      "news",
+      "yet?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "We've already booked the hotel. What does already add?",
+     "options": [
+      "It's very recent.",
+      "It hasn't happened.",
+      "It's a question.",
+      "It happened sooner than expected."
+     ],
+     "correctAnswer": "It happened sooner than expected."
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't tell me the ending! I haven't finished the book _____.",
+     "correctAnswers": [
+      "yet"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "just",
+       "right": "a moment ago"
+      },
+      {
+       "left": "already",
+       "right": "sooner than expected"
+      },
+      {
+       "left": "yet",
+       "right": "up to now, in questions and negatives"
+      },
+      {
+       "left": "still",
+       "right": "taking longer than expected"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's just left. Can you catch her?",
+     "options": [
+      "Maybe, if you run.",
+      "No, she left hours ago.",
+      "She hasn't left.",
+      "She's leaving tomorrow."
+     ],
+     "correctAnswer": "Maybe, if you run."
+    }
+   ]
+  },
+  {
+   "title": "It's the first time I've...",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "It's the first time I've...",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "After it's the first, second or best, English counts experience, so it uses the present perfect. Move it to the past, and the perfect follows.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It's the first time I've tried oysters.",
+       "feedback": "It's the first time + present perfect.",
+       "correct": true
+      },
+      {
+       "text": "It's the first time I try oysters.",
+       "feedback": "It's the first time I've tried.",
+       "correct": false
+      },
+      {
+       "text": "It was the first time she'd seen snow.",
+       "feedback": "Moved to the past: the past perfect.",
+       "correct": true
+      },
+      {
+       "text": "It was the first time she has seen snow.",
+       "feedback": "Past: she'd seen.",
+       "correct": false
+      },
+      {
+       "text": "That's the third time you've said that.",
+       "feedback": "Counting: the present perfect.",
+       "correct": true
+      },
+      {
+       "text": "That's the third time you say that.",
+       "feedback": "you've said.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "It was the first time she'd seen snow.",
+      "It's the first time I've tried oysters.",
+      "That's the third time you've said that."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "This is the second time I ___ my keys this week!",
+     "options": [
+      "lose",
+      "'ve lost",
+      "'m losing",
+      "had lost"
+     ],
+     "correctAnswer": "'ve lost"
+    },
+    {
+     "type": "gapFill",
+     "template": "It's the first time we've _____ a hurricane.",
+     "correctAnswers": [
+      "had",
+      "seen",
+      "experienced",
+      "been through",
+      "lived through",
+      "survived"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Form"
+     ],
+     "rows": [
+      {
+       "header": "It's the first time I ___ sushi.",
+       "blanks": [
+        "'ve had"
+       ]
+      },
+      {
+       "header": "It was the first time I ___ sushi.",
+       "blanks": [
+        "'d had"
+       ]
+      },
+      {
+       "header": "That's the best concert we ___ been to.",
+       "blanks": [
+        "'ve ever"
+       ]
+      },
+      {
+       "header": "It was the worst flight they ___ taken.",
+       "blanks": [
+        "'d ever"
+       ]
+      }
+     ],
+     "tokens": [
+      "'d had",
+      "'d ever",
+      "'ve had",
+      "'ve ever"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It was the first time I ___ abroad.",
+     "options": [
+      "'ve traveled",
+      "travel",
+      "am traveling",
+      "'d traveled"
+     ],
+     "correctAnswer": "'d traveled"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "ever",
+      "This",
+      "best",
+      "is",
+      "the",
+      "I've",
+      "coffee",
+      "had."
+     ],
+     "correctOrder": [
+      "This",
+      "is",
+      "the",
+      "best",
+      "coffee",
+      "I've",
+      "ever",
+      "had."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Is this the first time you've been here?",
+      "Is this the first time you are here?",
+      "Is this the first time you were here?",
+      "Is the first time you've been here?"
+     ],
+     "correctAnswer": "Is this the first time you've been here?"
+    },
+    {
+     "type": "gapFill",
+     "template": "That's the third time you've _____ me today!",
+     "correctAnswers": [
+      "called",
+      "interrupted",
+      "texted",
+      "asked",
+      "ignored",
+      "beaten",
+      "corrected"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "It's the first time I've driven.",
+       "right": "I'm driving now, for the first time."
+      },
+      {
+       "left": "It was the first time I'd driven.",
+       "right": "That was back then."
+      },
+      {
+       "left": "I've driven before.",
+       "right": "It's not new."
+      },
+      {
+       "left": "I've never driven.",
+       "right": "No experience at all."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "This is the best book I've ___ read.",
+     "options": [
+      "never",
+      "yet",
+      "since",
+      "ever"
+     ],
+     "correctAnswer": "ever"
+    }
+   ]
+  },
+  {
+   "title": "Present perfect continuous",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Present perfect continuous",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The present perfect continuous describes actions that started in the past and are still going on, or have only just stopped. It's have or has been + -ing.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the action that's still going on.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I've",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "been",
+       "feedback": "The helper. Choose the -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "learning",
+       "feedback": "been + -ing: still going.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "cello",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "year,",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "I've",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "already",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "broken",
+       "feedback": "The present perfect simple: a result you can count.",
+       "correct": false
+      },
+      {
+       "text": "two",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      },
+      {
+       "text": "strings.",
+       "feedback": "Not the ongoing action.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "learning"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You look exhausted. ___ you been sleeping?",
+     "options": [
+      "Didn't",
+      "Aren't",
+      "Haven't",
+      "Don't"
+     ],
+     "correctAnswer": "Haven't"
+    },
+    {
+     "type": "gapFill",
+     "template": "She's been _____ all morning; her eyes are red.",
+     "correctAnswers": [
+      "crying",
+      "studying",
+      "reading",
+      "working",
+      "sneezing",
+      "chopping onions",
+      "staring at a screen"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "I ___ waiting for twenty minutes.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "She ___ written three emails this morning.",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "The kids ___ playing outside all day.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "We ___ painted the kitchen. Come and see!",
+       "blanks": [
+        "have"
+       ]
+      },
+      {
+       "header": "My neighbor ___ drilling since 7 a.m.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "He ___ read all seven books.",
+       "blanks": [
+        "have"
+       ]
+      }
+     ],
+     "tokens": [
+      "have",
+      "have been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "I've been knowing her for years.",
+      "I'm knowing her for years.",
+      "I know her for years.",
+      "I've known her for years."
+     ],
+     "correctAnswer": "I've known her for years."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "been",
+      "How",
+      "have",
+      "long",
+      "you",
+      "waiting?"
+     ],
+     "correctOrder": [
+      "How",
+      "long",
+      "have",
+      "you",
+      "been",
+      "waiting?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Your hands are covered in paint. What have you been doing?",
+     "options": [
+      "I've been painting the bedroom.",
+      "I painted the bedroom last year.",
+      "I'm going to paint the bedroom.",
+      "I paint the bedroom."
+     ],
+     "correctAnswer": "I've been painting the bedroom."
+    },
+    {
+     "type": "gapFill",
+     "template": "It's been _____ all week. Bring a coat.",
+     "correctAnswers": [
+      "raining",
+      "snowing",
+      "freezing",
+      "pouring",
+      "drizzling",
+      "windy",
+      "cold"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I've been reading.",
+       "right": "Maybe not finished: the activity matters."
+      },
+      {
+       "left": "I've read the book.",
+       "right": "Finished: the result matters."
+      },
+      {
+       "left": "I'm reading.",
+       "right": "Right now."
+      },
+      {
+       "left": "I read every night.",
+       "right": "A habit."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one shows an action that just stopped?",
+     "options": [
+      "I'll be running.",
+      "Sorry I'm sweaty, I've been running.",
+      "I run every day.",
+      "I'm going to run."
+     ],
+     "correctAnswer": "Sorry I'm sweaty, I've been running."
+    }
+   ]
+  },
+  {
+   "title": "Past perfect: the earlier past",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Past perfect: the earlier past",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The past perfect is the past of the past: had + V3. When you're already telling a story in the past, it steps one more step back. You only need it when the order matters.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "When we got to the theater, the movie had started.",
+       "feedback": "had + V3: it started first.",
+       "correct": true
+      },
+      {
+       "text": "By the time she called, I had fallen asleep.",
+       "feedback": "had + V3.",
+       "correct": true
+      },
+      {
+       "text": "I had ate breakfast before work.",
+       "feedback": "The V3 is eaten.",
+       "correct": false
+      },
+      {
+       "text": "He had never seen the sea before that trip.",
+       "feedback": "had + V3.",
+       "correct": true
+      },
+      {
+       "text": "When I arrived, she has left.",
+       "feedback": "Past story: she had left.",
+       "correct": false
+      },
+      {
+       "text": "They'd already sold out when we got there.",
+       "feedback": "'d = had.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "By the time she called, I had fallen asleep.",
+      "He had never seen the sea before that trip.",
+      "They'd already sold out when we got there.",
+      "When we got to the theater, the movie had started."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "When I got home, someone ___ my window.",
+     "options": [
+      "has broken",
+      "breaks",
+      "had broken",
+      "had broke"
+     ],
+     "correctAnswer": "had broken"
+    },
+    {
+     "type": "gapFill",
+     "template": "I didn't recognize him. He _____ shaved his beard.",
+     "correctAnswers": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Happened first"
+     ],
+     "rows": [
+      {
+       "header": "When I arrived, she had left.",
+       "blanks": [
+        "she left"
+       ]
+      },
+      {
+       "header": "When I arrived, she left.",
+       "blanks": [
+        "I arrived"
+       ]
+      },
+      {
+       "header": "By the time we sat down, the movie had started.",
+       "blanks": [
+        "the movie started"
+       ]
+      },
+      {
+       "header": "The phone had died before I could call.",
+       "blanks": [
+        "the phone died"
+       ]
+      },
+      {
+       "header": "After he had paid, he left.",
+       "blanks": [
+        "he paid"
+       ]
+      }
+     ],
+     "tokens": [
+      "she left",
+      "he paid",
+      "I arrived",
+      "the phone died",
+      "the movie started"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence doesn't need the past perfect?",
+     "options": [
+      "When I got there, everyone had gone home.",
+      "She realized she had left the stove on.",
+      "We found out he had lied.",
+      "I ate breakfast, then I went to work."
+     ],
+     "correctAnswer": "I ate breakfast, then I went to work."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "train",
+      "left.",
+      "The",
+      "already"
+     ],
+     "correctOrder": [
+      "The",
+      "train",
+      "had",
+      "already",
+      "left."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "She was upset because she _____ failed the driving test.",
+     "correctAnswers": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She realized she ___ the stove on.",
+     "options": [
+      "had left",
+      "has left",
+      "leaves",
+      "is leaving"
+     ],
+     "correctAnswer": "had left"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I had eaten.",
+       "right": "Before another past moment."
+      },
+      {
+       "left": "I have eaten.",
+       "right": "Up to now."
+      },
+      {
+       "left": "I ate.",
+       "right": "At a finished time."
+      },
+      {
+       "left": "I was eating.",
+       "right": "In progress then."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She knew she ___ the job. She'd prepared for weeks.",
+     "options": [
+      "will get",
+      "would get",
+      "gets",
+      "getting"
+     ],
+     "correctAnswer": "would get"
+    }
+   ]
+  },
+  {
+   "title": "Past perfect continuous",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Past perfect continuous",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The past perfect continuous describes an action that was going on before another past action. It's had been + -ing. It shows how long something had been going on, or explains a past result.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the action that had been going on.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Her",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      },
+      {
+       "text": "eyes",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "The past simple: the result.",
+       "correct": false
+      },
+      {
+       "text": "red",
+       "feedback": "The result.",
+       "correct": false
+      },
+      {
+       "text": "because",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      },
+      {
+       "text": "she'd",
+       "feedback": "she had: the helper. Choose the -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "been",
+       "feedback": "Part of the chain. Choose the -ing verb.",
+       "correct": false
+      },
+      {
+       "text": "chopping",
+       "feedback": "had been + -ing: going on before the moment her eyes were red.",
+       "correct": true
+      },
+      {
+       "text": "onions",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      },
+      {
+       "text": "an",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      },
+      {
+       "text": "hour.",
+       "feedback": "Not the action that had been going on.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "chopping"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "We ___ waiting for an hour when the bus finally came.",
+       "blanks": [
+        "have been"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "By noon, she ___ answered fifty emails.",
+       "blanks": [
+        "have"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "He was out of breath because he ___ running.",
+       "blanks": [
+        "have been"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "They ___ already left when we arrived.",
+       "blanks": [
+        "have"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "I ___ working there for ten years when it closed.",
+       "blanks": [
+        "have been"
+       ],
+       "tense": "past"
+      },
+      {
+       "header": "The kids ___ eaten all the cake by the time we noticed.",
+       "blanks": [
+        "have"
+       ],
+       "tense": "past"
+      }
+     ],
+     "tokens": [
+      "have",
+      "have been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The ground was wet. It ___ all night.",
+     "options": [
+      "has been raining",
+      "had been rain",
+      "had been raining",
+      "is raining"
+     ],
+     "correctAnswer": "had been raining"
+    },
+    {
+     "type": "gapFill",
+     "template": "How long had you _____ waiting when the doors opened?",
+     "correctAnswers": [
+      "been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the present version of She'd been working?",
+     "options": [
+      "She'd worked.",
+      "She's been working.",
+      "She was working.",
+      "She works."
+     ],
+     "correctAnswer": "She's been working."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "been",
+      "had",
+      "They",
+      "arguing",
+      "for",
+      "hours."
+     ],
+     "correctOrder": [
+      "They",
+      "had",
+      "been",
+      "arguing",
+      "for",
+      "hours."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one explains a past result?",
+     "options": [
+      "I'll have been walking.",
+      "I've been walking.",
+      "I walk in the rain.",
+      "I was soaked because I'd been walking in the rain."
+     ],
+     "correctAnswer": "I was soaked because I'd been walking in the rain."
+    },
+    {
+     "type": "gapFill",
+     "template": "She was exhausted because she _____ been working night shifts.",
+     "correctAnswers": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "had been working",
+       "right": "how long, before a past moment"
+      },
+      {
+       "left": "had worked",
+       "right": "finished, before a past moment"
+      },
+      {
+       "left": "has been working",
+       "right": "how long, up to now"
+      },
+      {
+       "left": "was working",
+       "right": "in progress at a past moment"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Before she moved, she ___ in Rome for years.",
+     "options": [
+      "had been living",
+      "used to living",
+      "has been living",
+      "is living"
+     ],
+     "correctAnswer": "had been living"
+    }
+   ]
+  },
+  {
+   "title": "Future perfect",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Future perfect",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Will have + V3 looks back from a point in the future at something already finished. By is its partner: without a deadline, the future perfect has nothing to look back from.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "By the time you land, I'll have made dinner.",
+       "feedback": "will have + V3, with by.",
+       "correct": true
+      },
+      {
+       "text": "By June, she will have finish the course.",
+       "feedback": "The V3: finished.",
+       "correct": false
+      },
+      {
+       "text": "We'll have saved enough by Christmas.",
+       "feedback": "will have + V3.",
+       "correct": true
+      },
+      {
+       "text": "I'll have left when you'll arrive.",
+       "feedback": "No will after when: when you arrive.",
+       "correct": false
+      },
+      {
+       "text": "They won't have finished by Friday.",
+       "feedback": "The negative: won't have.",
+       "correct": true
+      },
+      {
+       "text": "By tomorrow, I have finished.",
+       "feedback": "From the future: I'll have finished.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "By the time you land, I'll have made dinner.",
+      "They won't have finished by Friday.",
+      "We'll have saved enough by Christmas."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "By the end of the day, I ___ ten kilometers.",
+     "options": [
+      "have walked",
+      "'ll walked",
+      "walked",
+      "'ll have walked"
+     ],
+     "correctAnswer": "'ll have walked"
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't call at eight; we'll _____ left by then.",
+     "correctAnswers": [
+      "have"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "By Friday, I ___ finished the report.",
+       "blanks": [
+        "will have"
+       ]
+      },
+      {
+       "header": "Look at the time! We ___ miss the train.",
+       "blanks": [
+        "be going to"
+       ]
+      },
+      {
+       "header": "By the time you read this, I ___ left.",
+       "blanks": [
+        "will have"
+       ]
+      },
+      {
+       "header": "She's bought the paint. She ___ redo the bathroom.",
+       "blanks": [
+        "be going to"
+       ]
+      },
+      {
+       "header": "In a week, the kids ___ forgotten all about it.",
+       "blanks": [
+        "will have"
+       ]
+      },
+      {
+       "header": "By next year, he ___ paid off the loan.",
+       "blanks": [
+        "will have"
+       ]
+      }
+     ],
+     "tokens": [
+      "be going to",
+      "will have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "By the time you ___, I'll have cooked dinner.",
+     "options": [
+      "'ll get here",
+      "get here",
+      "will have got here",
+      "got here"
+     ],
+     "correctAnswer": "get here"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "will",
+      "They",
+      "by",
+      "finished",
+      "noon."
+     ],
+     "correctOrder": [
+      "They",
+      "will",
+      "have",
+      "finished",
+      "by",
+      "noon."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Without by, what does the future perfect lose?",
+     "options": [
+      "its tense",
+      "a point to look back from",
+      "its subject",
+      "its will"
+     ],
+     "correctAnswer": "a point to look back from"
+    },
+    {
+     "type": "gapFill",
+     "template": "By the time we get there, the movie will have _____.",
+     "correctAnswers": [
+      "started",
+      "begun",
+      "ended",
+      "finished"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I'll finish at six.",
+       "right": "the moment it ends"
+      },
+      {
+       "left": "I'll have finished by six.",
+       "right": "done at some point before six"
+      },
+      {
+       "left": "I'll be finishing at six.",
+       "right": "in progress at six"
+      },
+      {
+       "left": "I'm going to finish at six.",
+       "right": "my plan"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "Will you finished by Monday?",
+      "Have you will finished by Monday?",
+      "Will you have finished by Monday?",
+      "Will have you finished by Monday?"
+     ],
+     "correctAnswer": "Will you have finished by Monday?"
+    }
+   ]
+  },
+  {
+   "title": "Future perfect continuous",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Future perfect continuous",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Will have been + -ing measures how long something will have lasted at a future point. It's mostly used with for and a length of time, to mark anniversaries and milestones.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the length of time.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "In June,",
+       "feedback": "The future point you measure from.",
+       "correct": false
+      },
+      {
+       "text": "I'll have been teaching",
+       "feedback": "The chain: will have been + -ing.",
+       "correct": false
+      },
+      {
+       "text": "for twenty years,",
+       "feedback": "The length, measured from a point in the future: June.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not the length of time.",
+       "correct": false
+      },
+      {
+       "text": "my students",
+       "feedback": "Not the length of time.",
+       "correct": false
+      },
+      {
+       "text": "still can't spell",
+       "feedback": "Not the length of time.",
+       "correct": false
+      },
+      {
+       "text": "necessary.",
+       "feedback": "Not the length of time.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "for twenty years,"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Next month, she ___ here for a decade.",
+     "options": [
+      "'ll be working",
+      "has been working",
+      "'ll have working",
+      "'ll have been working"
+     ],
+     "correctAnswer": "'ll have been working"
+    },
+    {
+     "type": "gapFill",
+     "template": "By midnight, we'll have been _____ for twelve hours straight.",
+     "correctAnswers": [
+      "driving",
+      "working",
+      "dancing",
+      "studying",
+      "talking",
+      "traveling",
+      "flying",
+      "waiting",
+      "playing"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "By June, I ___ living here for a year.",
+       "blanks": [
+        "will have been"
+       ]
+      },
+      {
+       "header": "I ___ living here since June.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "In ten minutes, we ___ waiting for an hour!",
+       "blanks": [
+        "will have been"
+       ]
+      },
+      {
+       "header": "She ___ practicing all afternoon; listen.",
+       "blanks": [
+        "have been"
+       ]
+      },
+      {
+       "header": "At the finish line, they ___ running for five hours.",
+       "blanks": [
+        "will have been"
+       ]
+      },
+      {
+       "header": "It ___ snowing since Tuesday.",
+       "blanks": [
+        "have been"
+       ]
+      }
+     ],
+     "tokens": [
+      "have been",
+      "will have been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In May, I'll have been working here ___ ten years.",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+     ],
+     "correctAnswer": "for"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "will",
+      "She",
+      "been",
+      "for",
+      "studying",
+      "hours."
+     ],
+     "correctOrder": [
+      "She",
+      "will",
+      "have",
+      "been",
+      "studying",
+      "for",
+      "hours."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one marks a milestone?",
+     "options": [
+      "Next week, we'll date.",
+      "Next week, we'll have been dating for a year.",
+      "Next week, we're dating.",
+      "Next week, we date."
+     ],
+     "correctAnswer": "Next week, we'll have been dating for a year."
+    },
+    {
+     "type": "gapFill",
+     "template": "When he retires, he'll _____ been flying planes for forty years.",
+     "correctAnswers": [
+      "have"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I'll have been working for ten years.",
+       "right": "how long, at a future point"
+      },
+      {
+       "left": "I'll have finished.",
+       "right": "done, at a future point"
+      },
+      {
+       "left": "I'll be working.",
+       "right": "in progress, at a future point"
+      },
+      {
+       "left": "I've been working.",
+       "right": "how long, up to now"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a guess about right now?",
+     "options": [
+      "He'll have been working all day; let him rest.",
+      "He'll have been working there for ten years in May.",
+      "He'll work tomorrow.",
+      "He's going to work late."
+     ],
+     "correctAnswer": "He'll have been working all day; let him rest."
+    }
+   ]
+  },
+  {
+   "title": "must have, can't have, might have: judging the past",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "must have, can't have, might have: judging the past",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Add the perfect to reason about the past: modal + have + V3. Must have is sure it happened, can't have is sure it didn't, and might have, may have and could have leave it open. In speech they shrink to must've, might've and could've, which is why people sometimes write must of.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word people sometimes write as of.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "must",
+       "feedback": "The modal: sure it happened.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "must have, said fast: must've. It sounds like must of, but it's have.",
+       "correct": true
+      },
+      {
+       "text": "left",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "your",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "phone",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "cafe;",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "saw",
+       "feedback": "The evidence.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      },
+      {
+       "text": "table.",
+       "feedback": "Not the word that turns into of.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The lights are off and the car's gone. They ___ out.",
+     "options": [
+      "must go",
+      "can't have gone",
+      "must gone",
+      "must have gone"
+     ],
+     "correctAnswer": "must have gone"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Modal"
+     ],
+     "rows": [
+      {
+       "header": "She ___ forgotten; she never forgets birthdays.",
+       "blanks": [
+        "can't have"
+       ]
+      },
+      {
+       "header": "The ground is wet. It ___ rained.",
+       "blanks": [
+        "must have"
+       ]
+      },
+      {
+       "header": "I'm not sure. He ___ missed the bus.",
+       "blanks": [
+        "might have"
+       ]
+      },
+      {
+       "header": "You ___ seen me; I was in Spain.",
+       "blanks": [
+        "can't have"
+       ]
+      },
+      {
+       "header": "They ___ gotten lost, or they're just late.",
+       "blanks": [
+        "might have"
+       ]
+      },
+      {
+       "header": "You ___ been terrified!",
+       "blanks": [
+        "must have"
+       ]
+      }
+     ],
+     "tokens": [
+      "must have",
+      "must have",
+      "might have",
+      "can't have",
+      "can't have",
+      "might have"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I can't find my keys. I _____ have left them at work.",
+     "correctAnswers": [
+      "might",
+      "may",
+      "could",
+      "must"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the past of He must be tired?",
+     "options": [
+      "He must was tired.",
+      "He had to be tired.",
+      "He must have been tired.",
+      "He must be tired yesterday."
+     ],
+     "correctAnswer": "He must have been tired."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "She",
+      "can't",
+      "seen",
+      "us."
+     ],
+     "correctOrder": [
+      "She",
+      "can't",
+      "have",
+      "seen",
+      "us."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is spelled correctly?",
+     "options": [
+      "should of",
+      "should've",
+      "shoulda've",
+      "should'f"
+     ],
+     "correctAnswer": "should've"
+    },
+    {
+     "type": "gapFill",
+     "template": "They're not answering. They _____ have gone to bed early.",
+     "correctAnswers": [
+      "might",
+      "may",
+      "could",
+      "must"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "must have",
+       "right": "sure it happened"
+      },
+      {
+       "left": "can't have",
+       "right": "sure it didn't"
+      },
+      {
+       "left": "might have",
+       "right": "maybe it happened"
+      },
+      {
+       "left": "should have",
+       "right": "the right thing, but it didn't happen"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She can't have seen us. What do I think?",
+     "options": [
+      "She wasn't allowed to see us.",
+      "Maybe she saw us.",
+      "She saw us.",
+      "I'm sure she didn't see us."
+     ],
+     "correctAnswer": "I'm sure she didn't see us."
+    }
+   ]
+  },
+  {
+   "title": "Regret and blame: should have, could have, would have",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Regret and blame: should have, could have, would have",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Of all sad words of tongue or pen, the saddest are these: 'It might have been!' (John Greenleaf Whittier, Maud Muller, 1856)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Should have looks back at what was right but didn't happen: regret about yourself, blame for someone else. Could have can be two things: a missed chance, said as a complaint, or a guess about the past. Stress decides: a complaint stresses could. Would have is what you were ready to do, if things had been different.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the regret.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the regret.",
+       "correct": false
+      },
+      {
+       "text": "should have worn",
+       "feedback": "Regret: the right thing, and it didn't happen.",
+       "correct": true
+      },
+      {
+       "text": "sunscreen;",
+       "feedback": "Not the regret.",
+       "correct": false
+      },
+      {
+       "text": "now",
+       "feedback": "Not the regret.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the regret.",
+       "correct": false
+      },
+      {
+       "text": "look like",
+       "feedback": "The result, now.",
+       "correct": false
+      },
+      {
+       "text": "a lobster.",
+       "feedback": "The consequence. Red.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "should have worn"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You ___ told me the boss was standing behind me!",
+     "options": [
+      "must have",
+      "should have",
+      "can't have",
+      "would"
+     ],
+     "correctAnswer": "should have"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ have helped, but nobody asked.",
+     "correctAnswers": [
+      "would",
+      "could",
+      "'d"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "It's"
+     ],
+     "rows": [
+      {
+       "header": "I should have studied.",
+       "blanks": [
+        "regret"
+       ]
+      },
+      {
+       "header": "You should have told me!",
+       "blanks": [
+        "blame"
+       ]
+      },
+      {
+       "header": "You COULD have called!",
+       "blanks": [
+        "a complaint"
+       ]
+      },
+      {
+       "header": "I would have helped.",
+       "blanks": [
+        "ready to do it"
+       ]
+      },
+      {
+       "header": "She could have missed the bus.",
+       "blanks": [
+        "a guess about the past"
+       ]
+      }
+     ],
+     "tokens": [
+      "a guess about the past",
+      "regret",
+      "blame",
+      "a complaint",
+      "ready to do it"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You were supposed to call. Which one means the same?",
+     "options": [
+      "You must have called.",
+      "You could call.",
+      "You should have called.",
+      "You'll call."
+     ],
+     "correctAnswer": "You should have called."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "We",
+      "left",
+      "should",
+      "earlier."
+     ],
+     "correctOrder": [
+      "We",
+      "should",
+      "have",
+      "left",
+      "earlier."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You COULD have called! The stress tells you it's...",
+     "options": [
+      "a complaint",
+      "a guess",
+      "a promise",
+      "a plan"
+     ],
+     "correctAnswer": "a complaint"
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ have come, but my car broke down.",
+     "correctAnswers": [
+      "would",
+      "could",
+      "'d"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I should have.",
+       "right": "It was right, and I didn't."
+      },
+      {
+       "left": "I could have.",
+       "right": "I had the chance."
+      },
+      {
+       "left": "I would have.",
+       "right": "I was ready to."
+      },
+      {
+       "left": "I must have.",
+       "right": "I'm sure I did."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one blames someone else?",
+     "options": [
+      "I shouldn't have eaten so much.",
+      "You shouldn't have eaten my leftovers.",
+      "He might have eaten them.",
+      "They must have eaten them."
+     ],
+     "correctAnswer": "You shouldn't have eaten my leftovers."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: American vs British",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: American vs British",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Americans often use the past simple where British speakers use the present perfect, especially with just, already and yet. Both are correct where they're spoken. Exams usually want the British form, so know both and pick one for writing.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the past simple verbs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Did",
+       "feedback": "The helper. Choose the main verb.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not a past simple verb.",
+       "correct": false
+      },
+      {
+       "text": "eat",
+       "feedback": "Did + eat: the American past simple with yet.",
+       "correct": true
+      },
+      {
+       "text": "yet?",
+       "feedback": "The word British English pairs with the perfect.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not a past simple verb.",
+       "correct": false
+      },
+      {
+       "text": "just",
+       "feedback": "The word British English pairs with the perfect.",
+       "correct": false
+      },
+      {
+       "text": "made",
+       "feedback": "just + the past simple: American.",
+       "correct": true
+      },
+      {
+       "text": "pasta.",
+       "feedback": "A noun. Ready.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "eat",
+      "made"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one would a British exam want?",
+     "options": [
+      "Did you eat yet?",
+      "Have you ate yet?",
+      "Have you eaten yet?",
+      "Did you eaten yet?"
+     ],
+     "correctAnswer": "Have you eaten yet?"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Usually"
+     ],
+     "rows": [
+      {
+       "header": "I just saw him.",
+       "blanks": [
+        "more American"
+       ]
+      },
+      {
+       "header": "I've just seen him.",
+       "blanks": [
+        "more British"
+       ]
+      },
+      {
+       "header": "Did you finish yet?",
+       "blanks": [
+        "more American"
+       ]
+      },
+      {
+       "header": "Have you finished yet?",
+       "blanks": [
+        "more British"
+       ]
+      },
+      {
+       "header": "I already ate.",
+       "blanks": [
+        "more American"
+       ]
+      },
+      {
+       "header": "I've already eaten.",
+       "blanks": [
+        "more British"
+       ]
+      }
+     ],
+     "tokens": [
+      "more British",
+      "more American",
+      "more American",
+      "more British",
+      "more British",
+      "more American"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ already seen it, thanks.",
+     "correctAnswers": [
+      "have",
+      "'ve"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct on both sides of the Atlantic?",
+     "options": [
+      "Did you finish yet?",
+      "Have you finished yet?",
+      "I just finished.",
+      "I already finished."
+     ],
+     "correctAnswer": "Have you finished yet?"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "yet?",
+      "you",
+      "Did",
+      "hear",
+      "news",
+      "the"
+     ],
+     "correctOrder": [
+      "Did",
+      "you",
+      "hear",
+      "the",
+      "news",
+      "yet?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A student writes Did you call him yet? in an email to an American company. Is it OK?",
+     "options": [
+      "Yes, it's normal American English.",
+      "No, it's always wrong.",
+      "Only in speech.",
+      "Only with already."
+     ],
+     "correctAnswer": "Yes, it's normal American English."
+    },
+    {
+     "type": "gapFill",
+     "template": "She's _____ left. You just missed her.",
+     "correctAnswers": [
+      "just",
+      "already"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I just ate.",
+       "right": "I've just eaten."
+      },
+      {
+       "left": "Did you finish yet?",
+       "right": "Have you finished yet?"
+      },
+      {
+       "left": "I already saw it.",
+       "right": "I've already seen it."
+      },
+      {
+       "left": "Did you ever go to Spain?",
+       "right": "Have you ever been to Spain?"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the British version of I already did it?",
+     "options": [
+      "I've already did it.",
+      "I had already do it.",
+      "I've done it already yet.",
+      "I've already done it."
+     ],
+     "correctAnswer": "I've already done it."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: when the past perfect changes the meaning",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: when the past perfect changes the meaning",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "With when, the past perfect is the difference between one event and two. With before and after, the order is already in the word, so speakers often drop the perfect.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences where she was already gone when I arrived.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "When I arrived, she had left.",
+       "feedback": "had left: before I came.",
+       "correct": true
+      },
+      {
+       "text": "When I arrived, she left.",
+       "feedback": "She left after I came. Ouch.",
+       "correct": false
+      },
+      {
+       "text": "By the time I arrived, she'd gone.",
+       "feedback": "'d gone: before I came.",
+       "correct": true
+      },
+      {
+       "text": "When I arrived, she was leaving.",
+       "feedback": "She was on her way out.",
+       "correct": false
+      },
+      {
+       "text": "She had already left when I arrived.",
+       "feedback": "had already left.",
+       "correct": true
+      },
+      {
+       "text": "When I arrived, she'd been waiting.",
+       "feedback": "She was still there.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "By the time I arrived, she'd gone.",
+      "She had already left when I arrived.",
+      "When I arrived, she had left."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which pair means the same?",
+     "options": [
+      "When I arrived, she left. / When I arrived, she had left.",
+      "After I finished, I left. / After I had finished, I left.",
+      "I ate. / I had eaten.",
+      "She left. / She has left."
+     ],
+     "correctAnswer": "After I finished, I left. / After I had finished, I left."
+    },
+    {
+     "type": "gapFill",
+     "template": "When the police arrived, the thief _____ escaped.",
+     "correctAnswers": [
+      "had",
+      "'d",
+      "had already"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Past perfect"
+     ],
+     "rows": [
+      {
+       "header": "Before I left, I locked the door.",
+       "blanks": [
+        "optional"
+       ]
+      },
+      {
+       "header": "When I got there, the store had closed.",
+       "blanks": [
+        "needed"
+       ]
+      },
+      {
+       "header": "After she called, I felt better.",
+       "blanks": [
+        "optional"
+       ]
+      },
+      {
+       "header": "When I arrived, he had gone.",
+       "blanks": [
+        "needed"
+       ]
+      },
+      {
+       "header": "I locked up after everyone left.",
+       "blanks": [
+        "optional"
+       ]
+      }
+     ],
+     "tokens": [
+      "needed",
+      "needed",
+      "optional",
+      "optional",
+      "optional"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "When I got to the party, everyone ___ home. I missed it all.",
+     "options": [
+      "went",
+      "goes",
+      "had gone",
+      "has gone"
+     ],
+     "correctAnswer": "had gone"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "When",
+      "arrived,",
+      "I",
+      "left.",
+      "the",
+      "plane"
+     ],
+     "correctOrder": [
+      "When",
+      "I",
+      "arrived,",
+      "the",
+      "plane",
+      "had",
+      "left."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "When I walked in, they stopped talking. What happened?",
+     "options": [
+      "They'd stopped before I came.",
+      "They were talking, then stopped because I walked in.",
+      "They never talked.",
+      "They started talking."
+     ],
+     "correctAnswer": "They were talking, then stopped because I walked in."
+    },
+    {
+     "type": "gapFill",
+     "template": "Before she _____ the job, she worked as a waitress.",
+     "correctAnswers": [
+      "got",
+      "took",
+      "started",
+      "had gotten",
+      "had taken",
+      "accepted"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "When I arrived, she left.",
+       "right": "She left after I came."
+      },
+      {
+       "left": "When I arrived, she had left.",
+       "right": "She was already gone."
+      },
+      {
+       "left": "When I arrived, she was leaving.",
+       "right": "She was on her way out."
+      },
+      {
+       "left": "When I arrived, she'd been crying.",
+       "right": "Her eyes were still red."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is about the future, seen from the past?",
+     "options": [
+      "When I arrived, she had left.",
+      "When I arrive, she'll leave.",
+      "When I arrived, she left.",
+      "When I arrived, I knew she would leave."
+     ],
+     "correctAnswer": "When I arrived, I knew she would leave."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: future forms about the present",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Hard edge: future forms about the present",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Both future forms can guess about now. Nothing here is in the future; will is doing the job of I'm sure. It's the same will as on the Predictions page in Future.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that are guesses about right now.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "He'll be at work by now.",
+       "feedback": "will = I'm sure, about now.",
+       "correct": true
+      },
+      {
+       "text": "He'll be at work tomorrow.",
+       "feedback": "The real future.",
+       "correct": false
+      },
+      {
+       "text": "You'll have heard the news, I'm sure.",
+       "feedback": "A guess about now.",
+       "correct": true
+      },
+      {
+       "text": "That'll be the mail carrier.",
+       "feedback": "A guess about now: the doorbell.",
+       "correct": true
+      },
+      {
+       "text": "I'll call the mail carrier later.",
+       "feedback": "The real future.",
+       "correct": false
+      },
+      {
+       "text": "She'll be wondering where we are.",
+       "feedback": "A guess about now.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "He'll be at work by now.",
+      "She'll be wondering where we are.",
+      "That'll be the mail carrier.",
+      "You'll have heard the news, I'm sure."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's 9 p.m. in Tokyo. My sister ___ asleep by now.",
+     "options": [
+      "'ll have",
+      "is going to be",
+      "'ll be",
+      "was"
+     ],
+     "correctAnswer": "'ll be"
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't call now. They'll _____ eating dinner.",
+     "correctAnswers": [
+      "be"
+     ]
+    },
+    {
+     "type": "popBox",
+     "conjugate": true,
+     "columns": [
+      "Sentence"
+     ],
+     "rows": [
+      {
+       "header": "The doorbell! That ___ be the pizza.",
+       "blanks": [
+        "will"
+       ]
+      },
+      {
+       "header": "You ___ heard the news by now.",
+       "blanks": [
+        "will have"
+       ]
+      },
+      {
+       "header": "She ___ be wondering where we are.",
+       "blanks": [
+        "will"
+       ]
+      },
+      {
+       "header": "They ___ landed by now; check the app.",
+       "blanks": [
+        "will have"
+       ]
+      },
+      {
+       "header": "Don't worry, he ___ be fine.",
+       "blanks": [
+        "will"
+       ]
+      },
+      {
+       "header": "The kids ___ finished their homework by now, surely.",
+       "blanks": [
+        "will have"
+       ]
+      }
+     ],
+     "tokens": [
+      "will",
+      "will have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "That'll be the mail carrier means...",
+     "options": [
+      "That must be the mail carrier.",
+      "The mail carrier will come later.",
+      "The mail carrier should come.",
+      "That was the mail carrier."
+     ],
+     "correctAnswer": "That must be the mail carrier."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "be",
+      "He'll",
+      "home",
+      "by",
+      "now."
+     ],
+     "correctOrder": [
+      "He'll",
+      "be",
+      "home",
+      "by",
+      "now."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You'll have heard the news. Is it about the future?",
+     "options": [
+      "Yes: the news is coming.",
+      "Yes: it's a promise.",
+      "No: it's a rule.",
+      "No: it's a guess about now."
+     ],
+     "correctAnswer": "No: it's a guess about now."
+    },
+    {
+     "type": "gapFill",
+     "template": "It's after midnight. The party _____ be over by now.",
+     "correctAnswers": [
+      "will",
+      "'ll",
+      "must",
+      "should",
+      "'s got to",
+      "has to",
+      "might"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "He'll be at work by now.",
+       "right": "I'm sure he's at work."
+      },
+      {
+       "left": "He'll be at work tomorrow.",
+       "right": "A prediction."
+      },
+      {
+       "left": "He'll have left by now.",
+       "right": "I'm sure he's left."
+      },
+      {
+       "left": "He'll have left by Friday.",
+       "right": "Done before Friday."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which word could replace will in That'll be Tom?",
+     "options": [
+      "can",
+      "must",
+      "shall",
+      "used to"
+     ],
+     "correctAnswer": "must"
+    }
+   ]
+  },
+  {
+   "title": "Overview: decoding the name",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: decoding the name",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Tense names read from left to right. Present perfect: the tense is present, so have takes its present form (have, or has for he, she and it), and the main verb takes form 3. Present perfect continuous adds the progressive: have passes form 3 to be, which becomes been, and be passes -ing to the main verb. In questions, only the first verb, the operator, jumps in front of the subject.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the operator.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Has",
+       "feedback": "The operator: the first verb, carrying the tense, jumps in front of the subject.",
+       "correct": true
+      },
+      {
+       "text": "she",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "been",
+       "feedback": "have's form 3, passed on. Not the operator.",
+       "correct": false
+      },
+      {
+       "text": "working",
+       "feedback": "The main verb, with -ing from be.",
+       "correct": false
+      },
+      {
+       "text": "from",
+       "feedback": "Not the operator.",
+       "correct": false
+      },
+      {
+       "text": "home",
+       "feedback": "Not the operator.",
+       "correct": false
+      },
+      {
+       "text": "all",
+       "feedback": "Not the operator.",
+       "correct": false
+      },
+      {
+       "text": "week?",
+       "feedback": "Not the operator.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Has"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In She has been working, which verb carries the tense?",
+     "options": [
+      "been",
+      "working",
+      "has",
+      "she"
+     ],
+     "correctAnswer": "has"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "Form"
+     ],
+     "rows": [
+      {
+       "header": "has, in has been working",
+       "blanks": [
+        "present"
+       ]
+      },
+      {
+       "header": "been, in has been working",
+       "blanks": [
+        "form 3"
+       ]
+      },
+      {
+       "header": "working, in has been working",
+       "blanks": [
+        "-ing"
+       ]
+      },
+      {
+       "header": "had, in had worked",
+       "blanks": [
+        "past"
+       ]
+      },
+      {
+       "header": "worked, in had worked",
+       "blanks": [
+        "form 3"
+       ]
+      }
+     ],
+     "tokens": [
+      "present",
+      "form 3",
+      "-ing",
+      "past",
+      "form 3"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Present perfect: have + _____.",
+     "correctAnswers": [
+      "V3",
+      "form 3",
+      "past participle",
+      "third form"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the present perfect continuous?",
+     "options": [
+      "She has read.",
+      "She had been reading.",
+      "She is reading.",
+      "She has been reading."
+     ],
+     "correctAnswer": "She has been reading."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "been",
+      "Have",
+      "you",
+      "sleeping",
+      "well?"
+     ],
+     "correctOrder": [
+      "Have",
+      "you",
+      "been",
+      "sleeping",
+      "well?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb jumps in front in a question?",
+     "options": [
+      "the first verb, the operator",
+      "the main verb",
+      "been",
+      "the last verb"
+     ],
+     "correctAnswer": "the first verb, the operator"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "present perfect",
+       "right": "she has worked"
+      },
+      {
+       "left": "past perfect",
+       "right": "she had worked"
+      },
+      {
+       "left": "present perfect continuous",
+       "right": "she has been working"
+      },
+      {
+       "left": "future perfect",
+       "right": "she will have worked"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Past perfect continuous: had + _____ + -ing.",
+     "correctAnswers": [
+      "been"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which verb chain is correct?",
+     "options": [
+      "might has been sleeping",
+      "might have been sleeping",
+      "might have being sleeping",
+      "might been have sleeping"
+     ],
+     "correctAnswer": "might have been sleeping"
+    }
+   ]
+  },
+  {
+   "title": "Overview: event, reference and speech time",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: event, reference and speech time",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Decode any tense with the same formula. Start with the time, which has a form but no verb. It hands that form to the next part, the perfect, which has a verb, have, and a form, 3. Have takes the past form, had, and passes form 3 to the next verb, be, which becomes been. Every perfect puts an event before a reference point, and that point sits somewhere against the moment of speaking.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the reference point.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "By the time",
+       "feedback": "The words that set up the reference point. Choose what follows.",
+       "correct": false
+      },
+      {
+       "text": "we got there,",
+       "feedback": "The reference point: the past moment we look back from.",
+       "correct": true
+      },
+      {
+       "text": "the party",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "had ended.",
+       "feedback": "The event: before the reference point.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "we got there,"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In The party had ended, the event is...",
+     "options": [
+      "after the reference point",
+      "at the moment of speaking",
+      "before the reference point",
+      "in the future"
+     ],
+     "correctAnswer": "before the reference point"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "The event"
+     ],
+     "rows": [
+      {
+       "header": "I've eaten.",
+       "blanks": [
+        "before now"
+       ]
+      },
+      {
+       "header": "I had eaten.",
+       "blanks": [
+        "before a past point"
+       ]
+      },
+      {
+       "header": "I'll have eaten.",
+       "blanks": [
+        "before a future point"
+       ]
+      },
+      {
+       "header": "I'm eating.",
+       "blanks": [
+        "at now"
+       ]
+      },
+      {
+       "header": "I ate.",
+       "blanks": [
+        "at a past point"
+       ]
+      }
+     ],
+     "tokens": [
+      "before a future point",
+      "at now",
+      "at a past point",
+      "before a past point",
+      "before now"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The moment of speaking is called _____ time.",
+     "correctAnswers": [
+      "speech",
+      "speaking"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which tense puts the event before a future point?",
+     "options": [
+      "past perfect",
+      "present perfect",
+      "future continuous",
+      "future perfect"
+     ],
+     "correctAnswer": "future perfect"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "By",
+      "ten,",
+      "she",
+      "left."
+     ],
+     "correctOrder": [
+      "By",
+      "ten,",
+      "she",
+      "had",
+      "left."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She said she would come. Where's the event?",
+     "options": [
+      "after a past reference point",
+      "before a past reference point",
+      "at speech time",
+      "before speech time and the reference point"
+     ],
+     "correctAnswer": "after a past reference point"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "S",
+       "right": "the moment of speaking"
+      },
+      {
+       "left": "R",
+       "right": "the point you look from"
+      },
+      {
+       "left": "E",
+       "right": "when it happens"
+      },
+      {
+       "left": "E before R",
+       "right": "every perfect"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Every perfect puts the event _____ the reference point.",
+     "correctAnswers": [
+      "before"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'll have finished by Friday. Where's the reference point?",
+     "options": [
+      "now",
+      "Friday",
+      "when I finish",
+      "yesterday"
+     ],
+     "correctAnswer": "Friday"
+    }
+   ]
   }
  ]
 }
