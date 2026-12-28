@@ -559,6 +559,1758 @@
      "correctAnswer": "'ll"
     }
    ]
+  },
+  {
+   "title": "Present tenses for future events",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "Present tenses for future events",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If an event is fixed on a schedule, use the present simple. If you have an arrangement or a plan between people, use the present continuous.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences about the future.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The ferry leaves at 7:40 tomorrow.",
+       "feedback": "A schedule: present simple.",
+       "correct": true
+      },
+      {
+       "text": "I'm seeing the dentist on Thursday.",
+       "feedback": "An arrangement: present continuous.",
+       "correct": true
+      },
+      {
+       "text": "The ferry is leaving right now. Run!",
+       "feedback": "Happening now, not later.",
+       "correct": false
+      },
+      {
+       "text": "The concert starts at nine.",
+       "feedback": "A schedule.",
+       "correct": true
+      },
+      {
+       "text": "My sister works at a bakery.",
+       "feedback": "A fact about now.",
+       "correct": false
+      },
+      {
+       "text": "We're having a barbecue on Sunday.",
+       "feedback": "An arrangement.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "I'm seeing the dentist on Thursday.",
+      "The concert starts at nine.",
+      "The ferry leaves at 7:40 tomorrow.",
+      "We're having a barbecue on Sunday."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Why this tense"
+     ],
+     "rows": [
+      {
+       "header": "The bakery opens at six tomorrow.",
+       "blanks": [
+        "schedule"
+       ]
+      },
+      {
+       "header": "I'm getting my hair cut on Friday.",
+       "blanks": [
+        "arrangement"
+       ]
+      },
+      {
+       "header": "The eclipse begins at 10:52.",
+       "blanks": [
+        "schedule"
+       ]
+      },
+      {
+       "header": "We're flying to Lisbon next week.",
+       "blanks": [
+        "arrangement"
+       ]
+      },
+      {
+       "header": "The semester ends in May.",
+       "blanks": [
+        "schedule"
+       ]
+      }
+     ],
+     "tokens": [
+      "schedule",
+      "arrangement",
+      "schedule",
+      "schedule",
+      "arrangement"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Choose the correct arrangement.",
+     "options": [
+      "Here going to meet at 13 o'clock thirty.",
+      "We're meeting here at one thirty.",
+      "I'll meet you at 1:30.",
+      "We meet here at one thirty."
+     ],
+     "correctAnswer": "We're meeting here at one thirty."
+    },
+    {
+     "type": "gapFill",
+     "template": "Hurry up! The last ferry _____ at midnight.",
+     "correctAnswers": [
+      "leaves",
+      "goes",
+      "departs",
+      "sails",
+      "is leaving",
+      "'s leaving",
+      "will leave",
+      "'ll leave"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "leave?",
+      "train",
+      "does",
+      "What",
+      "the",
+      "time"
+     ],
+     "correctOrder": [
+      "What",
+      "time",
+      "does",
+      "the",
+      "train",
+      "leave?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds like a timetable?",
+     "options": [
+      "We're kicking off at three.",
+      "I'm going to kick off at three.",
+      "The match kicks off at three.",
+      "I'll kick off at three."
+     ],
+     "correctAnswer": "The match kicks off at three."
+    },
+    {
+     "type": "gapFill",
+     "template": "What _____ you doing tonight? Anything fun?",
+     "correctAnswers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Ugh, I forgot my wallet. B: No problem, I ___ for coffee.",
+     "options": [
+      "pay",
+      "paid",
+      "am going to pay",
+      "'ll pay"
+     ],
+     "correctAnswer": "'ll pay"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "A timetable at the station",
+       "right": "The 8:15 arrives at 9:02."
+      },
+      {
+       "left": "A plan with a friend",
+       "right": "We're having lunch at noon."
+      },
+      {
+       "left": "A promise",
+       "right": "I'll text you when I land."
+      },
+      {
+       "left": "Evidence right now",
+       "right": "The baby's going to fall asleep."
+      },
+      {
+       "left": "A decision on the spot",
+       "right": "Fine, I'll take the stairs."
+      }
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "My yoga class _____ at seven on Monday, and on Tuesday I _____ my grandmother for lunch. The farmers' market _____ at eight on Wednesday.",
+     "wordBank": [
+      "starts",
+      "'m visiting",
+      "opens",
+      "visit",
+      "'m starting"
+     ],
+     "correctAnswers": [
+      "starts",
+      "'m visiting",
+      "opens"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Predictions",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Predictions",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Prediction is very difficult, especially if it's about the future. (Danish saying, often credited to Niels Bohr)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "For a casual guess about the future, the kind that naturally follows I think, use will. If there's a clear reason for the guess, use be going to. Going to also brings in intentions and plans that are already decided. Will is also the strongest modal of certainty: the speaker is sure.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb predicted from evidence.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "think",
+       "feedback": "The opinion verb that invites will.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "bride",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "will",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "cry,",
+       "feedback": "A guess after I think: will.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "look",
+       "feedback": "The evidence is coming. Choose the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "groom:",
+       "feedback": "A noun. Pale.",
+       "correct": false
+      },
+      {
+       "text": "he's",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "Part of going to. Choose the verb after it.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the predicted verb.",
+       "correct": false
+      },
+      {
+       "text": "faint.",
+       "feedback": "Evidence: look at him. going to.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "faint."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I think the new phone ___ really well.",
+     "options": [
+      "is selling",
+      "sells",
+      "will sell",
+      "is going to selling"
+     ],
+     "correctAnswer": "will sell"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Form"
+     ],
+     "rows": [
+      {
+       "header": "The ice is cracking! He ___ fall in.",
+       "blanks": [
+        "'s going to"
+       ]
+      },
+      {
+       "header": "I think you ___ like my cousin.",
+       "blanks": [
+        "'ll"
+       ]
+      },
+      {
+       "header": "Look at that line. We ___ miss the movie.",
+       "blanks": [
+        "'re going to"
+       ]
+      },
+      {
+       "header": "Don't worry, it ___ be fine.",
+       "blanks": [
+        "'ll"
+       ]
+      },
+      {
+       "header": "My hands are shaking. I ___ drop it!",
+       "blanks": [
+        "'m going to"
+       ]
+      },
+      {
+       "header": "I'm sure they ___ love the cake.",
+       "blanks": [
+        "'ll"
+       ]
+      }
+     ],
+     "tokens": [
+      "'s going to",
+      "'ll",
+      "'ll",
+      "'ll",
+      "'re going to",
+      "'m going to"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "It's 98 to 60 with one minute left. The home team _____ win.",
+     "correctAnswers": [
+      "is going to",
+      "'s going to",
+      "is gonna",
+      "will",
+      "'ll",
+      "is definitely going to",
+      "will definitely",
+      "is sure to",
+      "is bound to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The doorbell rings. That ___ the delivery guy.",
+     "options": [
+      "is being",
+      "'ll be",
+      "be",
+      "was"
+     ],
+     "correctAnswer": "'ll be"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "probably",
+      "she'll",
+      "I",
+      "win.",
+      "think"
+     ],
+     "correctOrder": [
+      "I",
+      "think",
+      "she'll",
+      "probably",
+      "win."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds natural in speech?",
+     "options": [
+      "I think it'll snow.",
+      "I think it will to snow.",
+      "I think it'll snows.",
+      "I think it wills snow."
+     ],
+     "correctAnswer": "I think it'll snow."
+    },
+    {
+     "type": "gapFill",
+     "template": "Careful with that ladder! You're _____ to fall!",
+     "correctAnswers": [
+      "going"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I'm sure he'll call.",
+       "right": "a feeling"
+      },
+      {
+       "left": "She's packed her bags. She's going to leave him.",
+       "right": "a decision already made"
+      },
+      {
+       "left": "That'll be Grandma at the door.",
+       "right": "certainty"
+      },
+      {
+       "left": "Look out, the bus is going to splash us!",
+       "right": "evidence you can see"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a prediction from evidence?",
+     "options": [
+      "I think he'll fall asleep.",
+      "He falls asleep at ten.",
+      "He'll fall asleep, I promise.",
+      "His eyes are closing. He's going to fall asleep."
+     ],
+     "correctAnswer": "His eyes are closing. He's going to fall asleep."
+    }
+   ]
+  },
+  {
+   "title": "Shall",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Shall",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Shall I compare thee to a summer's day? (Shakespeare, Sonnet 18)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Shall has a formal flavor, often used in romantic, formal or legal settings. Its contracted negative sounds so ungrammatical that it shall not be written here. In the first person, it makes polite suggestions; in the second or third person, it sounds like legalese.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that turns this into legalese.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Clause",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "9:",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "The",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "tenant",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "shall",
+       "feedback": "The legal voice: a duty, not a prediction.",
+       "correct": true
+      },
+      {
+       "text": "not",
+       "feedback": "It makes it negative. The legal voice is the word before it.",
+       "correct": false
+      },
+      {
+       "text": "keep",
+       "feedback": "The root after shall.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "goat",
+       "feedback": "A noun. Also a story.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the legal word.",
+       "correct": false
+      },
+      {
+       "text": "balcony.",
+       "feedback": "Not the legal word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "shall"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's hot in here. ___ I open the window?",
+     "options": [
+      "Shall",
+      "Do",
+      "Am",
+      "Will"
+     ],
+     "correctAnswer": "Shall"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Shall makes"
+     ],
+     "rows": [
+      {
+       "header": "Shall we order dessert?",
+       "blanks": [
+        "a suggestion"
+       ]
+      },
+      {
+       "header": "Shall I carry that?",
+       "blanks": [
+        "an offer"
+       ]
+      },
+      {
+       "header": "The seller shall deliver the goods.",
+       "blanks": [
+        "a legal duty"
+       ]
+      },
+      {
+       "header": "You shall go to the ball!",
+       "blanks": [
+        "a promise"
+       ]
+      },
+      {
+       "header": "The parties shall keep this confidential.",
+       "blanks": [
+        "a legal duty"
+       ]
+      }
+     ],
+     "tokens": [
+      "a promise",
+      "an offer",
+      "a legal duty",
+      "a legal duty",
+      "a suggestion"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ you give me a hand with this box? It weighs a ton.",
+     "correctAnswers": [
+      "Will",
+      "Would",
+      "Can",
+      "Could"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a prediction?",
+     "options": [
+      "Shall I turn on the light?",
+      "It'll be dark by six.",
+      "Will you turn on the light?",
+      "The tenant shall pay the bill."
+     ],
+     "correctAnswer": "It'll be dark by six."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "dinner?",
+      "you",
+      "be",
+      "Will",
+      "for",
+      "home"
+     ],
+     "correctOrder": [
+      "Will",
+      "you",
+      "be",
+      "home",
+      "for",
+      "dinner?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question asks if someone is willing, not what will happen?",
+     "options": [
+      "Will it rain tomorrow?",
+      "Will the train be late?",
+      "Will you pass the salt?",
+      "Will she be there?"
+     ],
+     "correctAnswer": "Will you pass the salt?"
+    },
+    {
+     "type": "gapFill",
+     "template": "I promise I _____ never borrow your car without asking again.",
+     "correctAnswers": [
+      "will",
+      "'ll",
+      "shall"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Shall we?",
+       "right": "Let's go."
+      },
+      {
+       "left": "Shall I?",
+       "right": "Do you want me to?"
+      },
+      {
+       "left": "The tenant shall pay.",
+       "right": "They must."
+      },
+      {
+       "left": "Shan't!",
+       "right": "I won't! (old-fashioned and cheeky)"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Let's get pizza, ___ we?",
+     "options": [
+      "will",
+      "do",
+      "don't",
+      "shall"
+     ],
+     "correctAnswer": "shall"
+    }
+   ]
+  },
+  {
+   "title": "be about to: the next second",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "vertical",
+     "instructions": [
+      {
+       "text": "be about to: the next second",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Be about to puts the future right at the edge of now. It doesn't take time words like tomorrow or soon; the closeness is already built in. In the negative, it becomes a refusal.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the sentences that sound right.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The movie is about to start.",
+       "feedback": "The next second.",
+       "correct": true
+      },
+      {
+       "text": "The movie is about to start tomorrow.",
+       "feedback": "about to takes no time words.",
+       "correct": false
+      },
+      {
+       "text": "I was about to call you.",
+       "feedback": "Almost happened.",
+       "correct": true
+      },
+      {
+       "text": "She's about to sneezing.",
+       "feedback": "to + root: about to sneeze.",
+       "correct": false
+      },
+      {
+       "text": "I'm not about to lend him money again.",
+       "feedback": "A refusal.",
+       "correct": true
+      },
+      {
+       "text": "We're about to eat. Join us!",
+       "feedback": "The next second.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "I was about to call you.",
+      "I'm not about to lend him money again.",
+      "The movie is about to start.",
+      "We're about to eat. Join us!"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Shh! The magician ___ make the rabbit disappear.",
+     "options": [
+      "about to",
+      "is about",
+      "will about to",
+      "is about to"
+     ],
+     "correctAnswer": "is about to"
+    },
+    {
+     "type": "gapFill",
+     "template": "I was _____ to text you when your message arrived.",
+     "correctAnswers": [
+      "about",
+      "just about",
+      "going"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Meaning"
+     ],
+     "rows": [
+      {
+       "header": "The plane is about to land.",
+       "blanks": [
+        "the next moment"
+       ]
+      },
+      {
+       "header": "I'm not about to quit.",
+       "blanks": [
+        "a refusal"
+       ]
+      },
+      {
+       "header": "I was about to leave when you called.",
+       "blanks": [
+        "nearly happened"
+       ]
+      },
+      {
+       "header": "The volcano is about to erupt!",
+       "blanks": [
+        "the next moment"
+       ]
+      },
+      {
+       "header": "He's not about to say sorry.",
+       "blanks": [
+        "a refusal"
+       ]
+      }
+     ],
+     "tokens": [
+      "a refusal",
+      "a refusal",
+      "the next moment",
+      "nearly happened",
+      "the next moment"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm not about to pay twenty dollars for a sandwich. This means...",
+     "options": [
+      "I refuse to.",
+      "I'm going to pay in a minute.",
+      "I already paid.",
+      "I might pay later."
+     ],
+     "correctAnswer": "I refuse to."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "give",
+      "about",
+      "I",
+      "up.",
+      "to",
+      "was"
+     ],
+     "correctOrder": [
+      "I",
+      "was",
+      "about",
+      "to",
+      "give",
+      "up."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Grab the popcorn. The game is about to _____.",
+     "correctAnswers": [
+      "start",
+      "begin",
+      "kick off",
+      "get going",
+      "get started",
+      "restart",
+      "resume"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The future in the past",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "The future in the past",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Stand at a point in the past and look forward. Was going to gives the plan, and usually says it didn't happen. Would gives the prediction as it looked back then. The future didn't change; your standpoint did.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the plan that fell through.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "going",
+       "feedback": "Part of the plan. Choose the verb after it.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "elope",
+       "feedback": "The plan: were going to elope. It didn't happen.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "Vegas,",
+       "feedback": "A place. Still there.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "heat",
+       "feedback": "A noun. 45 degrees.",
+       "correct": false
+      },
+      {
+       "text": "would've",
+       "feedback": "would + have: what would have happened, seen from back then.",
+       "correct": false
+      },
+      {
+       "text": "baked",
+       "feedback": "The V3 after would have.",
+       "correct": false
+      },
+      {
+       "text": "us",
+       "feedback": "Not the plan.",
+       "correct": false
+      },
+      {
+       "text": "all.",
+       "feedback": "Not the plan.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "elope"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I ___ call you, but my battery died.",
+     "options": [
+      "am going to",
+      "was going to",
+      "will",
+      "would going to"
+     ],
+     "correctAnswer": "was going to"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "It shows"
+     ],
+     "rows": [
+      {
+       "header": "I was going to bake a cake, but I ran out of eggs.",
+       "blanks": [
+        "a plan that didn't happen"
+       ]
+      },
+      {
+       "header": "She knew she would get the job.",
+       "blanks": [
+        "a prediction back then"
+       ]
+      },
+      {
+       "header": "They were going to buy a boat.",
+       "blanks": [
+        "a plan that didn't happen"
+       ]
+      },
+      {
+       "header": "He said it would be easy.",
+       "blanks": [
+        "a prediction back then"
+       ]
+      },
+      {
+       "header": "I thought you'd never ask.",
+       "blanks": [
+        "a prediction back then"
+       ]
+      }
+     ],
+     "tokens": [
+      "a plan that didn't happen",
+      "a prediction back then",
+      "a prediction back then",
+      "a plan that didn't happen",
+      "a prediction back then"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Back in 2010, nobody knew the phone ___ change everything.",
+     "options": [
+      "will",
+      "changes",
+      "is going to",
+      "would"
+     ],
+     "correctAnswer": "would"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "going",
+      "were",
+      "We",
+      "to",
+      "abroad.",
+      "move"
+     ],
+     "correctOrder": [
+      "We",
+      "were",
+      "going",
+      "to",
+      "move",
+      "abroad."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I was going to quit smoking. What probably happened?",
+     "options": [
+      "I didn't quit.",
+      "I quit.",
+      "I'll quit tomorrow.",
+      "I never smoked."
+     ],
+     "correctAnswer": "I didn't quit."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I'll be late.",
+       "right": "She said she'd be late."
+      },
+      {
+       "left": "It's going to snow.",
+       "right": "They said it was going to snow."
+      },
+      {
+       "left": "We'll never forget you.",
+       "right": "They swore they'd never forget us."
+      },
+      {
+       "left": "I'm going to win.",
+       "right": "He was sure he was going to win."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "be to, be due to: the timetable voice",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "be to, be due to: the timetable voice",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "News, rules and official plans use be to for arrangements made by someone in charge. It sounds formal, and a little like an order. Be due to is about schedules. Both live in headlines and announcements, where someone else has already decided the future.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that turn this into a headline.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Pop star",
+       "feedback": "The subject. Famous.",
+       "correct": false
+      },
+      {
+       "text": "is to",
+       "feedback": "be to: someone has decided. Pure headline.",
+       "correct": true
+      },
+      {
+       "text": "marry",
+       "feedback": "The root after be to.",
+       "correct": false
+      },
+      {
+       "text": "her bodyguard",
+       "feedback": "The lucky man.",
+       "correct": false
+      },
+      {
+       "text": "in secret ceremony.",
+       "feedback": "Not so secret now.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "is to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The flight ___ land at 6:40.",
+     "options": [
+      "is due",
+      "due to",
+      "is due to",
+      "is due landing"
+     ],
+     "correctAnswer": "is due to"
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Sounds like"
+     ],
+     "rows": [
+      {
+       "header": "You are to wait here until called.",
+       "blanks": [
+        "an order"
+       ]
+      },
+      {
+       "header": "The report is due on Friday.",
+       "blanks": [
+        "a schedule"
+       ]
+      },
+      {
+       "header": "The minister is to visit Japan.",
+       "blanks": [
+        "a headline"
+       ]
+      },
+      {
+       "header": "Rent is due on the first.",
+       "blanks": [
+        "a schedule"
+       ]
+      },
+      {
+       "header": "Guests are not to feed the penguins.",
+       "blanks": [
+        "an order"
+       ]
+      }
+     ],
+     "tokens": [
+      "an order",
+      "an order",
+      "a schedule",
+      "a schedule",
+      "a headline"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The baby is _____ in March, so we're painting the nursery.",
+     "correctAnswers": [
+      "due"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds like an order?",
+     "options": [
+      "You're due back by midnight.",
+      "You're coming back by midnight.",
+      "You might be back by midnight.",
+      "You are to be back by midnight."
+     ],
+     "correctAnswer": "You are to be back by midnight."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "close",
+      "The",
+      "for",
+      "bridge",
+      "repairs.",
+      "is",
+      "to"
+     ],
+     "correctOrder": [
+      "The",
+      "bridge",
+      "is",
+      "to",
+      "close",
+      "for",
+      "repairs."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Passengers are _____ keep their seat belts fastened.",
+     "correctAnswers": [
+      "to",
+      "asked to",
+      "required to",
+      "expected to",
+      "told to",
+      "reminded to",
+      "supposed to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The bus is due to leave at 9:10. Which one also works?",
+     "options": [
+      "The bus leaves at 9:10.",
+      "The bus will leaving at 9:10.",
+      "The bus is leave at 9:10.",
+      "The bus is leaving to 9:10."
+     ],
+     "correctAnswer": "The bus leaves at 9:10."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Mayor to resign",
+       "right": "The mayor is going to resign."
+      },
+      {
+       "left": "Talks due to resume Monday",
+       "right": "The talks will start again on Monday."
+      },
+      {
+       "left": "Couple to wed in June",
+       "right": "The couple is getting married in June."
+      },
+      {
+       "left": "Rail strike to end",
+       "right": "The rail strike is ending."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What's missing from the headline Mayor to resign?",
+     "options": [
+      "will",
+      "has",
+      "going",
+      "is"
+     ],
+     "correctAnswer": "is"
+    }
+   ]
+  },
+  {
+   "title": "The Vanishing Will",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "The Vanishing Will",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If you build it, he will come. (Field of Dreams, 1989)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "At its core, will is a modal of willingness and certainty, not a pure tense marker. When if, when, as soon as, until and before build sentences about the future, the clause they start takes the present simple, and will stays in the main clause. Sometimes the main clause is cut off completely, leaving the time clause to imply what comes next.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that lost its will.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'll",
+       "feedback": "will stays in the main clause.",
+       "correct": false
+      },
+      {
+       "text": "text",
+       "feedback": "The root after will.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not the verb that lost its will.",
+       "correct": false
+      },
+      {
+       "text": "as",
+       "feedback": "Not the verb that lost its will.",
+       "correct": false
+      },
+      {
+       "text": "soon",
+       "feedback": "Part of as soon as, the word that makes will vanish.",
+       "correct": false
+      },
+      {
+       "text": "as",
+       "feedback": "Not the verb that lost its will.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the verb that lost its will.",
+       "correct": false
+      },
+      {
+       "text": "plane",
+       "feedback": "Not the verb that lost its will.",
+       "correct": false
+      },
+      {
+       "text": "lands.",
+       "feedback": "After as soon as, the present simple. The will vanished.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "lands."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Call me when you ___ home.",
+     "options": [
+      "will get",
+      "get",
+      "got",
+      "getting"
+     ],
+     "correctAnswer": "get"
+    },
+    {
+     "type": "gapFill",
+     "template": "We'll start the meeting as soon as everyone _____.",
+     "correctAnswers": [
+      "arrives",
+      "gets here",
+      "is here",
+      "shows up",
+      "comes",
+      "turns up",
+      "sits down",
+      "is ready"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "Before you _____, check the stove. If the cat _____ out, I'll never forgive you. Text me when you _____.",
+     "wordBank": [
+      "leave",
+      "gets",
+      "arrive",
+      "will leave",
+      "will get"
+     ],
+     "correctAnswers": [
+      "leave",
+      "gets",
+      "arrive"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "until",
+      "stops",
+      "I'll",
+      "it",
+      "wait",
+      "raining."
+     ],
+     "correctOrder": [
+      "I'll",
+      "wait",
+      "until",
+      "it",
+      "stops",
+      "raining."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "As soon as you're ready... Why can the sentence stop there?",
+     "options": [
+      "The listener can guess what comes next.",
+      "will is hiding at the end.",
+      "It's a mistake.",
+      "It's a question."
+     ],
+     "correctAnswer": "The listener can guess what comes next."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "I'll lend you my bike",
+       "right": "as long as you bring it back."
+      },
+      {
+       "left": "We'll eat",
+       "right": "when everyone sits down."
+      },
+      {
+       "left": "The cake won't rise",
+       "right": "if you open the oven."
+      },
+      {
+       "left": "She'll be furious",
+       "right": "if she finds out."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If it snows tonight, schools ___ closed tomorrow.",
+     "options": [
+      "are being",
+      "be",
+      "will be",
+      "were"
+     ],
+     "correctAnswer": "will be"
+    }
+   ]
+  },
+  {
+   "title": "Volition Comes Back",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Volition Comes Back",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Because will really means willingness, not just future time, it can sneak back into if-clauses when the speaker focuses on refusal, stubbornness or polite cooperation. In these moments, will drops its future role and goes back to its modal root.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the will that's really about willingness.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the willing will.",
+       "correct": false
+      },
+      {
+       "text": "you'll",
+       "feedback": "Polite cooperation: are you willing to sign? So will can stay in the if-clause.",
+       "correct": true
+      },
+      {
+       "text": "sign",
+       "feedback": "The root after will.",
+       "correct": false
+      },
+      {
+       "text": "here,",
+       "feedback": "Not the willing will.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "The main clause: a plain promise.",
+       "correct": false
+      },
+      {
+       "text": "bring",
+       "feedback": "Not the willing will.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the willing will.",
+       "correct": false
+      },
+      {
+       "text": "keys.",
+       "feedback": "A noun. Shiny.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "you'll"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If he won't listen, there's nothing I can do. What does won't mean here?",
+     "options": [
+      "He can't hear.",
+      "He isn't there yet.",
+      "He refuses.",
+      "He'll listen later."
+     ],
+     "correctAnswer": "He refuses."
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "will means"
+     ],
+     "rows": [
+      {
+       "header": "The car won't start.",
+       "blanks": [
+        "refusal"
+       ]
+      },
+      {
+       "header": "If you'll take a seat, the doctor will see you.",
+       "blanks": [
+        "polite request"
+       ]
+      },
+      {
+       "header": "She will leave her socks everywhere!",
+       "blanks": [
+        "stubborn habit"
+       ]
+      },
+      {
+       "header": "My laptop won't turn on.",
+       "blanks": [
+        "refusal"
+       ]
+      },
+      {
+       "header": "If you'll excuse me, I need to take this call.",
+       "blanks": [
+        "polite request"
+       ]
+      }
+     ],
+     "tokens": [
+      "refusal",
+      "polite request",
+      "polite request",
+      "refusal",
+      "stubborn habit"
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "The jar _____ open. Can you try?",
+     "correctAnswers": [
+      "won't",
+      "will not",
+      "just won't"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If you'll follow me... Who's probably speaking?",
+     "options": [
+      "a friend making a prediction",
+      "a hotel receptionist showing a room",
+      "someone describing a schedule",
+      "someone talking about the past"
+     ],
+     "correctAnswer": "a hotel receptionist showing a room"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "cake.",
+      "If",
+      "hold",
+      "I'll",
+      "the",
+      "you'll",
+      "door,",
+      "carry",
+      "the"
+     ],
+     "correctOrder": [
+      "If",
+      "you'll",
+      "hold",
+      "the",
+      "door,",
+      "I'll",
+      "carry",
+      "the",
+      "cake."
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "My toddler _____ eat anything green. Believe me, I've tried.",
+     "correctAnswers": [
+      "won't",
+      "will not",
+      "refuses to",
+      "doesn't",
+      "just won't",
+      "never will",
+      "will never"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses will for a refusal?",
+     "options": [
+      "The door will open at nine.",
+      "I'll open the door.",
+      "If you open the door, it'll be cold.",
+      "The door won't open."
+     ],
+     "correctAnswer": "The door won't open."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "She will sing in the shower at 6 a.m.",
+       "right": "She always does it, and it's annoying."
+      },
+      {
+       "left": "Will you marry me?",
+       "right": "Are you willing?"
+      },
+      {
+       "left": "The engine won't start.",
+       "right": "It refuses to work."
+      },
+      {
+       "left": "If you'll sign here, we're done.",
+       "right": "Please sign here."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where does will come from?",
+     "options": [
+      "the present simple",
+      "the verb be",
+      "going to",
+      "an old word for wanting"
+     ],
+     "correctAnswer": "an old word for wanting"
+    }
+   ]
   }
  ]
 }
