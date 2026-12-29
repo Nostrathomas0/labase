@@ -1,0 +1,1758 @@
+{
+ "id": "en-grammar-g2-comparatives",
+ "title": "Comparatives & superlatives",
+ "topic": "Comparatives & superlatives",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Faster, higher, stronger. (Olympic motto)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "To measure two or more nouns against each other, adjectives have special forms. The comparative goes with than. The superlative picks out the single top or bottom of a group, usually with the. Short adjectives take -er and -est; longer ones take more and most, mostly so the sound doesn't pile up after the stressed syllable.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the comparing words.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "cat",
+       "feedback": "Champion napper.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "fatter",
+       "feedback": "The comparative: two things.",
+       "correct": true
+      },
+      {
+       "text": "than",
+       "feedback": "The word that links the two.",
+       "correct": true
+      },
+      {
+       "text": "your",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "dog,",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "he's",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "laziest",
+       "feedback": "The superlative: top of the group.",
+       "correct": true
+      },
+      {
+       "text": "animal",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not a comparing word.",
+       "correct": false
+      },
+      {
+       "text": "Europe.",
+       "feedback": "A big group to win.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "fatter",
+      "laziest",
+      "than"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Adjective",
+      "Comparative",
+      "Superlative"
+     ],
+     "rows": [
+      {
+       "header": "tall",
+       "blanks": [
+        "taller",
+        "the tallest"
+       ]
+      },
+      {
+       "header": "big",
+       "blanks": [
+        "bigger",
+        "the biggest"
+       ]
+      },
+      {
+       "header": "happy",
+       "blanks": [
+        "happier",
+        "the happiest"
+       ]
+      },
+      {
+       "header": "good",
+       "blanks": [
+        "better",
+        "the best"
+       ]
+      },
+      {
+       "header": "expensive",
+       "blanks": [
+        "more expensive",
+        "the most expensive"
+       ]
+      },
+      {
+       "header": "bad",
+       "blanks": [
+        "worse",
+        "the worst"
+       ]
+      }
+     ],
+     "tokens": [
+      "taller",
+      "more expensive",
+      "happier",
+      "better",
+      "bigger",
+      "the best",
+      "worse",
+      "the worst",
+      "the happiest",
+      "the tallest",
+      "the most expensive",
+      "the biggest"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one compares two things?",
+     "options": [
+      "Coffee is the strongest.",
+      "Coffee is stronger than tea.",
+      "Coffee is strong.",
+      "Coffee is as strong."
+     ],
+     "correctAnswer": "Coffee is stronger than tea."
+    },
+    {
+     "type": "gapFill",
+     "template": "Mount Everest is the _____ (high) mountain in the world.",
+     "correctAnswers": [
+      "highest"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "see",
+       "right": "seen"
+      },
+      {
+       "left": "take",
+       "right": "taken"
+      },
+      {
+       "left": "come",
+       "right": "come"
+      },
+      {
+       "left": "say",
+       "right": "said"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which is the largest ocean?",
+     "options": [
+      "the Atlantic",
+      "the Indian",
+      "the Pacific",
+      "the Arctic"
+     ],
+     "correctAnswer": "the Pacific"
+    },
+    {
+     "type": "gapFill",
+     "template": "My brother is two years _____ than me.",
+     "correctAnswers": [
+      "older",
+      "younger"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "This pizza is amazing! It's the best I've ___ had.",
+     "options": [
+      "never",
+      "yet",
+      "since",
+      "ever"
+     ],
+     "correctAnswer": "ever"
+    }
+   ]
+  },
+  {
+   "title": "Forming them: -er, -est, more, most",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Forming them: -er, -est, more, most",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Curiouser and curiouser! (Lewis Carroll, Alice in Wonderland, 1865)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Short adjectives add -er and -est. One vowel and one consonant at the end doubles the consonant; a final -y becomes -i, and two-syllable adjectives ending in -y still take -er. Other long adjectives take more and most.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the comparatives.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It's",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "getting",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "hotter,",
+       "feedback": "hot > hotter: double the t.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "beach",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "busier,",
+       "feedback": "busy > busier: y to i.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "ice",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "cream",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not a comparative.",
+       "correct": false
+      },
+      {
+       "text": "more",
+       "feedback": "Long adjective: more expensive.",
+       "correct": true
+      },
+      {
+       "text": "expensive.",
+       "feedback": "The adjective. more does the comparing.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "busier,",
+      "hotter,",
+      "more"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Adjective",
+      "Comparative",
+      "Rule"
+     ],
+     "rows": [
+      {
+       "header": "hot",
+       "blanks": [
+        "hotter",
+        "double the last letter"
+       ]
+      },
+      {
+       "header": "busy",
+       "blanks": [
+        "busier",
+        "y to -ier"
+       ]
+      },
+      {
+       "header": "cold",
+       "blanks": [
+        "colder",
+        "add -er"
+       ]
+      },
+      {
+       "header": "nice",
+       "blanks": [
+        "nicer",
+        "add -r"
+       ]
+      },
+      {
+       "header": "famous",
+       "blanks": [
+        "more famous",
+        "more + long adjective"
+       ]
+      },
+      {
+       "header": "thin",
+       "blanks": [
+        "thinner",
+        "double the last letter"
+       ]
+      }
+     ],
+     "tokens": [
+      "add -r",
+      "nicer",
+      "thinner",
+      "y to -ier",
+      "busier",
+      "colder",
+      "more + long adjective",
+      "double the last letter",
+      "double the last letter",
+      "add -er",
+      "more famous",
+      "hotter"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "happyer",
+      "happier",
+      "happer",
+      "happiest-er"
+     ],
+     "correctAnswer": "happier"
+    },
+    {
+     "type": "gapFill",
+     "template": "This puzzle is _____ (easy) than the last one.",
+     "correctAnswers": [
+      "easier"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "the beautifullest",
+      "the most beautifulest",
+      "the more beautiful",
+      "the most beautiful"
+     ],
+     "correctAnswer": "the most beautiful"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "write",
+       "right": "written"
+      },
+      {
+       "left": "eat",
+       "right": "eaten"
+      },
+      {
+       "left": "fly",
+       "right": "flown"
+      },
+      {
+       "left": "break",
+       "right": "broken"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: I have never _____ (swim) in the ocean.",
+     "correctAnswers": [
+      "swum"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which planet is closest to the Sun?",
+     "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Earth"
+     ],
+     "correctAnswer": "Mercury"
+    }
+   ]
+  },
+  {
+   "title": "Irregular forms: good, bad, far, old",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Irregular forms: good, bad, far, old",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Better late than never. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Good and bad don't follow the rules: better, best, worse, worst. A few others split. Farther is for distance; further covers distance too, and also means more, as in further information. Old keeps older for most things, but family can take elder and eldest before the noun.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the irregular forms.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "cooking",
+       "feedback": "A gerund. Tragic.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "bad,",
+       "feedback": "The base form.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "sister's",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "worse,",
+       "feedback": "bad > worse.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "Dad's",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not an irregular form.",
+       "correct": false
+      },
+      {
+       "text": "worst.",
+       "feedback": "bad > worst.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "worse,",
+      "worst."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Adjective",
+      "Comparative",
+      "Superlative"
+     ],
+     "rows": [
+      {
+       "header": "good",
+       "blanks": [
+        "better",
+        "the best"
+       ]
+      },
+      {
+       "header": "bad",
+       "blanks": [
+        "worse",
+        "the worst"
+       ]
+      },
+      {
+       "header": "far",
+       "blanks": [
+        "further",
+        "the furthest"
+       ]
+      },
+      {
+       "header": "little",
+       "blanks": [
+        "less",
+        "the least"
+       ]
+      },
+      {
+       "header": "much",
+       "blanks": [
+        "more",
+        "the most"
+       ]
+      },
+      {
+       "header": "old (family)",
+       "blanks": [
+        "elder",
+        "the eldest"
+       ]
+      }
+     ],
+     "tokens": [
+      "the most",
+      "better",
+      "elder",
+      "the furthest",
+      "the least",
+      "the eldest",
+      "less",
+      "further",
+      "the best",
+      "more",
+      "the worst",
+      "worse"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "This is the ___ day of my life!",
+     "options": [
+      "goodest",
+      "best",
+      "most good",
+      "better"
+     ],
+     "correctAnswer": "best"
+    },
+    {
+     "type": "gapFill",
+     "template": "I feel _____ today than yesterday; the medicine is working.",
+     "correctAnswers": [
+      "better",
+      "much better",
+      "a lot better"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "For more information, read the ___ details below.",
+     "options": [
+      "farther",
+      "farer",
+      "more far",
+      "further"
+     ],
+     "correctAnswer": "further"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "go",
+       "right": "gone"
+      },
+      {
+       "left": "be",
+       "right": "been"
+      },
+      {
+       "left": "do",
+       "right": "done"
+      },
+      {
+       "left": "have",
+       "right": "had"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: How's your cold? B: ___, actually. Worse than yesterday.",
+     "options": [
+      "Badder",
+      "More bad",
+      "Not great",
+      "Worst"
+     ],
+     "correctAnswer": "Not great"
+    },
+    {
+     "type": "gapFill",
+     "template": "My _____ sister lives in Seoul.",
+     "correctAnswers": [
+      "elder",
+      "older",
+      "big",
+      "younger",
+      "little"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "as...as, less and not as...as",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "as...as, less and not as...as",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "As cool as a cucumber. (English idiom)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When two things come out equal, wrap the plain adjective in as...as. A multiplier in front measures the gap: twice as, half as. Comparing downward, less and least work with any adjective, but speech usually reaches for not as...as, which sounds softer and more natural.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that wrap the adjective.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the wrapping word.",
+       "correct": false
+      },
+      {
+       "text": "dad",
+       "feedback": "Not the wrapping word.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the wrapping word.",
+       "correct": false
+      },
+      {
+       "text": "as",
+       "feedback": "as...as: equal. The adjective stays plain.",
+       "correct": true
+      },
+      {
+       "text": "stubborn",
+       "feedback": "The adjective inside. Plain, no -er.",
+       "correct": false
+      },
+      {
+       "text": "as",
+       "feedback": "as...as: equal. The adjective stays plain.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "Not the wrapping word.",
+       "correct": false
+      },
+      {
+       "text": "grandpa,",
+       "feedback": "Not the wrapping word.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the wrapping word.",
+       "correct": false
+      },
+      {
+       "text": "not",
+       "feedback": "not as: comparing downward.",
+       "correct": false
+      },
+      {
+       "text": "as",
+       "feedback": "as...as: equal. The adjective stays plain.",
+       "correct": true
+      },
+      {
+       "text": "loud.",
+       "feedback": "Plain adjective.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "as"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Means",
+      "Sounds"
+     ],
+     "rows": [
+      {
+       "header": "It's as cold as yesterday.",
+       "blanks": [
+        "the same",
+        "everyday"
+       ]
+      },
+      {
+       "header": "It's not as cold as yesterday.",
+       "blanks": [
+        "less cold",
+        "everyday"
+       ]
+      },
+      {
+       "header": "It's less cold than yesterday.",
+       "blanks": [
+        "less cold",
+        "stiff"
+       ]
+      },
+      {
+       "header": "It's twice as expensive.",
+       "blanks": [
+        "double",
+        "everyday"
+       ]
+      },
+      {
+       "header": "It's the least interesting part.",
+       "blanks": [
+        "the lowest",
+        "everyday"
+       ]
+      }
+     ],
+     "tokens": [
+      "less cold",
+      "everyday",
+      "stiff",
+      "everyday",
+      "double",
+      "the same",
+      "less cold",
+      "everyday",
+      "the lowest",
+      "everyday"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My phone is as ___ as yours.",
+     "options": [
+      "older",
+      "oldest",
+      "more old",
+      "old"
+     ],
+     "correctAnswer": "old"
+    },
+    {
+     "type": "gapFill",
+     "template": "The second movie wasn't as good _____ the first.",
+     "correctAnswers": [
+      "as"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is it cold out? B: Not ___ yesterday.",
+     "options": [
+      "as cold as",
+      "colder than",
+      "as colder as",
+      "so cold that"
+     ],
+     "correctAnswer": "as cold as"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "begin",
+       "right": "begun"
+      },
+      {
+       "left": "drink",
+       "right": "drunk"
+      },
+      {
+       "left": "ring",
+       "right": "rung"
+      },
+      {
+       "left": "sing",
+       "right": "sung"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "A Ferrari is about ten times as expensive _____ a Fiat.",
+     "correctAnswers": [
+      "as"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Moon is about a quarter as wide ___ the Earth.",
+     "options": [
+      "than",
+      "like",
+      "as",
+      "so"
+     ],
+     "correctAnswer": "as"
+    }
+   ]
+  },
+  {
+   "title": "Growing and linked change: bigger and bigger, the more... the better",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Growing and linked change: bigger and bigger, the more... the better",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The bigger they are, the harder they fall. (boxing saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Say the comparative twice and the change keeps going; long adjectives double the more, not the adjective. Two comparatives, each with the, tie two changes together: one rises, the other follows. Short versions with no verb at all are everywhere in speech.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the comparative that keeps growing.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "line",
+       "feedback": "A noun. Endless.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "longer",
+       "feedback": "Said twice: the change keeps going.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "longer,",
+       "feedback": "Said twice: the change keeps going.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "kids",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "Not the growing comparative.",
+       "correct": false
+      },
+      {
+       "text": "louder.",
+       "feedback": "A comparative, but only once.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "longer",
+      "longer,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Start",
+      "Finish",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "The more you practice,",
+       "blanks": [
+        "the better you get.",
+        "one rises, the other follows"
+       ]
+      },
+      {
+       "header": "The sooner,",
+       "blanks": [
+        "the better.",
+        "do it soon"
+       ]
+      },
+      {
+       "header": "The bigger they are,",
+       "blanks": [
+        "the harder they fall.",
+        "big things fall hard"
+       ]
+      },
+      {
+       "header": "The less you sleep,",
+       "blanks": [
+        "the worse you feel.",
+        "one drops, the other falls"
+       ]
+      }
+     ],
+     "tokens": [
+      "the better you get.",
+      "do it soon",
+      "big things fall hard",
+      "the better.",
+      "the worse you feel.",
+      "the harder they fall.",
+      "one rises, the other follows",
+      "one drops, the other falls"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Prices are getting ___.",
+     "options": [
+      "more and more high",
+      "highest and highest",
+      "higher and higher",
+      "high and higher"
+     ],
+     "correctAnswer": "higher and higher"
+    },
+    {
+     "type": "gapFill",
+     "template": "The more I learn, the _____ I realize I don't know.",
+     "correctAnswers": [
+      "more"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "It's getting more and more expensive.",
+      "It's getting expensiver and expensiver.",
+      "It's getting more expensive and more expensive.",
+      "It's getting the more expensive."
+     ],
+     "correctAnswer": "It's getting more and more expensive."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "know",
+       "right": "known"
+      },
+      {
+       "left": "grow",
+       "right": "grown"
+      },
+      {
+       "left": "throw",
+       "right": "thrown"
+      },
+      {
+       "left": "blow",
+       "right": "blown"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: When do you need it? B: The sooner, ___!",
+     "options": [
+      "better",
+      "the best",
+      "the better",
+      "more better"
+     ],
+     "correctAnswer": "the better"
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: The tree has _____ (grow) so much!",
+     "correctAnswers": [
+      "grown"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Grading the difference",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Grading the difference",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "It is a far, far better thing that I do, than I have ever done. (Charles Dickens, A Tale of Two Cities, 1859)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "To say how big the difference is, put a word in front of the comparative. Much, far and a lot mark big gaps; a bit, slightly and a little mark small ones. Very doesn't work here. With superlatives, use by far or easily.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that shows a big difference.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "This",
+       "feedback": "Not the big-gap word.",
+       "correct": false
+      },
+      {
+       "text": "phone",
+       "feedback": "Not the big-gap word.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the big-gap word.",
+       "correct": false
+      },
+      {
+       "text": "far",
+       "feedback": "far + comparative: a big gap.",
+       "correct": true
+      },
+      {
+       "text": "better,",
+       "feedback": "The comparative.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the big-gap word.",
+       "correct": false
+      },
+      {
+       "text": "only",
+       "feedback": "Not the big-gap word.",
+       "correct": false
+      },
+      {
+       "text": "slightly",
+       "feedback": "A small gap.",
+       "correct": false
+      },
+      {
+       "text": "cheaper.",
+       "feedback": "Not the big-gap word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "far"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "Gap",
+      "Works?"
+     ],
+     "rows": [
+      {
+       "header": "much bigger",
+       "blanks": [
+        "big",
+        "yes"
+       ]
+      },
+      {
+       "header": "a bit taller",
+       "blanks": [
+        "small",
+        "yes"
+       ]
+      },
+      {
+       "header": "very bigger",
+       "blanks": [
+        "none",
+        "no"
+       ]
+      },
+      {
+       "header": "far older",
+       "blanks": [
+        "big",
+        "yes"
+       ]
+      },
+      {
+       "header": "slightly warmer",
+       "blanks": [
+        "small",
+        "yes"
+       ]
+      },
+      {
+       "header": "by far the best",
+       "blanks": [
+        "big",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "big",
+      "yes",
+      "big",
+      "small",
+      "small",
+      "yes",
+      "big",
+      "no",
+      "none",
+      "yes",
+      "yes",
+      "yes"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The new version is ___ faster than the old one.",
+     "options": [
+      "very",
+      "much",
+      "more",
+      "most"
+     ],
+     "correctAnswer": "much"
+    },
+    {
+     "type": "gapFill",
+     "template": "It's _____ the best pizza in town.",
+     "correctAnswers": [
+      "by far",
+      "easily",
+      "definitely",
+      "probably",
+      "honestly"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is it warmer today? B: A ___ warmer, yeah.",
+     "options": [
+      "very",
+      "lot of",
+      "much more",
+      "bit"
+     ],
+     "correctAnswer": "bit"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "choose",
+       "right": "chosen"
+      },
+      {
+       "left": "freeze",
+       "right": "frozen"
+      },
+      {
+       "left": "speak",
+       "right": "spoken"
+      },
+      {
+       "left": "steal",
+       "right": "stolen"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: My wallet was _____ (steal) on the metro.",
+     "correctAnswers": [
+      "stolen"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Sun is ___ bigger than the Earth.",
+     "options": [
+      "much",
+      "slightly",
+      "a bit",
+      "very"
+     ],
+     "correctAnswer": "much"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: than I, than me, than I am",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: than I, than me, than I am",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "After than and as, formal grammar wants a subject pronoun; speech uses the object pronoun, and natives hear the formal version as stiff. The safe choice works in both: add the verb.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the pronoun that sounds stiff in speech.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She's",
+       "feedback": "Not the stiff pronoun.",
+       "correct": false
+      },
+      {
+       "text": "taller",
+       "feedback": "The comparative.",
+       "correct": false
+      },
+      {
+       "text": "than",
+       "feedback": "Not the stiff pronoun.",
+       "correct": false
+      },
+      {
+       "text": "I,",
+       "feedback": "than I: formal, and stiff out loud.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "Not the stiff pronoun.",
+       "correct": false
+      },
+      {
+       "text": "he's",
+       "feedback": "Not the stiff pronoun.",
+       "correct": false
+      },
+      {
+       "text": "taller",
+       "feedback": "The comparative.",
+       "correct": false
+      },
+      {
+       "text": "than",
+       "feedback": "Not the stiff pronoun.",
+       "correct": false
+      },
+      {
+       "text": "me.",
+       "feedback": "than me: everyday speech.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Formal",
+      "Everyday"
+     ],
+     "rows": [
+      {
+       "header": "She's taller than ___.",
+       "blanks": [
+        "I",
+        "me"
+       ]
+      },
+      {
+       "header": "He works as hard as ___.",
+       "blanks": [
+        "I do",
+        "me"
+       ]
+      },
+      {
+       "header": "They're older than ___.",
+       "blanks": [
+        "we are",
+        "us"
+       ]
+      },
+      {
+       "header": "You're faster than ___.",
+       "blanks": [
+        "he is",
+        "him"
+       ]
+      }
+     ],
+     "tokens": [
+      "me",
+      "I",
+      "we are",
+      "he is",
+      "us",
+      "I do",
+      "me",
+      "him"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one works everywhere, formal and casual?",
+     "options": [
+      "She's taller than I.",
+      "She's taller than me.",
+      "She's taller than mine.",
+      "She's taller than I am."
+     ],
+     "correctAnswer": "She's taller than I am."
+    },
+    {
+     "type": "gapFill",
+     "template": "He's older than _____ am.",
+     "correctAnswers": [
+      "I"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: You're a better cook than me! B: No way, you're better than ___! Which sounds most natural?",
+     "options": [
+      "me",
+      "I",
+      "my",
+      "mine"
+     ],
+     "correctAnswer": "me"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "lose",
+       "right": "lost"
+      },
+      {
+       "left": "find",
+       "right": "found"
+      },
+      {
+       "left": "buy",
+       "right": "bought"
+      },
+      {
+       "left": "teach",
+       "right": "taught"
+      }
+     ]
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: I've _____ (lose) my keys again.",
+     "correctAnswers": [
+      "lost"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "than",
+      "taller",
+      "She's",
+      "am.",
+      "I"
+     ],
+     "correctOrder": [
+      "She's",
+      "taller",
+      "than",
+      "I",
+      "am."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: the comparative clause",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: the comparative clause",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Objects in mirror are closer than they appear. (car mirror warning)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Than and as are really conjunctions: a clause follows them, mostly hidden. English deletes everything the listener can rebuild, often leaving one word. That's why than can still take a whole clause when it needs one.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the clause after than.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It's",
+       "feedback": "Not the clause.",
+       "correct": false
+      },
+      {
+       "text": "bigger",
+       "feedback": "The comparative.",
+       "correct": false
+      },
+      {
+       "text": "than I expected.",
+       "feedback": "A full clause after than.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "than I expected."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "After than",
+      "Clause"
+     ],
+     "rows": [
+      {
+       "header": "taller than me",
+       "blanks": [
+        "a pronoun",
+        "cut down"
+       ]
+      },
+      {
+       "header": "bigger than I expected",
+       "blanks": [
+        "a subject and verb",
+        "full"
+       ]
+      },
+      {
+       "header": "older than he looks",
+       "blanks": [
+        "a subject and verb",
+        "full"
+       ]
+      },
+      {
+       "header": "cheaper than last year",
+       "blanks": [
+        "a time phrase",
+        "cut down"
+       ]
+      },
+      {
+       "header": "faster than ever",
+       "blanks": [
+        "ever",
+        "cut down"
+       ]
+      }
+     ],
+     "tokens": [
+      "ever",
+      "cut down",
+      "a pronoun",
+      "cut down",
+      "a subject and verb",
+      "a time phrase",
+      "full",
+      "a subject and verb",
+      "cut down",
+      "full"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's colder than I thought. What follows than?",
+     "options": [
+      "a noun",
+      "an adjective",
+      "a clause",
+      "nothing"
+     ],
+     "correctAnswer": "a clause"
+    },
+    {
+     "type": "gapFill",
+     "template": "Objects in the mirror are closer than they _____.",
+     "correctAnswers": [
+      "appear",
+      "look",
+      "seem"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "think",
+       "right": "thought"
+      },
+      {
+       "left": "bring",
+       "right": "brought"
+      },
+      {
+       "left": "catch",
+       "right": "caught"
+      },
+      {
+       "left": "fight",
+       "right": "fought"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: How was the concert? B: Way better than I ___!",
+     "options": [
+      "expected",
+      "expect",
+      "expecting",
+      "expects"
+     ],
+     "correctAnswer": "expected"
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: Have you _____ (think) about it?",
+     "correctAnswers": [
+      "thought"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which is heavier: a kilo of feathers or a kilo of bricks?",
+     "options": [
+      "the bricks",
+      "They weigh the same.",
+      "the feathers",
+      "It depends."
+     ],
+     "correctAnswer": "They weigh the same."
+    }
+   ]
+  }
+ ]
+}

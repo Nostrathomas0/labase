@@ -1,0 +1,1485 @@
+{
+ "id": "en-grammar-g3-passive",
+ "title": "Passive voice",
+ "topic": "Passive voice",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Mistakes were made. (a favorite line of politicians)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In an active sentence the subject does the action; in a passive sentence the subject receives it. Choose the passive when the doer is unknown, obvious or unimportant.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the passive verb.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not part of the passive.",
+       "correct": false
+      },
+      {
+       "text": "bike",
+       "feedback": "Not part of the passive.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "be: the passive helper.",
+       "correct": true
+      },
+      {
+       "text": "stolen,",
+       "feedback": "The V3: the bike received the action.",
+       "correct": true
+      },
+      {
+       "text": "so",
+       "feedback": "Not part of the passive.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not part of the passive.",
+       "correct": false
+      },
+      {
+       "text": "borrowed",
+       "feedback": "Active: I did the borrowing.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not part of the passive.",
+       "correct": false
+      },
+      {
+       "text": "neighbor's.",
+       "feedback": "A possessive.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "stolen,",
+      "was"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Active or passive?",
+      "Doer"
+     ],
+     "rows": [
+      {
+       "header": "The dog bit the postman.",
+       "blanks": [
+        "active",
+        "the dog"
+       ]
+      },
+      {
+       "header": "The postman was bitten.",
+       "blanks": [
+        "passive",
+        "not said"
+       ]
+      },
+      {
+       "header": "Shakespeare wrote Hamlet.",
+       "blanks": [
+        "active",
+        "Shakespeare"
+       ]
+      },
+      {
+       "header": "Hamlet was written by Shakespeare.",
+       "blanks": [
+        "passive",
+        "Shakespeare"
+       ]
+      },
+      {
+       "header": "English is spoken here.",
+       "blanks": [
+        "passive",
+        "people, obviously"
+       ]
+      }
+     ],
+     "tokens": [
+      "active",
+      "not said",
+      "Shakespeare",
+      "passive",
+      "people, obviously",
+      "the dog",
+      "passive",
+      "active",
+      "passive",
+      "Shakespeare"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why use the passive in My wallet was stolen?",
+     "options": [
+      "Wallets are important.",
+      "It's more polite.",
+      "The thief is unknown.",
+      "It's the past."
+     ],
+     "correctAnswer": "The thief is unknown."
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: The window was _____ (break) last night.",
+     "correctAnswers": [
+      "broken"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "steal",
+       "right": "stolen"
+      },
+      {
+       "left": "bite",
+       "right": "bitten"
+      },
+      {
+       "left": "write",
+       "right": "written"
+      },
+      {
+       "left": "hide",
+       "right": "hidden"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Eiffel Tower ___ in 1889.",
+     "options": [
+      "built",
+      "was build",
+      "was built",
+      "has built"
+     ],
+     "correctAnswer": "was built"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Where's your car? B: Which sounds most like everyday speech?",
+     "options": [
+      "It got towed!",
+      "It was towed by the authorities.",
+      "It towed.",
+      "It has towing."
+     ],
+     "correctAnswer": "It got towed!"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "made",
+      "is",
+      "in",
+      "Italy.",
+      "This",
+      "pasta"
+     ],
+     "correctOrder": [
+      "This",
+      "pasta",
+      "is",
+      "made",
+      "in",
+      "Italy."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Form and tenses",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Form and tenses",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Rome wasn't built in a day. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The passive is be + V3. Be carries the tense and the person; the main verb freezes in its third form. To name the doer, add by, but most passive sentences don't bother. It works in every tense because only be changes: passive be is always the last auxiliary before the main verb.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that carries the tense.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the tense carrier.",
+       "correct": false
+      },
+      {
+       "text": "bridge",
+       "feedback": "Not the tense carrier.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "The first auxiliary carries the tense.",
+       "correct": true
+      },
+      {
+       "text": "been",
+       "feedback": "be, passed on as V3.",
+       "correct": false
+      },
+      {
+       "text": "closed",
+       "feedback": "The main verb, frozen in V3.",
+       "correct": false
+      },
+      {
+       "text": "since",
+       "feedback": "Not the tense carrier.",
+       "correct": false
+      },
+      {
+       "text": "Monday.",
+       "feedback": "Not the tense carrier.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "has"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Tense",
+      "Active",
+      "Passive"
+     ],
+     "rows": [
+      {
+       "header": "present",
+       "blanks": [
+        "They build houses.",
+        "Houses are built."
+       ]
+      },
+      {
+       "header": "past",
+       "blanks": [
+        "They built the bridge.",
+        "The bridge was built."
+       ]
+      },
+      {
+       "header": "present perfect",
+       "blanks": [
+        "They have fixed it.",
+        "It has been fixed."
+       ]
+      },
+      {
+       "header": "continuous",
+       "blanks": [
+        "They are painting it.",
+        "It is being painted."
+       ]
+      },
+      {
+       "header": "future",
+       "blanks": [
+        "They will open it.",
+        "It will be opened."
+       ]
+      }
+     ],
+     "tokens": [
+      "The bridge was built.",
+      "They build houses.",
+      "It will be opened.",
+      "They will open it.",
+      "They are painting it.",
+      "They have fixed it.",
+      "It is being painted.",
+      "It has been fixed.",
+      "They built the bridge.",
+      "Houses are built."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The room ___ cleaned right now.",
+     "options": [
+      "is being",
+      "is",
+      "was been",
+      "has being"
+     ],
+     "correctAnswer": "is being"
+    },
+    {
+     "type": "gapFill",
+     "template": "The results will _____ announced tomorrow.",
+     "correctAnswers": [
+      "be"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "pay",
+       "right": "paid"
+      },
+      {
+       "left": "sell",
+       "right": "sold"
+      },
+      {
+       "left": "tell",
+       "right": "told"
+      },
+      {
+       "left": "send",
+       "right": "sent"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is passive?",
+     "options": [
+      "The cake was delicious.",
+      "We ate the cake.",
+      "The cake was eaten.",
+      "The cake is eating."
+     ],
+     "correctAnswer": "The cake was eaten."
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: Two million tickets were _____ (sell) in a day.",
+     "correctAnswers": [
+      "sold"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Most of the world's coffee ___ in Brazil.",
+     "options": [
+      "is grown",
+      "is grow",
+      "is growing up",
+      "growns"
+     ],
+     "correctAnswer": "is grown"
+    }
+   ]
+  },
+  {
+   "title": "Passive with modals",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Passive with modals",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Rules are made to be broken. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "After a modal, be stays in its base form. For the past, add the perfect: modal + have been + V3. Rules and instructions love this form: it gives an order without saying who's giving it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the be that stays in its base form.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Tickets",
+       "feedback": "Not the base-form be.",
+       "correct": false
+      },
+      {
+       "text": "can",
+       "feedback": "The modal.",
+       "correct": false
+      },
+      {
+       "text": "be",
+       "feedback": "After a modal, be stays be.",
+       "correct": true
+      },
+      {
+       "text": "bought",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "online,",
+       "feedback": "Not the base-form be.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the base-form be.",
+       "correct": false
+      },
+      {
+       "text": "they",
+       "feedback": "Not the base-form be.",
+       "correct": false
+      },
+      {
+       "text": "must",
+       "feedback": "The modal.",
+       "correct": false
+      },
+      {
+       "text": "be",
+       "feedback": "After a modal, be stays be.",
+       "correct": true
+      },
+      {
+       "text": "printed.",
+       "feedback": "The V3.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "be"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Active",
+      "Passive",
+      "Feels like"
+     ],
+     "rows": [
+      {
+       "header": "You must finish it today.",
+       "blanks": [
+        "It must be finished today.",
+        "a rule"
+       ]
+      },
+      {
+       "header": "You can buy tickets online.",
+       "blanks": [
+        "Tickets can be bought online.",
+        "an option"
+       ]
+      },
+      {
+       "header": "Someone should have told me.",
+       "blanks": [
+        "I should have been told.",
+        "a complaint"
+       ]
+      },
+      {
+       "header": "They might cancel it.",
+       "blanks": [
+        "It might be canceled.",
+        "a possibility"
+       ]
+      }
+     ],
+     "tokens": [
+      "Tickets can be bought online.",
+      "a rule",
+      "I should have been told.",
+      "It might be canceled.",
+      "a possibility",
+      "a complaint",
+      "It must be finished today.",
+      "an option"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The form must ___ in black ink.",
+     "options": [
+      "completed",
+      "be complete",
+      "be completed",
+      "been completed"
+     ],
+     "correctAnswer": "be completed"
+    },
+    {
+     "type": "gapFill",
+     "template": "This medicine should _____ taken with food.",
+     "correctAnswers": [
+      "be"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "forget",
+       "right": "forgotten"
+      },
+      {
+       "left": "forgive",
+       "right": "forgiven"
+      },
+      {
+       "left": "give",
+       "right": "given"
+      },
+      {
+       "left": "ride",
+       "right": "ridden"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "It can't be done.",
+      "It can't been done.",
+      "It can't be did.",
+      "It can't do be."
+     ],
+     "correctAnswer": "It can't be done."
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: I should have been _____ (tell) earlier!",
+     "correctAnswers": [
+      "told"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "be",
+      "must",
+      "Phones",
+      "off.",
+      "turned"
+     ],
+     "correctOrder": [
+      "Phones",
+      "must",
+      "be",
+      "turned",
+      "off."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Two objects: I was given a book",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Two objects: I was given a book",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "To whom much is given, much is expected. (saying, after Luke 12:48)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Verbs like give, send, show, offer and tell have two objects. Either one can become the subject of the passive, but English prefers the person.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the person who became the subject.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "The person in the subject seat: English prefers this.",
+       "correct": true
+      },
+      {
+       "text": "was",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "offered",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "job,",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "car",
+       "feedback": "The thing as subject: possible, less common.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "given",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the person subject.",
+       "correct": false
+      },
+      {
+       "text": "brother.",
+       "feedback": "The person, pushed to the end.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Active",
+      "Person first",
+      "Thing first"
+     ],
+     "rows": [
+      {
+       "header": "They gave me a book.",
+       "blanks": [
+        "I was given a book.",
+        "A book was given to me."
+       ]
+      },
+      {
+       "header": "They offered her the job.",
+       "blanks": [
+        "She was offered the job.",
+        "The job was offered to her."
+       ]
+      },
+      {
+       "header": "They sent us a letter.",
+       "blanks": [
+        "We were sent a letter.",
+        "A letter was sent to us."
+       ]
+      },
+      {
+       "header": "They told him the truth.",
+       "blanks": [
+        "He was told the truth.",
+        "The truth was told to him."
+       ]
+      }
+     ],
+     "tokens": [
+      "The job was offered to her.",
+      "A letter was sent to us.",
+      "I was given a book.",
+      "He was told the truth.",
+      "A book was given to me.",
+      "The truth was told to him.",
+      "She was offered the job.",
+      "We were sent a letter."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds most natural?",
+     "options": [
+      "A second chance was given to me.",
+      "I was gave a second chance.",
+      "To me was given a second chance.",
+      "I was given a second chance."
+     ],
+     "correctAnswer": "I was given a second chance."
+    },
+    {
+     "type": "gapFill",
+     "template": "We were _____ a free upgrade at the hotel.",
+     "correctAnswers": [
+      "given",
+      "offered"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "show",
+       "right": "shown"
+      },
+      {
+       "left": "lend",
+       "right": "lent"
+      },
+      {
+       "left": "feed",
+       "right": "fed"
+      },
+      {
+       "left": "hold",
+       "right": "held"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She was ___ a medal for bravery.",
+     "options": [
+      "awarded",
+      "award",
+      "awarding",
+      "awards"
+     ],
+     "correctAnswer": "awarded"
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: I was _____ (show) the way by a stranger.",
+     "correctAnswers": [
+      "shown"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The first Nobel Prizes ___ in 1901.",
+     "options": [
+      "awarded",
+      "were award",
+      "were awarded",
+      "have awarded"
+     ],
+     "correctAnswer": "were awarded"
+    }
+   ]
+  },
+  {
+   "title": "get-passive",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "get-passive",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "You got served. (film title, 2004)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In speech, get often replaces be. It usually means something happened suddenly, and often something bad. It can also hint that the subject had a hand in it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the get that makes a passive.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "get",
+       "feedback": "get = buy. Active.",
+       "correct": false
+      },
+      {
+       "text": "coffee",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "every",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "morning,",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "yesterday",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the passive get.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "get + V3: a passive. Sudden, and bad.",
+       "correct": true
+      },
+      {
+       "text": "fired.",
+       "feedback": "The V3.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "got"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "be or get?",
+      "Feels"
+     ],
+     "rows": [
+      {
+       "header": "He got fired.",
+       "blanks": [
+        "get",
+        "sudden, speech"
+       ]
+      },
+      {
+       "header": "He was fired.",
+       "blanks": [
+        "be",
+        "neutral"
+       ]
+      },
+      {
+       "header": "She got promoted.",
+       "blanks": [
+        "get",
+        "she earned it"
+       ]
+      },
+      {
+       "header": "Our car got stolen.",
+       "blanks": [
+        "get",
+        "sudden, bad"
+       ]
+      },
+      {
+       "header": "The report was approved.",
+       "blanks": [
+        "be",
+        "formal"
+       ]
+      }
+     ],
+     "tokens": [
+      "be",
+      "sudden, speech",
+      "be",
+      "neutral",
+      "get",
+      "she earned it",
+      "get",
+      "formal",
+      "get",
+      "sudden, bad"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Why is he upset? B: He ___ dumped.",
+     "options": [
+      "got",
+      "gets been",
+      "has get",
+      "getting"
+     ],
+     "correctAnswer": "got"
+    },
+    {
+     "type": "gapFill",
+     "template": "Be careful or you'll get _____ (hurt).",
+     "correctAnswers": [
+      "hurt"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "hurt",
+       "right": "hurt"
+      },
+      {
+       "left": "cut",
+       "right": "cut"
+      },
+      {
+       "left": "put",
+       "right": "put"
+      },
+      {
+       "left": "shut",
+       "right": "shut"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one hints the subject earned it?",
+     "options": [
+      "She was promoted.",
+      "She promoted.",
+      "She got promoted.",
+      "She got promote."
+     ],
+     "correctAnswer": "She got promoted."
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: Our flight got _____ (cancel).",
+     "correctAnswers": [
+      "canceled",
+      "cancelled"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "got",
+      "The",
+      "thief",
+      "caught."
+     ],
+     "correctOrder": [
+      "The",
+      "thief",
+      "got",
+      "caught."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "It is said that... / He is said to...",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "It is said that... / He is said to...",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "It is a truth universally acknowledged... (Jane Austen, Pride and Prejudice, 1813)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "News and reports use the passive to pass on what people believe without naming them. It + passive + that keeps the full clause; the person + passive + to is more compact. The same works with believe, think, report, expect and know.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the passive reporting verb.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "thought",
+       "feedback": "is thought: people think, but we don't say who.",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "be",
+       "feedback": "The root after to.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "richest",
+       "feedback": "A superlative.",
+       "correct": false
+      },
+      {
+       "text": "woman",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "Europe.",
+       "feedback": "Not the reporting verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "thought"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Version",
+      "Pattern",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "It + passive + that",
+       "blanks": [
+        "It is said that...",
+        "It is said that he left."
+       ]
+      },
+      {
+       "header": "Person + passive + to",
+       "blanks": [
+        "He is said to...",
+        "He is said to have left."
+       ]
+      },
+      {
+       "header": "with believe",
+       "blanks": [
+        "It is believed that...",
+        "It is believed that she's alive."
+       ]
+      },
+      {
+       "header": "with think",
+       "blanks": [
+        "She is thought to...",
+        "She is thought to be rich."
+       ]
+      }
+     ],
+     "tokens": [
+      "She is thought to...",
+      "It is believed that she's alive.",
+      "It is believed that...",
+      "She is thought to be rich.",
+      "He is said to have left.",
+      "It is said that he left.",
+      "It is said that...",
+      "He is said to..."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He is said ___ the country.",
+     "options": [
+      "that he left",
+      "to have left",
+      "to left",
+      "having left"
+     ],
+     "correctAnswer": "to have left"
+    },
+    {
+     "type": "gapFill",
+     "template": "It is _____ that the castle is haunted.",
+     "correctAnswers": [
+      "said",
+      "believed",
+      "thought",
+      "rumored",
+      "claimed"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "hear",
+       "right": "heard"
+      },
+      {
+       "left": "mean",
+       "right": "meant"
+      },
+      {
+       "left": "feel",
+       "right": "felt"
+      },
+      {
+       "left": "leave",
+       "right": "left"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Great Wall of China is often said ___ visible from space. It isn't.",
+     "options": [
+      "to be",
+      "that is",
+      "being",
+      "to been"
+     ],
+     "correctAnswer": "to be"
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: The money is believed to have been _____ (hide) in the garden.",
+     "correctAnswers": [
+      "hidden"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is the new cafe any good? B: ___ it's amazing.",
+     "options": [
+      "Apparently,",
+      "It is said that",
+      "Said,",
+      "They are said"
+     ],
+     "correctAnswer": "Apparently,"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge and overview: the by-zombies test, doer and receiver",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge and overview: the by-zombies test, doer and receiver",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Man bites dog. (old newsroom saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Not sure a sentence is passive? Add by zombies after the verb: if it still makes sense, it's passive. The test also finds hidden passives in headlines and short forms. Zoom out: voice decides which participant gets the subject position, and the subject is what the sentence is about. Passive is a choice about information, not grammar: start with what the listener knows, end with what's new.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that passes the by-zombies test.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the passive verb.",
+       "correct": false
+      },
+      {
+       "text": "door",
+       "feedback": "The subject.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the passive verb.",
+       "correct": false
+      },
+      {
+       "text": "opened,",
+       "feedback": "opened (by zombies): it works. Passive.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "Not the passive verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the passive verb.",
+       "correct": false
+      },
+      {
+       "text": "window",
+       "feedback": "Not the passive verb.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the passive verb.",
+       "correct": false
+      },
+      {
+       "text": "open.",
+       "feedback": "open (by zombies)? No. An adjective.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "opened,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Passive?",
+      "Test"
+     ],
+     "rows": [
+      {
+       "header": "The door was opened.",
+       "blanks": [
+        "yes",
+        "by zombies works"
+       ]
+      },
+      {
+       "header": "The door was open.",
+       "blanks": [
+        "no",
+        "by zombies fails"
+       ]
+      },
+      {
+       "header": "Man bitten by dog",
+       "blanks": [
+        "yes",
+        "a headline passive"
+       ]
+      },
+      {
+       "header": "the money stolen last week",
+       "blanks": [
+        "yes",
+        "a hidden passive"
+       ]
+      },
+      {
+       "header": "She was tired.",
+       "blanks": [
+        "no",
+        "by zombies fails"
+       ]
+      },
+      {
+       "header": "Dinner was served.",
+       "blanks": [
+        "yes",
+        "by zombies works"
+       ]
+      }
+     ],
+     "tokens": [
+      "yes",
+      "no",
+      "by zombies works",
+      "yes",
+      "a hidden passive",
+      "a headline passive",
+      "by zombies fails",
+      "yes",
+      "yes",
+      "no",
+      "by zombies fails",
+      "by zombies works"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one starts with what the listener already knows?",
+     "options": [
+      "Someone built our house in 1920.",
+      "Our house? It was built in 1920.",
+      "In 1920 built our house.",
+      "1920 our house built."
+     ],
+     "correctAnswer": "Our house? It was built in 1920."
+    },
+    {
+     "type": "gapFill",
+     "template": "Man _____ by dog: local news story.",
+     "correctAnswers": [
+      "bitten"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Dog bites man.",
+       "right": "active, and not news"
+      },
+      {
+       "left": "Man bites dog.",
+       "right": "active, and real news"
+      },
+      {
+       "left": "Man bitten by dog",
+       "right": "a passive headline"
+      },
+      {
+       "left": "Mistakes were made.",
+       "right": "passive, with no doer"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The museum ___ by thousands of people every day.",
+     "options": [
+      "visits",
+      "is visit",
+      "is visited",
+      "has visiting"
+     ],
+     "correctAnswer": "is visited"
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: All the cookies have been _____ (eat)!",
+     "correctAnswers": [
+      "eaten"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Penicillin ___ by Alexander Fleming in 1928.",
+     "options": [
+      "discovered",
+      "was discover",
+      "has discovered",
+      "was discovered"
+     ],
+     "correctAnswer": "was discovered"
+    }
+   ]
+  }
+ ]
+}
