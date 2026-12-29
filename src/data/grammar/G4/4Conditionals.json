@@ -478,6 +478,3375 @@
      "correctAnswer": "wouldn't make"
     }
    ]
+  },
+  {
+   "title": "First or second?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "First or second?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If you are grateful, I will surely increase you. (Quran 14:7)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The tense shows how real you think it is. The present says you have a chance; the past says you're only dreaming. The event is the same; the speaker's belief isn't. Two people can say the same thing with different conditionals and both be right.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that says it's only a dream.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "win,",
+       "feedback": "The present: a real chance.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "will: a real result.",
+       "correct": false
+      },
+      {
+       "text": "buy",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "boat;",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "if",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "won,",
+       "feedback": "A past form for now: it's only a dream.",
+       "correct": true
+      },
+      {
+       "text": "I'd",
+       "feedback": "would: the dream's result.",
+       "correct": false
+      },
+      {
+       "text": "buy",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "an",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      },
+      {
+       "text": "island.",
+       "feedback": "Not the dream verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "won,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Conditional",
+      "The speaker thinks"
+     ],
+     "rows": [
+      {
+       "header": "If I win, I'll buy a boat.",
+       "blanks": [
+        "first",
+        "it could happen"
+       ]
+      },
+      {
+       "header": "If I won, I'd buy an island.",
+       "blanks": [
+        "second",
+        "it's unlikely"
+       ]
+      },
+      {
+       "header": "If it snows, we'll ski.",
+       "blanks": [
+        "first",
+        "it could happen"
+       ]
+      },
+      {
+       "header": "If it snowed in July, we'd ski.",
+       "blanks": [
+        "second",
+        "it's unlikely"
+       ]
+      },
+      {
+       "header": "If you were a cat, you'd nap all day.",
+       "blanks": [
+        "second",
+        "it's impossible"
+       ]
+      }
+     ],
+     "tokens": [
+      "second",
+      "it could happen",
+      "second",
+      "it's unlikely",
+      "first",
+      "it could happen",
+      "first",
+      "it's impossible",
+      "second",
+      "it's unlikely"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I ___ the lottery, I'd quit my job.",
+     "options": [
+      "win",
+      "won",
+      "will win",
+      "winned"
+     ],
+     "correctAnswer": "won"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If she ___ here, she'll help us.",
+     "options": [
+      "came",
+      "would come",
+      "will come",
+      "comes"
+     ],
+     "correctAnswer": "comes"
+    },
+    {
+     "type": "gapFill",
+     "template": "If I _____ you, I'd take the job.",
+     "correctAnswers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I had more time, I'd learn Japanese. Do I have time?",
+     "options": [
+      "No, not really.",
+      "Yes, plenty.",
+      "I had time before.",
+      "I'll have time tomorrow."
+     ],
+     "correctAnswer": "No, not really."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "would",
+      "you",
+      "you",
+      "What",
+      "do",
+      "if",
+      "won?"
+     ],
+     "correctOrder": [
+      "What",
+      "would",
+      "you",
+      "do",
+      "if",
+      "you",
+      "won?"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "If it will rain, we stay in.",
+      "If it rains, we'll stay in.",
+      "If it rains, we would stayed in.",
+      "If rains, we'll stay in."
+     ],
+     "correctAnswer": "If it rains, we'll stay in."
+    }
+   ]
+  },
+  {
+   "title": "unless, as long as, in case",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "unless, as long as, in case",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Unless someone like you cares a whole awful lot, nothing is going to get better. It's not. (Dr. Seuss, The Lorax, 1971)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Unless means if not. As long as and provided that set a condition you have to meet. In case is different: it's about being ready, not about a condition. You act now, whatever happens.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that means if not.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'll",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "come",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "unless",
+       "feedback": "unless = if not.",
+       "correct": true
+      },
+      {
+       "text": "it",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "rains,",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "bring",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "jacket",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "case",
+       "feedback": "in case: to be ready, whatever happens.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "gets",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      },
+      {
+       "text": "cold.",
+       "feedback": "Not the if-not word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "unless"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Word",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "I'll go ___ it rains.",
+       "blanks": [
+        "unless",
+        "if it doesn't"
+       ]
+      },
+      {
+       "header": "You can borrow it ___ you bring it back.",
+       "blanks": [
+        "as long as",
+        "only if"
+       ]
+      },
+      {
+       "header": "Take an umbrella ___ it rains.",
+       "blanks": [
+        "in case",
+        "to be ready"
+       ]
+      },
+      {
+       "header": "We'll go ___ it's raining.",
+       "blanks": [
+        "even if",
+        "it doesn't matter"
+       ]
+      }
+     ],
+     "tokens": [
+      "even if",
+      "to be ready",
+      "in case",
+      "it doesn't matter",
+      "only if",
+      "if it doesn't",
+      "unless",
+      "as long as"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Take a jacket in case it gets cold. When do you take it?",
+     "options": [
+      "only if it gets cold",
+      "never",
+      "now, before you know",
+      "after it gets cold"
+     ],
+     "correctAnswer": "now, before you know"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You can stay ___ you don't make noise.",
+     "options": [
+      "as long as",
+      "unless",
+      "in case",
+      "even if"
+     ],
+     "correctAnswer": "as long as"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ you hurry, you'll miss the bus.",
+     "correctAnswers": [
+      "Unless"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "unless",
+      "won't",
+      "I",
+      "go",
+      "invite",
+      "you",
+      "me."
+     ],
+     "correctOrder": [
+      "I",
+      "won't",
+      "go",
+      "unless",
+      "you",
+      "invite",
+      "me."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Unless he ___ soon, we'll leave.",
+     "options": [
+      "arrive",
+      "will arrive",
+      "arrived",
+      "arrives"
+     ],
+     "correctAnswer": "arrives"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "unless",
+       "right": "if not"
+      },
+      {
+       "left": "as long as",
+       "right": "only if"
+      },
+      {
+       "left": "in case",
+       "right": "to be ready"
+      },
+      {
+       "left": "even if",
+       "right": "it doesn't matter whether"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: if I was / if I were",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: if I was / if I were",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "...and I were the only boy. (If You Were the Only Girl in the World, song, 1916)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The second conditional uses the past, and for be that gives a choice. Were for every person is the old form that exams and careful writing want. In speech, was is everywhere and nobody blinks. If I were you survives as a fixed phrase for advice.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the form exams prefer.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Common in speech. Fine, but exams prefer were.",
+       "correct": false
+      },
+      {
+       "text": "rich,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "travel,",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "if",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "were for every person: the exam form, and the fixed advice phrase.",
+       "correct": true
+      },
+      {
+       "text": "you,",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "Not the exam form.",
+       "correct": false
+      },
+      {
+       "text": "save.",
+       "feedback": "Not the exam form.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "were"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Exams",
+      "Speech"
+     ],
+     "rows": [
+      {
+       "header": "If I ___ taller, I'd play basketball.",
+       "blanks": [
+        "were",
+        "was"
+       ]
+      },
+      {
+       "header": "If she ___ here, she'd help.",
+       "blanks": [
+        "were",
+        "was"
+       ]
+      },
+      {
+       "header": "I wish it ___ Friday.",
+       "blanks": [
+        "were",
+        "was"
+       ]
+      },
+      {
+       "header": "If I ___ you, I'd apologize.",
+       "blanks": [
+        "were",
+        "were"
+       ]
+      },
+      {
+       "header": "If he ___ older, he could drive.",
+       "blanks": [
+        "were",
+        "was"
+       ]
+      }
+     ],
+     "tokens": [
+      "were",
+      "was",
+      "were",
+      "were",
+      "were",
+      "were",
+      "was",
+      "was",
+      "was",
+      "were"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I were you... is used for...",
+     "options": [
+      "advice",
+      "a past event",
+      "a promise",
+      "a schedule"
+     ],
+     "correctAnswer": "advice"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If it ___ cheaper, I'd buy it.",
+     "options": [
+      "is",
+      "be",
+      "were",
+      "been"
+     ],
+     "correctAnswer": "were"
+    },
+    {
+     "type": "gapFill",
+     "template": "If I _____ you, I wouldn't do that.",
+     "correctAnswers": [
+      "were"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "If I am a bird, I'd fly south.",
+      "If I were a bird, I fly south.",
+      "If I be a bird, I'd fly south.",
+      "If I were a bird, I'd fly south."
+     ],
+     "correctAnswer": "If I were a bird, I'd fly south."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "you,",
+      "I",
+      "If",
+      "were",
+      "call",
+      "I'd",
+      "her."
+     ],
+     "correctOrder": [
+      "If",
+      "I",
+      "were",
+      "you,",
+      "I'd",
+      "call",
+      "her."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "If I were you",
+       "right": "gives advice"
+      },
+      {
+       "left": "If I was late, I apologized.",
+       "right": "a real past habit"
+      },
+      {
+       "left": "If I were taller",
+       "right": "an unreal present"
+      },
+      {
+       "left": "I wish I were",
+       "right": "a wish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Third conditional",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Third conditional",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If Cleopatra's nose had been shorter, the whole face of the world would have changed. (Blaise Pascal, Pensées, 1670)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The second conditional imagines a different present. The third imagines a different past: something that didn't happen, and what would have followed. Because the past is finished, every third conditional tells a story about what might have been: regret, relief or blame.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the event that didn't happen.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If I'd set an alarm,",
+       "feedback": "The condition that didn't happen: no alarm.",
+       "correct": true
+      },
+      {
+       "text": "I wouldn't have missed",
+       "feedback": "The imagined result. In reality, I missed it.",
+       "correct": false
+      },
+      {
+       "text": "my flight.",
+       "feedback": "Gone.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "If I'd set an alarm,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "What really happened",
+      "Feeling"
+     ],
+     "rows": [
+      {
+       "header": "If I'd studied, I'd have passed.",
+       "blanks": [
+        "I didn't study",
+        "regret"
+       ]
+      },
+      {
+       "header": "If we'd left later, we'd have been in the crash.",
+       "blanks": [
+        "we left early",
+        "relief"
+       ]
+      },
+      {
+       "header": "If you'd told me, I'd have helped.",
+       "blanks": [
+        "you didn't tell me",
+        "blame"
+       ]
+      },
+      {
+       "header": "If she hadn't called, I'd have overslept.",
+       "blanks": [
+        "she called",
+        "relief"
+       ]
+      },
+      {
+       "header": "If I'd bought shares in 2010, I'd be rich.",
+       "blanks": [
+        "I didn't buy",
+        "regret"
+       ]
+      }
+     ],
+     "tokens": [
+      "I didn't buy",
+      "relief",
+      "I didn't study",
+      "regret",
+      "we left early",
+      "she called",
+      "blame",
+      "you didn't tell me",
+      "regret",
+      "relief"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I'd known, I'd have come. Did I know?",
+     "options": [
+      "Yes",
+      "No",
+      "Maybe",
+      "I'll know later"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If we ___ earlier, we'd have caught the train.",
+     "options": [
+      "left",
+      "would leave",
+      "have left",
+      "had left"
+     ],
+     "correctAnswer": "had left"
+    },
+    {
+     "type": "gapFill",
+     "template": "If you'd asked me, I _____ have said yes.",
+     "correctAnswers": [
+      "would",
+      "'d",
+      "might",
+      "could"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "If he had called, I would have answered.",
+      "If he would call, I had answered.",
+      "If he called, I would have answer.",
+      "If he had call, I would answered."
+     ],
+     "correctAnswer": "If he had called, I would have answered."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "If",
+      "I'd",
+      "known,",
+      "come.",
+      "would",
+      "I"
+     ],
+     "correctOrder": [
+      "If",
+      "I'd",
+      "known,",
+      "I",
+      "would",
+      "have",
+      "come."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "regret",
+       "right": "If I'd studied, I'd have passed."
+      },
+      {
+       "left": "relief",
+       "right": "If she hadn't called, I'd have overslept."
+      },
+      {
+       "left": "blame",
+       "right": "If you'd told me, I'd have helped."
+      },
+      {
+       "left": "imagination",
+       "right": "If dinosaurs hadn't died out, we wouldn't exist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Third conditional: form",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Third conditional: form",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Shoulda, coulda, woulda. (American saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The if-clause takes the past perfect; the result takes would have + V3. Both halves are about the past, and both are unreal. In speech the two haves melt together. The 'd in the if-clause is had; the 'd in the result is would.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the 'd that means would.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the would 'd.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "If I'd known: had + V3, the if-clause.",
+       "correct": false
+      },
+      {
+       "text": "known,",
+       "feedback": "The V3 after had.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "I'd have told: would have + V3, the result.",
+       "correct": true
+      },
+      {
+       "text": "have",
+       "feedback": "Not the would 'd.",
+       "correct": false
+      },
+      {
+       "text": "told",
+       "feedback": "The V3 after would have.",
+       "correct": false
+      },
+      {
+       "text": "you.",
+       "feedback": "Not the would 'd.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I'd"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Clause",
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "if-clause",
+       "blanks": [
+        "had + V3",
+        "if she had studied"
+       ]
+      },
+      {
+       "header": "result",
+       "blanks": [
+        "would have + V3",
+        "she would have passed"
+       ]
+      },
+      {
+       "header": "negative if-clause",
+       "blanks": [
+        "hadn't + V3",
+        "if I hadn't slept"
+       ]
+      },
+      {
+       "header": "negative result",
+       "blanks": [
+        "wouldn't have + V3",
+        "I wouldn't have missed it"
+       ]
+      }
+     ],
+     "tokens": [
+      "had + V3",
+      "if I hadn't slept",
+      "she would have passed",
+      "if she had studied",
+      "hadn't + V3",
+      "I wouldn't have missed it",
+      "would have + V3",
+      "wouldn't have + V3"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If she had ___, she would have passed.",
+     "options": [
+      "study",
+      "studied",
+      "studying",
+      "studies"
+     ],
+     "correctAnswer": "studied"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I'd seen you, I ___ hello.",
+     "options": [
+      "would said",
+      "had said",
+      "would have said",
+      "would have say"
+     ],
+     "correctAnswer": "would have said"
+    },
+    {
+     "type": "gapFill",
+     "template": "If they _____ invited us, we would have gone.",
+     "correctAnswers": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I'd known, I'd've come. How many haves are hiding in it?",
+     "options": [
+      "one",
+      "two",
+      "three",
+      "none"
+     ],
+     "correctAnswer": "two"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "We would have win if he hadn't been injured.",
+      "We would won if he hadn't been injured.",
+      "We had won if he wouldn't been injured.",
+      "We would have won if he hadn't been injured."
+     ],
+     "correctAnswer": "We would have won if he hadn't been injured."
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "If you _____ told me earlier, I _____ have bought tickets. Now it _____ too late.",
+     "wordBank": [
+      "had",
+      "would",
+      "is",
+      "have",
+      "will"
+     ],
+     "correctAnswers": [
+      "had",
+      "would",
+      "is"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "could have, might have: missed chances",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "could have, might have: missed chances",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I coulda been a contender. (On the Waterfront, 1954)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Swap would for another modal to change how sure the result is. Could have is a chance you missed. Might have is a maybe. The if-clause can disappear completely, and the meaning stays.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the modal for a missed chance.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "you'd",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "asked,",
+       "feedback": "The condition.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "could",
+       "feedback": "could have: it was possible, and it didn't happen.",
+       "correct": true
+      },
+      {
+       "text": "have",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "helped,",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "might",
+       "feedback": "might have: maybe.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "finished",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      },
+      {
+       "text": "early.",
+       "feedback": "Not the missed-chance modal.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "could"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Modal",
+      "How sure"
+     ],
+     "rows": [
+      {
+       "header": "If you'd asked, I ___ have helped.",
+       "blanks": [
+        "could",
+        "I was able"
+       ]
+      },
+      {
+       "header": "If we'd left earlier, we ___ have made it.",
+       "blanks": [
+        "might",
+        "maybe"
+       ]
+      },
+      {
+       "header": "If she'd studied, she ___ have passed.",
+       "blanks": [
+        "would",
+        "sure"
+       ]
+      },
+      {
+       "header": "You ___ have told me!",
+       "blanks": [
+        "could",
+        "a complaint"
+       ]
+      }
+     ],
+     "tokens": [
+      "could",
+      "could",
+      "would",
+      "sure",
+      "a complaint",
+      "maybe",
+      "might",
+      "I was able"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You could have told me! The speaker is...",
+     "options": [
+      "grateful",
+      "unsure",
+      "asking permission",
+      "annoyed"
+     ],
+     "correctAnswer": "annoyed"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I could have ___ you a ride.",
+     "options": [
+      "given",
+      "gave",
+      "give",
+      "giving"
+     ],
+     "correctAnswer": "given"
+    },
+    {
+     "type": "gapFill",
+     "template": "If the traffic had been lighter, we _____ have arrived on time.",
+     "correctAnswers": [
+      "might",
+      "could",
+      "would",
+      "'d",
+      "may"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "We might missed it anyway.",
+      "We might has missed it.",
+      "We might have miss it.",
+      "We might have missed it anyway."
+     ],
+     "correctAnswer": "We might have missed it anyway."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "could",
+      "You",
+      "me!",
+      "called"
+     ],
+     "correctOrder": [
+      "You",
+      "could",
+      "have",
+      "called",
+      "me!"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "would have",
+       "right": "sure"
+      },
+      {
+       "left": "could have",
+       "right": "it was possible"
+      },
+      {
+       "left": "might have",
+       "right": "maybe"
+      },
+      {
+       "left": "should have",
+       "right": "it was the right thing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "needn't have or didn't need to?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "needn't have or didn't need to?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Needn't have + V3 says you did something, and it turned out to be unnecessary. Didn't need to says it wasn't necessary, and usually that you didn't do it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that say I did it, but it wasn't necessary.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the unnecessary action.",
+       "correct": false
+      },
+      {
+       "text": "needn't have cooked;",
+       "feedback": "needn't have + V3: I cooked, for nothing.",
+       "correct": true
+      },
+      {
+       "text": "they'd already eaten.",
+       "feedback": "The reason.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "needn't have cooked;"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Did it happen?",
+      "Necessary?"
+     ],
+     "rows": [
+      {
+       "header": "I needn't have cooked.",
+       "blanks": [
+        "yes",
+        "no"
+       ]
+      },
+      {
+       "header": "I didn't need to cook.",
+       "blanks": [
+        "usually not",
+        "no"
+       ]
+      },
+      {
+       "header": "I had to cook.",
+       "blanks": [
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "header": "I should have cooked.",
+       "blanks": [
+        "no",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "no",
+      "usually not",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "You needn't have bought flowers! The speaker...",
+     "options": [
+      "is angry you didn't buy any.",
+      "is happy, but you didn't have to.",
+      "is asking you to buy some.",
+      "didn't get any."
+     ],
+     "correctAnswer": "is happy, but you didn't have to."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I ___ take a taxi; Sam drove me.",
+     "options": [
+      "didn't need to",
+      "needn't to",
+      "don't need to",
+      "needn't have"
+     ],
+     "correctAnswer": "didn't need to"
+    },
+    {
+     "type": "gapFill",
+     "template": "We _____ have hurried; the train was late anyway.",
+     "correctAnswers": [
+      "needn't",
+      "need not"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She didn't need to ___ early.",
+     "options": [
+      "left",
+      "leaving",
+      "leaves",
+      "leave"
+     ],
+     "correctAnswer": "leave"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "worried.",
+      "You",
+      "have",
+      "needn't"
+     ],
+     "correctOrder": [
+      "You",
+      "needn't",
+      "have",
+      "worried."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "needn't have done",
+       "right": "did it, unnecessarily"
+      },
+      {
+       "left": "didn't need to do",
+       "right": "not necessary, usually not done"
+      },
+      {
+       "left": "mustn't do",
+       "right": "forbidden"
+      },
+      {
+       "left": "don't have to do",
+       "right": "optional now"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mixed: past cause, present result",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Mixed: past cause, present result",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Mixed conditionals set each clause at its own time. Use this one when a past that didn't happen would change the present. The if-clause takes the past perfect, as in the third conditional; the result takes would + root, as in the second.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that puts the result in the present.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the present marker.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "Not the present marker.",
+       "correct": false
+      },
+      {
+       "text": "taken",
+       "feedback": "The past cause: had + V3.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "Not the present marker.",
+       "correct": false
+      },
+      {
+       "text": "job,",
+       "feedback": "Not the present marker.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "Not the present marker.",
+       "correct": false
+      },
+      {
+       "text": "be",
+       "feedback": "Not the present marker.",
+       "correct": false
+      },
+      {
+       "text": "rich",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "now.",
+       "feedback": "The result is now: would + root.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "now."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "if-clause time",
+      "result time"
+     ],
+     "rows": [
+      {
+       "header": "If I'd taken the job, I'd be rich now.",
+       "blanks": [
+        "past",
+        "present"
+       ]
+      },
+      {
+       "header": "If she'd studied, she'd have passed.",
+       "blanks": [
+        "past",
+        "past"
+       ]
+      },
+      {
+       "header": "If I were taller, I'd play basketball.",
+       "blanks": [
+        "present",
+        "present"
+       ]
+      },
+      {
+       "header": "If he hadn't moved, he'd still live here.",
+       "blanks": [
+        "past",
+        "present"
+       ]
+      },
+      {
+       "header": "If you'd listened, you'd know the answer.",
+       "blanks": [
+        "past",
+        "present"
+       ]
+      }
+     ],
+     "tokens": [
+      "past",
+      "past",
+      "past",
+      "present",
+      "present",
+      "present",
+      "past",
+      "present",
+      "present",
+      "past"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I'd gone to bed earlier, I ___ so tired now.",
+     "options": [
+      "wouldn't have been",
+      "won't be",
+      "wouldn't be",
+      "am not"
+     ],
+     "correctAnswer": "wouldn't be"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If we ___ the map, we wouldn't be lost now.",
+     "options": [
+      "had brought",
+      "brought",
+      "would bring",
+      "bring"
+     ],
+     "correctAnswer": "had brought"
+    },
+    {
+     "type": "gapFill",
+     "template": "If he'd saved his money, he _____ have a house now.",
+     "correctAnswers": [
+      "would",
+      "'d",
+      "could",
+      "might"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I'd learned Spanish as a kid, I'd speak it now. Do I speak Spanish?",
+     "options": [
+      "Yes",
+      "A little, since childhood",
+      "No",
+      "I'm learning now"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "If",
+      "we'd",
+      "met",
+      "earlier,",
+      "we'd",
+      "be",
+      "married",
+      "now."
+     ],
+     "correctOrder": [
+      "If",
+      "we'd",
+      "met",
+      "earlier,",
+      "we'd",
+      "be",
+      "married",
+      "now."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "If I hadn't lost my phone, I could call you.",
+      "If I didn't lost my phone, I could call you.",
+      "If I hadn't lose my phone, I could call you.",
+      "If I hadn't lost my phone, I can called you."
+     ],
+     "correctAnswer": "If I hadn't lost my phone, I could call you."
+    }
+   ]
+  },
+  {
+   "title": "Mixed: present state, past result",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Mixed: present state, past result",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The other way round: something that's true now, and always, explains what happened. The if-clause is second conditional; the result is third.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb for a state that's always true.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the state verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the state verb.",
+       "correct": false
+      },
+      {
+       "text": "weren't",
+       "feedback": "A present state: I'm shy, always.",
+       "correct": true
+      },
+      {
+       "text": "so",
+       "feedback": "Not the state verb.",
+       "correct": false
+      },
+      {
+       "text": "shy,",
+       "feedback": "The adjective.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "Not the state verb.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "Not the state verb.",
+       "correct": false
+      },
+      {
+       "text": "asked",
+       "feedback": "The past result: I didn't ask.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "Not the state verb.",
+       "correct": false
+      },
+      {
+       "text": "out.",
+       "feedback": "Not the state verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "weren't"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Always true",
+      "Past result"
+     ],
+     "rows": [
+      {
+       "header": "If I weren't shy, I'd have spoken.",
+       "blanks": [
+        "I'm shy",
+        "I didn't speak"
+       ]
+      },
+      {
+       "header": "If she spoke French, she'd have got the job.",
+       "blanks": [
+        "she doesn't speak French",
+        "she didn't get it"
+       ]
+      },
+      {
+       "header": "If he were taller, he'd have made the team.",
+       "blanks": [
+        "he's short",
+        "he didn't make it"
+       ]
+      },
+      {
+       "header": "If they were rich, they'd have bought it.",
+       "blanks": [
+        "they aren't rich",
+        "they didn't buy it"
+       ]
+      }
+     ],
+     "tokens": [
+      "he's short",
+      "she didn't get it",
+      "he didn't make it",
+      "she doesn't speak French",
+      "they aren't rich",
+      "I didn't speak",
+      "they didn't buy it",
+      "I'm shy"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If he ___ so lazy, he would have finished.",
+     "options": [
+      "isn't",
+      "wouldn't be",
+      "not",
+      "weren't"
+     ],
+     "correctAnswer": "weren't"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I spoke Italian, I'd have understood the joke. Do I speak Italian?",
+     "options": [
+      "No",
+      "Yes",
+      "I used to",
+      "I'm learning"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "gapFill",
+     "template": "If she _____ afraid of flying, she'd have come to Japan with us.",
+     "correctAnswers": [
+      "weren't",
+      "wasn't"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "If",
+      "I",
+      "liked",
+      "sushi,",
+      "I'd",
+      "have",
+      "ordered",
+      "it."
+     ],
+     "correctOrder": [
+      "If",
+      "I",
+      "liked",
+      "sushi,",
+      "I'd",
+      "have",
+      "ordered",
+      "it."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "If I knew him, I would have said hello.",
+      "If I knew him, I would have say hello.",
+      "If I know him, I would have said hello.",
+      "If I knew him, I would said hello."
+     ],
+     "correctAnswer": "If I knew him, I would have said hello."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "past cause, present result",
+       "right": "If I'd slept, I wouldn't be tired."
+      },
+      {
+       "left": "present cause, past result",
+       "right": "If I weren't shy, I'd have spoken."
+      },
+      {
+       "left": "third conditional",
+       "right": "If I'd slept, I wouldn't have yawned."
+      },
+      {
+       "left": "second conditional",
+       "right": "If I slept more, I'd feel better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wishes: wish + past",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Wishes: wish + past",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I wish it need not have happened in my time. (Frodo, The Fellowship of the Ring, 1954)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Wish works like an if-clause. About the present, take one step back into the past. The wish is about something that isn't true now. As in the second conditional, were is the formal choice for every person.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that steps back into the past.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the stepped-back verb.",
+       "correct": false
+      },
+      {
+       "text": "wish",
+       "feedback": "The wish verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the stepped-back verb.",
+       "correct": false
+      },
+      {
+       "text": "knew",
+       "feedback": "wish + past: about now. I don't know.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the stepped-back verb.",
+       "correct": false
+      },
+      {
+       "text": "answer,",
+       "feedback": "Not the stepped-back verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the stepped-back verb.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the stepped-back verb.",
+       "correct": false
+      },
+      {
+       "text": "don't.",
+       "feedback": "The real present.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "knew"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "The facts",
+      "Your wish",
+      "Exam form"
+     ],
+     "rows": [
+      {
+       "header": "I'm short.",
+       "blanks": [
+        "I wish I was taller.",
+        "I wish I were taller."
+       ]
+      },
+      {
+       "header": "It's Monday.",
+       "blanks": [
+        "I wish it was Friday.",
+        "I wish it were Friday."
+       ]
+      },
+      {
+       "header": "I don't have a car.",
+       "blanks": [
+        "I wish I had a car.",
+        "I wish I had a car."
+       ]
+      },
+      {
+       "header": "I can't sing.",
+       "blanks": [
+        "I wish I could sing.",
+        "I wish I could sing."
+       ]
+      }
+     ],
+     "tokens": [
+      "I wish I could sing.",
+      "I wish I could sing.",
+      "I wish I was taller.",
+      "I wish I had a car.",
+      "I wish it were Friday.",
+      "I wish I had a car.",
+      "I wish it was Friday.",
+      "I wish I were taller."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish I ___ more time.",
+     "options": [
+      "have",
+      "had",
+      "will have",
+      "having"
+     ],
+     "correctAnswer": "had"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish I ___ swim.",
+     "options": [
+      "can",
+      "would",
+      "will",
+      "could"
+     ],
+     "correctAnswer": "could"
+    },
+    {
+     "type": "gapFill",
+     "template": "I wish I _____ the answer.",
+     "correctAnswers": [
+      "knew",
+      "had"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish I lived by the sea. Do I live by the sea?",
+     "options": [
+      "Yes",
+      "I used to",
+      "No",
+      "I'm moving there"
+     ],
+     "correctAnswer": "No"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "wish",
+      "I",
+      "were",
+      "it",
+      "summer."
+     ],
+     "correctOrder": [
+      "I",
+      "wish",
+      "it",
+      "were",
+      "summer."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She wish she had a dog.",
+      "She wishes she has a dog.",
+      "She wishes she haves a dog.",
+      "She wishes she had a dog."
+     ],
+     "correctAnswer": "She wishes she had a dog."
+    }
+   ]
+  },
+  {
+   "title": "wish + past perfect",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "wish + past perfect",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If only I had known, I should have become a watchmaker. (attributed to Albert Einstein)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "About the past, take two steps back, into the past perfect. It's the form of the third conditional, used for regret. If only makes it stronger.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the regret about the past.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I wish",
+       "feedback": "The wish.",
+       "correct": false
+      },
+      {
+       "text": "I hadn't eaten",
+       "feedback": "wish + past perfect: a past regret.",
+       "correct": true
+      },
+      {
+       "text": "that third taco.",
+       "feedback": "The evidence.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I hadn't eaten"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "What happened",
+      "Wish",
+      "If only"
+     ],
+     "rows": [
+      {
+       "header": "I didn't study.",
+       "blanks": [
+        "I wish I'd studied.",
+        "If only I'd studied!"
+       ]
+      },
+      {
+       "header": "She said it.",
+       "blanks": [
+        "She wishes she hadn't said it.",
+        "If only she hadn't said it!"
+       ]
+      },
+      {
+       "header": "We missed the bus.",
+       "blanks": [
+        "We wish we'd left earlier.",
+        "If only we'd left earlier!"
+       ]
+      },
+      {
+       "header": "I sold my bike.",
+       "blanks": [
+        "I wish I hadn't sold it.",
+        "If only I hadn't sold it!"
+       ]
+      }
+     ],
+     "tokens": [
+      "If only I'd studied!",
+      "If only she hadn't said it!",
+      "If only I hadn't sold it!",
+      "She wishes she hadn't said it.",
+      "I wish I'd studied.",
+      "I wish I hadn't sold it.",
+      "We wish we'd left earlier.",
+      "If only we'd left earlier!"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish I ___ to your advice.",
+     "options": [
+      "had listened",
+      "listened",
+      "have listened",
+      "would listen"
+     ],
+     "correctAnswer": "had listened"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She wishes she ___ that job last year.",
+     "options": [
+      "has taken",
+      "takes",
+      "had taken",
+      "will take"
+     ],
+     "correctAnswer": "had taken"
+    },
+    {
+     "type": "gapFill",
+     "template": "If only I _____ listened to you!",
+     "correctAnswers": [
+      "had",
+      "'d"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish I'd brought a coat. What happened?",
+     "options": [
+      "I brought one.",
+      "I didn't bring one, and I'm cold.",
+      "I'll bring one tomorrow.",
+      "I always bring one."
+     ],
+     "correctAnswer": "I didn't bring one, and I'm cold."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "hadn't",
+      "I",
+      "wish",
+      "I",
+      "that.",
+      "said"
+     ],
+     "correctOrder": [
+      "I",
+      "wish",
+      "I",
+      "hadn't",
+      "said",
+      "that."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Have you ever ___ something you regretted?",
+     "options": [
+      "say",
+      "saying",
+      "said",
+      "says"
+     ],
+     "correctAnswer": "said"
+    }
+   ]
+  },
+  {
+   "title": "wish + would",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "wish + would",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Wish + would complains about someone else's behavior, or about something you'd like to change. You can't use it about yourself; for yourself, use could.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the complaint about someone else.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "wish",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "would",
+       "feedback": "wish + would: someone else's behavior.",
+       "correct": true
+      },
+      {
+       "text": "stop",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "humming,",
+       "feedback": "The crime.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "wish",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "could",
+       "feedback": "wish + could: your own ability.",
+       "correct": false
+      },
+      {
+       "text": "find",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      },
+      {
+       "text": "headphones.",
+       "feedback": "Not the complaint word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "would"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Correct?",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "I wish you would stop talking.",
+       "blanks": [
+        "yes",
+        "someone else's behavior"
+       ]
+      },
+      {
+       "header": "I wish it would stop raining.",
+       "blanks": [
+        "yes",
+        "something you want to change"
+       ]
+      },
+      {
+       "header": "I wish I would be taller.",
+       "blanks": [
+        "no",
+        "about yourself: use were"
+       ]
+      },
+      {
+       "header": "I wish I could swim.",
+       "blanks": [
+        "yes",
+        "your own ability: could"
+       ]
+      },
+      {
+       "header": "I wish he would call me.",
+       "blanks": [
+        "yes",
+        "someone else's behavior"
+       ]
+      }
+     ],
+     "tokens": [
+      "no",
+      "someone else's behavior",
+      "something you want to change",
+      "yes",
+      "yes",
+      "someone else's behavior",
+      "your own ability: could",
+      "about yourself: use were",
+      "yes",
+      "yes"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish my neighbor ___ his drums at midnight.",
+     "options": [
+      "doesn't play",
+      "won't play",
+      "not play",
+      "wouldn't play"
+     ],
+     "correctAnswer": "wouldn't play"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I wish you would listen! The speaker is...",
+     "options": [
+      "annoyed",
+      "happy",
+      "asking a question",
+      "talking about the past"
+     ],
+     "correctAnswer": "annoyed"
+    },
+    {
+     "type": "gapFill",
+     "template": "I wish I _____ speak Japanese.",
+     "correctAnswers": [
+      "could"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "I wish she will answer her phone.",
+      "I wish she would answers her phone.",
+      "I wish she would answer her phone.",
+      "I wish she would to answer her phone."
+     ],
+     "correctAnswer": "I wish she would answer her phone."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "wish",
+      "I",
+      "would",
+      "it",
+      "snow."
+     ],
+     "correctOrder": [
+      "I",
+      "wish",
+      "it",
+      "would",
+      "snow."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "wish + past",
+       "right": "a present situation"
+      },
+      {
+       "left": "wish + past perfect",
+       "right": "a past regret"
+      },
+      {
+       "left": "wish + would",
+       "right": "someone else's behavior"
+      },
+      {
+       "left": "wish + could",
+       "right": "your own ability"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "if only, I'd rather, it's time",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "if only, I'd rather, it's time",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I would prefer not to. (Herman Melville, Bartleby, the Scrivener, 1853)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "If only is a stronger wish. I'd rather + past asks someone else to act. It's time + past says something is overdue. All three use a past form for a present idea: the same distance from reality as the second conditional.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the past verbs that are really about now.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It's",
+       "feedback": "Not a past verb about now.",
+       "correct": false
+      },
+      {
+       "text": "time",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not a past verb about now.",
+       "correct": false
+      },
+      {
+       "text": "left,",
+       "feedback": "It's time + past: we should go now.",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "feedback": "Not a past verb about now.",
+       "correct": false
+      },
+      {
+       "text": "I'd",
+       "feedback": "I would.",
+       "correct": false
+      },
+      {
+       "text": "rather",
+       "feedback": "Not a past verb about now.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not a past verb about now.",
+       "correct": false
+      },
+      {
+       "text": "drove.",
+       "feedback": "I'd rather + past: please drive, now.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "drove.",
+      "left,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "Verb",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "It's time we ___.",
+       "blanks": [
+        "left",
+        "we should go now"
+       ]
+      },
+      {
+       "header": "I'd rather you ___ smoke here.",
+       "blanks": [
+        "didn't",
+        "please don't"
+       ]
+      },
+      {
+       "header": "If only I ___ more time.",
+       "blanks": [
+        "had",
+        "a strong wish"
+       ]
+      },
+      {
+       "header": "I'd rather ___ tea, thanks.",
+       "blanks": [
+        "have",
+        "my own preference"
+       ]
+      }
+     ],
+     "tokens": [
+      "have",
+      "didn't",
+      "a strong wish",
+      "we should go now",
+      "please don't",
+      "my own preference",
+      "left",
+      "had"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's time you ___ to bed.",
+     "options": [
+      "go",
+      "went",
+      "going",
+      "gone"
+     ],
+     "correctAnswer": "went"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'd rather you ___ my diary.",
+     "options": [
+      "don't read",
+      "won't read",
+      "not read",
+      "didn't read"
+     ],
+     "correctAnswer": "didn't read"
+    },
+    {
+     "type": "gapFill",
+     "template": "If only it _____ the weekend!",
+     "correctAnswers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It's high time we bought a new couch. means...",
+     "options": [
+      "We should have done it already.",
+      "We bought it at noon.",
+      "We're buying it tomorrow.",
+      "We like the old one."
+     ],
+     "correctAnswer": "We should have done it already."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "rather",
+      "I'd",
+      "stay",
+      "home.",
+      "at"
+     ],
+     "correctOrder": [
+      "I'd",
+      "rather",
+      "stay",
+      "at",
+      "home."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "I'd rather to walk than drive.",
+      "I'd rather walking than driving.",
+      "I'd rather walk than drive.",
+      "I rather walk than drive."
+     ],
+     "correctAnswer": "I'd rather walk than drive."
+    }
+   ]
+  },
+  {
+   "title": "Inversion",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Inversion",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Had we but world enough and time... (Andrew Marvell, To His Coy Mistress, 1681)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Formal English can drop if and put the auxiliary in front. It's question word order without a question. You'll meet it in contracts, speeches and novels, rarely in conversation.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that replaced if.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Had",
+       "feedback": "Had I known = If I had known. The auxiliary jumped in front.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      },
+      {
+       "text": "known",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "about",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      },
+      {
+       "text": "party,",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      },
+      {
+       "text": "would",
+       "feedback": "The result.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      },
+      {
+       "text": "come.",
+       "feedback": "Not the word in if's place.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Had"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "With if",
+      "Inverted",
+      "Sounds"
+     ],
+     "rows": [
+      {
+       "header": "If I had known",
+       "blanks": [
+        "Had I known",
+        "formal"
+       ]
+      },
+      {
+       "header": "If she were here",
+       "blanks": [
+        "Were she here",
+        "formal"
+       ]
+      },
+      {
+       "header": "If you should need help",
+       "blanks": [
+        "Should you need help",
+        "formal"
+       ]
+      },
+      {
+       "header": "If it rains",
+       "blanks": [
+        "no inversion",
+        "everyday"
+       ]
+      }
+     ],
+     "tokens": [
+      "Should you need help",
+      "formal",
+      "formal",
+      "everyday",
+      "no inversion",
+      "Had I known",
+      "Were she here",
+      "formal"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ you have any questions, please contact us.",
+     "options": [
+      "Would",
+      "Will",
+      "Should",
+      "Had"
+     ],
+     "correctAnswer": "Should"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Where are you most likely to read Were it not for her help...?",
+     "options": [
+      "a text message",
+      "a speech or a novel",
+      "a shopping list",
+      "a menu"
+     ],
+     "correctAnswer": "a speech or a novel"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ I known, I would have called.",
+     "correctAnswers": [
+      "Had"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Had we leave earlier, we'd have caught it.",
+      "Had left we earlier, we'd have caught it.",
+      "We had left earlier, we'd have caught it.",
+      "Had we left earlier, we'd have caught it."
+     ],
+     "correctAnswer": "Had we left earlier, we'd have caught it."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "she",
+      "Were",
+      "here,",
+      "she'd",
+      "agree."
+     ],
+     "correctOrder": [
+      "Were",
+      "she",
+      "here,",
+      "she'd",
+      "agree."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Should you ___ any help, call me.",
+     "options": [
+      "need",
+      "needs",
+      "needed",
+      "needing"
+     ],
+     "correctAnswer": "need"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: speech vs standard",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: speech vs standard",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If not now, when? (Hillel, Pirkei Avot 1:14)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In speech, natives often put would have in the if-clause too. It isn't standard, and exams mark it wrong, but you'll hear it everywhere. It comes from pattern-matching: the result has would have, so the if-clause borrows it. Know it so you understand it; you don't have to copy it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word an exam would cut.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      },
+      {
+       "text": "would",
+       "feedback": "would in the if-clause: common in speech, cut in exams. If I had known.",
+       "correct": true
+      },
+      {
+       "text": "have",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      },
+      {
+       "text": "known,",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      },
+      {
+       "text": "would",
+       "feedback": "would in the result: standard. Keep it.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      },
+      {
+       "text": "told",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      },
+      {
+       "text": "you.",
+       "feedback": "Not the word to cut.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "would"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "You might hear",
+      "Exam form",
+      "Where"
+     ],
+     "rows": [
+      {
+       "header": "If I would have known",
+       "blanks": [
+        "If I had known",
+        "the if-clause"
+       ]
+      },
+      {
+       "header": "If I'd have known",
+       "blanks": [
+        "If I'd known",
+        "the if-clause"
+       ]
+      },
+      {
+       "header": "I wish I would have gone",
+       "blanks": [
+        "I wish I'd gone",
+        "after wish"
+       ]
+      },
+      {
+       "header": "If I'd of known",
+       "blanks": [
+        "If I'd known",
+        "spelling"
+       ]
+      }
+     ],
+     "tokens": [
+      "If I'd known",
+      "the if-clause",
+      "If I'd known",
+      "If I had known",
+      "after wish",
+      "the if-clause",
+      "I wish I'd gone",
+      "spelling"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If I would have known... Is this wrong?",
+     "options": [
+      "It's common in speech, but not standard.",
+      "It's always correct.",
+      "Nobody says it.",
+      "It's British only."
+     ],
+     "correctAnswer": "It's common in speech, but not standard."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "For an exam: If she ___ earlier, she'd have caught the bus.",
+     "options": [
+      "would have left",
+      "would leave",
+      "would left",
+      "had left"
+     ],
+     "correctAnswer": "had left"
+    },
+    {
+     "type": "gapFill",
+     "template": "Standard form: If I _____ known, I'd have told you.",
+     "correctAnswers": [
+      "had"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If we'd ___ the map, we wouldn't have gotten lost.",
+     "options": [
+      "check",
+      "checked",
+      "checking",
+      "checks"
+     ],
+     "correctAnswer": "checked"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "known,",
+      "If",
+      "had",
+      "I",
+      "I'd",
+      "have",
+      "come."
+     ],
+     "correctOrder": [
+      "If",
+      "I",
+      "had",
+      "known,",
+      "I'd",
+      "have",
+      "come."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "speech",
+       "right": "If I would have known"
+      },
+      {
+       "left": "exam",
+       "right": "If I had known"
+      },
+      {
+       "left": "spelling mistake",
+       "right": "would of"
+      },
+      {
+       "left": "contraction",
+       "right": "would've"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: real and unreal",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: real and unreal",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If I have seen further, it is by standing on the shoulders of giants. (Isaac Newton, letter to Robert Hooke, 1675)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Conditionals don't really have numbers; they have two settings. Present tenses keep the condition real: it could happen. Past tenses push it away from reality: it couldn't, or probably won't. That's why the second conditional uses a past form for a present idea, and the third goes a step further with the past perfect. Mixed conditionals set the distance clause by clause. The same trick runs through wishes and polite requests.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that pushes the idea furthest from reality.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "If",
+       "feedback": "Not the furthest step.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not the furthest step.",
+       "correct": false
+      },
+      {
+       "text": "had",
+       "feedback": "The past perfect: two steps back from reality.",
+       "correct": true
+      },
+      {
+       "text": "rained,",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "we'd",
+       "feedback": "we would.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "Not the furthest step.",
+       "correct": false
+      },
+      {
+       "text": "stayed.",
+       "feedback": "The V3 after have.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "had"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Setting",
+      "Distance"
+     ],
+     "rows": [
+      {
+       "header": "If it rains, we'll stay.",
+       "blanks": [
+        "real",
+        "none"
+       ]
+      },
+      {
+       "header": "If it rained, we'd stay.",
+       "blanks": [
+        "unreal",
+        "one step back"
+       ]
+      },
+      {
+       "header": "If it had rained, we'd have stayed.",
+       "blanks": [
+        "unreal",
+        "two steps back"
+       ]
+      },
+      {
+       "header": "I wish I knew.",
+       "blanks": [
+        "unreal",
+        "one step back"
+       ]
+      },
+      {
+       "header": "I wish I'd known.",
+       "blanks": [
+        "unreal",
+        "two steps back"
+       ]
+      },
+      {
+       "header": "Could you help me?",
+       "blanks": [
+        "polite",
+        "one step back"
+       ]
+      }
+     ],
+     "tokens": [
+      "unreal",
+      "unreal",
+      "two steps back",
+      "unreal",
+      "none",
+      "one step back",
+      "one step back",
+      "two steps back",
+      "unreal",
+      "polite",
+      "one step back",
+      "real"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why does If I had a car use had for now?",
+     "options": [
+      "It happened yesterday.",
+      "The past form adds distance from reality.",
+      "It's a mistake.",
+      "Had is the present."
+     ],
+     "correctAnswer": "The past form adds distance from reality."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "If it ___ tomorrow, we'll cancel.",
+     "options": [
+      "rained",
+      "had rained",
+      "would rain",
+      "rains"
+     ],
+     "correctAnswer": "rains"
+    },
+    {
+     "type": "gapFill",
+     "template": "If I _____ a million dollars, I'd buy an island.",
+     "correctAnswers": [
+      "had",
+      "won",
+      "got",
+      "inherited",
+      "found"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "zero",
+       "right": "If you heat ice, it melts."
+      },
+      {
+       "left": "first",
+       "right": "If it rains, we'll stay."
+      },
+      {
+       "left": "second",
+       "right": "If I were rich, I'd travel."
+      },
+      {
+       "left": "third",
+       "right": "If I'd known, I'd have come."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Would you mind if I opened the window?",
+      "Would you mind if I would open the window?",
+      "Would you mind if I opens the window?",
+      "Would you mind I opened the window?"
+     ],
+     "correctAnswer": "Would you mind if I opened the window?"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "What",
+      "would",
+      "you",
+      "do",
+      "if",
+      "you",
+      "were",
+      "me?"
+     ],
+     "correctOrder": [
+      "What",
+      "would",
+      "you",
+      "do",
+      "if",
+      "you",
+      "were",
+      "me?"
+     ]
+    }
+   ]
   }
  ]
 }

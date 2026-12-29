@@ -531,6 +531,3666 @@
      "correctAnswer": "put up with"
     }
    ]
+  },
+  {
+   "title": "Path and manner: the particle leads",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Path and manner: the particle leads",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Row, row, row your boat, gently down the stream. (nursery song, 1852)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In a motion, English splits the work. The verb says how something moves; the particle says where it goes. Many languages do it the other way round, with the direction in the verb. Because the particle carries the direction, it leads: change the verb and the movement changes style; change the particle and it goes somewhere else.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that says where it went.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the path.",
+       "correct": false
+      },
+      {
+       "text": "drunk",
+       "feedback": "An adjective. Fermented berries.",
+       "correct": false
+      },
+      {
+       "text": "raccoon",
+       "feedback": "Not the path.",
+       "correct": false
+      },
+      {
+       "text": "waddled",
+       "feedback": "The manner: how it moved.",
+       "correct": false
+      },
+      {
+       "text": "out",
+       "feedback": "The path: out. The verb only says how: waddled.",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "feedback": "Not the path.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the path.",
+       "correct": false
+      },
+      {
+       "text": "kitchen.",
+       "feedback": "Where it started.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "out"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Manner (how)",
+      "Path (where)"
+     ],
+     "rows": [
+      {
+       "header": "She limped in.",
+       "blanks": [
+        "limped",
+        "in"
+       ]
+      },
+      {
+       "header": "The bottle floated out.",
+       "blanks": [
+        "floated",
+        "out"
+       ]
+      },
+      {
+       "header": "He tiptoed across.",
+       "blanks": [
+        "tiptoed",
+        "across"
+       ]
+      },
+      {
+       "header": "The cat crawled away.",
+       "blanks": [
+        "crawled",
+        "away"
+       ]
+      },
+      {
+       "header": "We rushed back.",
+       "blanks": [
+        "rushed",
+        "back"
+       ]
+      }
+     ],
+     "tokens": [
+      "rushed",
+      "in",
+      "floated",
+      "out",
+      "tiptoed",
+      "across",
+      "limped",
+      "back",
+      "crawled",
+      "away"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The kids ___ down the hill on a tray.",
+     "options": [
+      "slided",
+      "slid",
+      "slidden",
+      "sliding"
+     ],
+     "correctAnswer": "slid"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She ran in. Change only the particle: which one means she left?",
+     "options": [
+      "back",
+      "over",
+      "on",
+      "out"
+     ],
+     "correctAnswer": "out"
+    },
+    {
+     "type": "gapFill",
+     "template": "The balloon drifted _____ into the clouds.",
+     "correctAnswers": [
+      "up",
+      "away",
+      "off",
+      "higher",
+      "slowly up"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "swam",
+      "across",
+      "She",
+      "river.",
+      "the"
+     ],
+     "correctOrder": [
+      "She",
+      "swam",
+      "across",
+      "the",
+      "river."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "He limped the room into.",
+      "He limped into the room.",
+      "He into limped the room.",
+      "He limped into."
+     ],
+     "correctAnswer": "He limped into the room."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "stroll",
+       "right": "walk slowly, relaxed"
+      },
+      {
+       "left": "dash",
+       "right": "move very fast"
+      },
+      {
+       "left": "crawl",
+       "right": "move on hands and knees"
+      },
+      {
+       "left": "tiptoe",
+       "right": "walk silently"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Light verbs: get, go, come, put, take",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Light verbs: get, go, come, put, take",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Get busy living, or get busy dying. (The Shawshank Redemption, 1994)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Some verbs mean almost nothing on their own. Get, go, come, put and take hand most of the meaning to the particle, so one verb makes dozens of phrasal verbs. Learn them as webs: the verb in the middle, the particles around it, the meanings on the strands.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the particle doing the real work.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the working particle.",
+       "correct": false
+      },
+      {
+       "text": "grandpa",
+       "feedback": "Not the working particle.",
+       "correct": false
+      },
+      {
+       "text": "gets",
+       "feedback": "The light verb.",
+       "correct": false
+      },
+      {
+       "text": "by",
+       "feedback": "get by = survive with very little. get alone means almost nothing.",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "feedback": "A preposition: on what? coffee.",
+       "correct": false
+      },
+      {
+       "text": "coffee",
+       "feedback": "Not the working particle.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the working particle.",
+       "correct": false
+      },
+      {
+       "text": "gossip.",
+       "feedback": "Fuel.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "by"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrasal verb",
+      "Meaning",
+      "One-word twin"
+     ],
+     "rows": [
+      {
+       "header": "get over",
+       "blanks": [
+        "stop feeling bad about",
+        "recover"
+       ]
+      },
+      {
+       "header": "come across",
+       "blanks": [
+        "find by chance",
+        "encounter"
+       ]
+      },
+      {
+       "header": "put off",
+       "blanks": [
+        "do it later",
+        "postpone"
+       ]
+      },
+      {
+       "header": "take after",
+       "blanks": [
+        "look like a parent",
+        "resemble"
+       ]
+      },
+      {
+       "header": "go on",
+       "blanks": [
+        "keep doing",
+        "continue"
+       ]
+      }
+     ],
+     "tokens": [
+      "continue",
+      "keep doing",
+      "do it later",
+      "encounter",
+      "stop feeling bad about",
+      "find by chance",
+      "recover",
+      "look like a parent",
+      "resemble",
+      "postpone"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She finally ___ the flu.",
+     "options": [
+      "got by",
+      "got along",
+      "got over",
+      "got away"
+     ],
+     "correctAnswer": "got over"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Yesterday we ___ late.",
+     "options": [
+      "get up",
+      "getted up",
+      "gotten up",
+      "got up"
+     ],
+     "correctAnswer": "got up"
+    },
+    {
+     "type": "gapFill",
+     "template": "My sister _____ after our dad: same nose, same laugh.",
+     "correctAnswers": [
+      "takes",
+      "really takes"
+     ]
+    },
+    {
+     "type": "wordBank",
+     "paragraph": "I _____ up at six, _____ off the alarm and _____ on my coat.",
+     "wordBank": [
+      "get",
+      "turn",
+      "put",
+      "take",
+      "go"
+     ],
+     "correctAnswers": [
+      "get",
+      "turn",
+      "put"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question is correct?",
+     "options": [
+      "How do you get along with your boss?",
+      "How you get along with your boss?",
+      "How do you gets along with your boss?",
+      "How are you get along with your boss?"
+     ],
+     "correctAnswer": "How do you get along with your boss?"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "get along",
+       "right": "be friends"
+      },
+      {
+       "left": "go off",
+       "right": "explode, or ring"
+      },
+      {
+       "left": "come up",
+       "right": "appear, or be mentioned"
+      },
+      {
+       "left": "take off",
+       "right": "leave the ground"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Up: higher, more, complete",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Up: higher, more, complete",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Up, up and away! (The Adventures of Superman, radio, 1940s)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Up starts as movement toward the top and grows from there. Higher becomes more, and more becomes complete: the action goes all the way. Up also means coming into view, the way something rises into sight.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the up that means completely.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Sit",
+       "feedback": "Not the complete up.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "Sit up: higher, toward the top.",
+       "correct": false
+      },
+      {
+       "text": "straight",
+       "feedback": "Not the complete up.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the complete up.",
+       "correct": false
+      },
+      {
+       "text": "eat",
+       "feedback": "Not the complete up.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "eat up = eat all of it. Complete.",
+       "correct": true
+      },
+      {
+       "text": "your",
+       "feedback": "Not the complete up.",
+       "correct": false
+      },
+      {
+       "text": "vegetables.",
+       "feedback": "The object. Green.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "up"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Up means",
+      "Can you drop up?"
+     ],
+     "rows": [
+      {
+       "header": "Speak up.",
+       "blanks": [
+        "more",
+        "yes"
+       ]
+      },
+      {
+       "header": "We used up the paper.",
+       "blanks": [
+        "completely",
+        "yes"
+       ]
+      },
+      {
+       "header": "He showed up late.",
+       "blanks": [
+        "into view",
+        "no"
+       ]
+      },
+      {
+       "header": "Pick up that sock.",
+       "blanks": [
+        "higher",
+        "no"
+       ]
+      },
+      {
+       "header": "Cheer up!",
+       "blanks": [
+        "more",
+        "no"
+       ]
+      },
+      {
+       "header": "Fill up the tank.",
+       "blanks": [
+        "completely",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "more",
+      "more",
+      "yes",
+      "into view",
+      "no",
+      "no",
+      "yes",
+      "higher",
+      "completely",
+      "completely",
+      "no",
+      "yes"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Something came up at work. What happened?",
+     "options": [
+      "Someone got promoted.",
+      "An unexpected problem appeared.",
+      "The elevator broke.",
+      "I arrived early."
+     ],
+     "correctAnswer": "An unexpected problem appeared."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can you ___ the volume?",
+     "options": [
+      "turn up",
+      "turn on",
+      "turn in",
+      "turn out"
+     ],
+     "correctAnswer": "turn up"
+    },
+    {
+     "type": "gapFill",
+     "template": "Don't give _____! You're almost there.",
+     "correctAnswers": [
+      "up"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "up",
+      "Clean",
+      "your",
+      "room."
+     ],
+     "correctOrder": [
+      "Clean",
+      "up",
+      "your",
+      "room."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He has ___ smoking.",
+     "options": [
+      "gave up",
+      "give up",
+      "given up",
+      "giving up"
+     ],
+     "correctAnswer": "given up"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "grow up",
+       "right": "become an adult"
+      },
+      {
+       "left": "make up",
+       "right": "invent, or be friends again"
+      },
+      {
+       "left": "look up",
+       "right": "search for in a dictionary"
+      },
+      {
+       "left": "end up",
+       "right": "finally be somewhere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Down: lower, less, fixed, stopped",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Down: lower, less, fixed, stopped",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "London Bridge is falling down. (nursery rhyme)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Down is up in reverse: lower, less, slower. It also means fixed in place, the way words are fixed on paper. And it means stopping, the way a machine winds down or a building comes down.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the down that means stopped working.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Calm",
+       "feedback": "Not the stopped down.",
+       "correct": false
+      },
+      {
+       "text": "down,",
+       "feedback": "Calm down: less, quieter.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the stopped down.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the stopped down.",
+       "correct": false
+      },
+      {
+       "text": "elevator",
+       "feedback": "The victim.",
+       "correct": false
+      },
+      {
+       "text": "broke",
+       "feedback": "Not the stopped down.",
+       "correct": false
+      },
+      {
+       "text": "down",
+       "feedback": "break down = stop working.",
+       "correct": true
+      },
+      {
+       "text": "again.",
+       "feedback": "Not the stopped down.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "down"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Down means",
+      "Separable?"
+     ],
+     "rows": [
+      {
+       "header": "Calm down.",
+       "blanks": [
+        "less",
+        "no"
+       ]
+      },
+      {
+       "header": "Write it down.",
+       "blanks": [
+        "fixed on paper",
+        "yes"
+       ]
+      },
+      {
+       "header": "The factory shut down.",
+       "blanks": [
+        "stopped",
+        "no"
+       ]
+      },
+      {
+       "header": "Turn the music down.",
+       "blanks": [
+        "less",
+        "yes"
+       ]
+      },
+      {
+       "header": "They tore the house down.",
+       "blanks": [
+        "to the ground",
+        "yes"
+       ]
+      },
+      {
+       "header": "My car broke down.",
+       "blanks": [
+        "stopped",
+        "no"
+       ]
+      }
+     ],
+     "tokens": [
+      "no",
+      "fixed on paper",
+      "yes",
+      "yes",
+      "less",
+      "no",
+      "no",
+      "stopped",
+      "stopped",
+      "yes",
+      "to the ground",
+      "less"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Could you turn ___ the heat? I'm boiling.",
+     "options": [
+      "up",
+      "down",
+      "in",
+      "over"
+     ],
+     "correctAnswer": "down"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She turned down the job. What did she do?",
+     "options": [
+      "She took it.",
+      "She said no to it.",
+      "She lost it.",
+      "She lowered its salary."
+     ],
+     "correctAnswer": "She said no to it."
+    },
+    {
+     "type": "gapFill",
+     "template": "Slow _____! You're driving too fast.",
+     "correctAnswers": [
+      "down"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "down",
+      "Write",
+      "before",
+      "it",
+      "forget.",
+      "you"
+     ],
+     "correctOrder": [
+      "Write",
+      "it",
+      "down",
+      "before",
+      "you",
+      "forget."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Turn down it.",
+      "Down it turn.",
+      "Turn it the down.",
+      "Turn it down."
+     ],
+     "correctAnswer": "Turn it down."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "let down",
+       "right": "disappoint"
+      },
+      {
+       "left": "break down",
+       "right": "stop working, or cry"
+      },
+      {
+       "left": "put down",
+       "right": "criticize"
+      },
+      {
+       "left": "settle down",
+       "right": "start a calm life"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Out: leaving the container",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Out: leaving the container",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Down came the rain and washed the spider out. (Itsy Bitsy Spider, children's song)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Out pictures a container with something leaving it. What leaves can be seen, so out also means known or noticed. What leaves can be used up, so out also means gone, or done all the way to the end.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the out that means known.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "ran",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "out",
+       "feedback": "ran out of = used up. Gone.",
+       "correct": false
+      },
+      {
+       "text": "of",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "milk,",
+       "feedback": "Gone.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "then",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "secret",
+       "feedback": "Not anymore.",
+       "correct": false
+      },
+      {
+       "text": "came",
+       "feedback": "Not the known out.",
+       "correct": false
+      },
+      {
+       "text": "out.",
+       "feedback": "came out = became known.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "out."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Out means",
+      "What follows"
+     ],
+     "rows": [
+      {
+       "header": "We ran out of milk.",
+       "blanks": [
+        "gone",
+        "of + noun"
+       ]
+      },
+      {
+       "header": "The truth came out.",
+       "blanks": [
+        "known",
+        "nothing"
+       ]
+      },
+      {
+       "header": "Hear me out.",
+       "blanks": [
+        "to the end",
+        "a pronoun"
+       ]
+      },
+      {
+       "header": "She stands out.",
+       "blanks": [
+        "noticed",
+        "nothing"
+       ]
+      },
+      {
+       "header": "Figure it out.",
+       "blanks": [
+        "known",
+        "a pronoun"
+       ]
+      },
+      {
+       "header": "Get out!",
+       "blanks": [
+        "leaving",
+        "nothing"
+       ]
+      }
+     ],
+     "tokens": [
+      "to the end",
+      "noticed",
+      "gone",
+      "nothing",
+      "leaving",
+      "nothing",
+      "known",
+      "known",
+      "of + noun",
+      "a pronoun",
+      "a pronoun",
+      "nothing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I can't ___ out how this app works.",
+     "options": [
+      "run",
+      "stand",
+      "figure",
+      "pass"
+     ],
+     "correctAnswer": "figure"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Hear me out. What does it mean?",
+     "options": [
+      "Speak louder.",
+      "Let me finish talking.",
+      "Hear me outside.",
+      "Stop listening."
+     ],
+     "correctAnswer": "Let me finish talking."
+    },
+    {
+     "type": "gapFill",
+     "template": "We ran _____ of time and had to stop.",
+     "correctAnswers": [
+      "out"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "find out",
+       "right": "discover"
+      },
+      {
+       "left": "work out",
+       "right": "exercise, or solve"
+      },
+      {
+       "left": "pass out",
+       "right": "faint"
+      },
+      {
+       "left": "point out",
+       "right": "show or mention"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Have you ___ out who did it?",
+     "options": [
+      "find",
+      "finded",
+      "founded",
+      "found"
+     ],
+     "correctAnswer": "found"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "out",
+      "She",
+      "stands",
+      "crowd.",
+      "the",
+      "in"
+     ],
+     "correctOrder": [
+      "She",
+      "stands",
+      "out",
+      "in",
+      "the",
+      "crowd."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In and into: entering",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "In and into: entering",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "One does not simply walk into Mordor. (Boromir, The Fellowship of the Ring, film, 2001)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "In is where something is; into is how it gets there. As a particle, in brings something inside: a group, a space, a schedule. Push hard enough on the inside and in means giving way. In can also fill a gap, like a blank on a form or an empty seat at work. Into is a preposition only: it always needs its object.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the in that means giving way.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "moved",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "move in: entering a space.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "Monday,",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "by",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "Friday",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "ceiling",
+       "feedback": "The problem.",
+       "correct": false
+      },
+      {
+       "text": "caved",
+       "feedback": "Not the giving-way in.",
+       "correct": false
+      },
+      {
+       "text": "in.",
+       "feedback": "cave in = collapse inward. Giving way.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "in."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "in or into?",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "She walked ___ the room.",
+       "blanks": [
+        "into",
+        "an object follows"
+       ]
+      },
+      {
+       "header": "Come ___!",
+       "blanks": [
+        "in",
+        "nothing follows"
+       ]
+      },
+      {
+       "header": "He broke ___ last night.",
+       "blanks": [
+        "in",
+        "nothing follows"
+       ]
+      },
+      {
+       "header": "The thief broke ___ the car.",
+       "blanks": [
+        "into",
+        "an object follows"
+       ]
+      },
+      {
+       "header": "Drop ___ anytime.",
+       "blanks": [
+        "in",
+        "nothing follows"
+       ]
+      },
+      {
+       "header": "I ran ___ an old friend.",
+       "blanks": [
+        "into",
+        "an object follows"
+       ]
+      }
+     ],
+     "tokens": [
+      "nothing follows",
+      "an object follows",
+      "nothing follows",
+      "into",
+      "into",
+      "into",
+      "nothing follows",
+      "an object follows",
+      "in",
+      "an object follows",
+      "in",
+      "in"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She finally gave into.",
+      "She gave in it.",
+      "She finally gave in.",
+      "She into gave."
+     ],
+     "correctAnswer": "She finally gave in."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can you fill in for me on Friday? means...",
+     "options": [
+      "Can you write my name?",
+      "Can you call me?",
+      "Can you come in?",
+      "Can you do my job that day?"
+     ],
+     "correctAnswer": "Can you do my job that day?"
+    },
+    {
+     "type": "gapFill",
+     "template": "I'll look _____ the problem and get back to you.",
+     "correctAnswers": [
+      "into"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "check",
+      "We",
+      "at",
+      "in",
+      "noon.",
+      "can"
+     ],
+     "correctOrder": [
+      "We",
+      "can",
+      "check",
+      "in",
+      "at",
+      "noon."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I bumped ___ my boss at the supermarket.",
+     "options": [
+      "into",
+      "in",
+      "on",
+      "at"
+     ],
+     "correctAnswer": "into"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "fit in",
+       "right": "be accepted by a group"
+      },
+      {
+       "left": "give in",
+       "right": "stop resisting"
+      },
+      {
+       "left": "break in",
+       "right": "enter by force"
+      },
+      {
+       "left": "drop in",
+       "right": "visit briefly"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "On and off: contact and the switch",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "On and off: contact and the switch",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Wax on, wax off. (The Karate Kid, 1984)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "On is contact. Keep the contact and the action continues; break it and you get off: away, stopped or switched off. That's why on and off work like a light switch, and why on by itself can mean keep going.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the particle that means keep going.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the keep-going particle.",
+       "correct": false
+      },
+      {
+       "text": "band",
+       "feedback": "Brave.",
+       "correct": false
+      },
+      {
+       "text": "played",
+       "feedback": "The verb. Choose its particle.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "play on = keep playing.",
+       "correct": true
+      },
+      {
+       "text": "while",
+       "feedback": "Not the keep-going particle.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the keep-going particle.",
+       "correct": false
+      },
+      {
+       "text": "ship",
+       "feedback": "Not the keep-going particle.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Not the keep-going particle.",
+       "correct": false
+      },
+      {
+       "text": "down.",
+       "feedback": "Down: the ship, sinking.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "on"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Particle",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "The flight took ___.",
+       "blanks": [
+        "off",
+        "leave the ground"
+       ]
+      },
+      {
+       "header": "Carry ___!",
+       "blanks": [
+        "on",
+        "keep going"
+       ]
+      },
+      {
+       "header": "The match was called ___.",
+       "blanks": [
+        "off",
+        "canceled"
+       ]
+      },
+      {
+       "header": "Try ___ this jacket.",
+       "blanks": [
+        "on",
+        "contact: wearing"
+       ]
+      },
+      {
+       "header": "Turn ___ the lights.",
+       "blanks": [
+        "off",
+        "stopped"
+       ]
+      },
+      {
+       "header": "You can count ___ me.",
+       "blanks": [
+        "on",
+        "depend"
+       ]
+      }
+     ],
+     "tokens": [
+      "keep going",
+      "canceled",
+      "stopped",
+      "off",
+      "on",
+      "leave the ground",
+      "off",
+      "contact: wearing",
+      "on",
+      "on",
+      "depend",
+      "off"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Hold ___, I'll get a pen.",
+     "options": [
+      "off",
+      "out",
+      "on",
+      "at"
+     ],
+     "correctAnswer": "on"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "They called off the wedding. What happened?",
+     "options": [
+      "They phoned the guests.",
+      "It was canceled.",
+      "It was moved earlier.",
+      "They shouted at the wedding."
+     ],
+     "correctAnswer": "It was canceled."
+    },
+    {
+     "type": "gapFill",
+     "template": "The flight took _____ two hours late.",
+     "correctAnswers": [
+      "off"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "on",
+      "count",
+      "can",
+      "You",
+      "me."
+     ],
+     "correctOrder": [
+      "You",
+      "can",
+      "count",
+      "on",
+      "me."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The game ___ off at eight yesterday.",
+     "options": [
+      "kick",
+      "kicks",
+      "kicked",
+      "kicking"
+     ],
+     "correctAnswer": "kicked"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "show off",
+       "right": "try to impress"
+      },
+      {
+       "left": "put off",
+       "right": "delay"
+      },
+      {
+       "left": "go on",
+       "right": "continue, or happen"
+      },
+      {
+       "left": "log on",
+       "right": "connect to an account"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "At: the target",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "At: the target",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Here's looking at you, kid. (Casablanca, 1942)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "At marks a point, not an area. After a verb, it marks a target: the action is aimed, but it may not land. A verb with a direct object hits; the same verb with at only tries. At is always a preposition, never a particle, so it can't move and it always needs its object.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that turns a hit into an attempt.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "He",
+       "feedback": "Not the attempt word.",
+       "correct": false
+      },
+      {
+       "text": "kicked",
+       "feedback": "The verb. Choose the word after it.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the attempt word.",
+       "correct": false
+      },
+      {
+       "text": "ball",
+       "feedback": "A direct object: hit.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the attempt word.",
+       "correct": false
+      },
+      {
+       "text": "then",
+       "feedback": "Not the attempt word.",
+       "correct": false
+      },
+      {
+       "text": "kicked",
+       "feedback": "The verb. Choose the word after it.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "kick at: aimed, maybe missed. The referee hopes so.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the attempt word.",
+       "correct": false
+      },
+      {
+       "text": "referee.",
+       "feedback": "The target.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "at"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Hit or attempt?",
+      "Object"
+     ],
+     "rows": [
+      {
+       "header": "She grabbed the rope.",
+       "blanks": [
+        "hit",
+        "the rope"
+       ]
+      },
+      {
+       "header": "She grabbed at the branch.",
+       "blanks": [
+        "attempt",
+        "the branch"
+       ]
+      },
+      {
+       "header": "He shot the target.",
+       "blanks": [
+        "hit",
+        "the target"
+       ]
+      },
+      {
+       "header": "He shot at the can.",
+       "blanks": [
+        "attempt",
+        "the can"
+       ]
+      },
+      {
+       "header": "The dog bit me.",
+       "blanks": [
+        "hit",
+        "me"
+       ]
+      },
+      {
+       "header": "The dog bit at my sleeve.",
+       "blanks": [
+        "attempt",
+        "my sleeve"
+       ]
+      }
+     ],
+     "tokens": [
+      "attempt",
+      "the can",
+      "hit",
+      "hit",
+      "hit",
+      "attempt",
+      "me",
+      "the rope",
+      "the branch",
+      "attempt",
+      "my sleeve",
+      "the target"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "What are you getting at? means...",
+     "options": [
+      "What are you reaching for?",
+      "Where are you going?",
+      "What do you really mean?",
+      "What are you buying?"
+     ],
+     "correctAnswer": "What do you really mean?"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Stop laughing me at.",
+      "Stop laughing at.",
+      "Stop at laughing me.",
+      "Stop laughing at me."
+     ],
+     "correctAnswer": "Stop laughing at me."
+    },
+    {
+     "type": "gapFill",
+     "template": "Why is everyone staring _____ me?",
+     "correctAnswers": [
+      "at"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "laugh at",
+       "right": "make fun of"
+      },
+      {
+       "left": "hint at",
+       "right": "suggest indirectly"
+      },
+      {
+       "left": "pick at",
+       "right": "eat in small bites"
+      },
+      {
+       "left": "be good at",
+       "right": "have a skill"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She was good ___ hiding her feelings.",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+     ],
+     "correctAnswer": "at"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "at?",
+      "What",
+      "getting",
+      "you",
+      "are"
+     ],
+     "correctOrder": [
+      "What",
+      "are",
+      "you",
+      "getting",
+      "at?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Through: the bridge",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Through: the bridge",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The best way out is always through. (Robert Frost, A Servant to Servants, 1914)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Through is a path with an entrance and an exit. The action has to last all the way across, so through also means finishing, surviving or seeing something to the end. The same word works as a preposition, as a particle and in three-part verbs, so it's the bridge between the two kinds of small word.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the through that's a particle.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "drove",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "through",
+       "feedback": "A preposition: through the storm.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "storm,",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "hotel",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "deal",
+       "feedback": "Not the particle through.",
+       "correct": false
+      },
+      {
+       "text": "fell",
+       "feedback": "The verb. Choose its particle.",
+       "correct": false
+      },
+      {
+       "text": "through.",
+       "feedback": "fall through = fail. Nothing after it: a particle.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "through."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "through is",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "We drove through the tunnel.",
+       "blanks": [
+        "a preposition",
+        "in one side, out the other"
+       ]
+      },
+      {
+       "header": "The deal fell through.",
+       "blanks": [
+        "a particle",
+        "failed"
+       ]
+      },
+      {
+       "header": "She pulled through.",
+       "blanks": [
+        "a particle",
+        "survived"
+       ]
+      },
+      {
+       "header": "I can't get through to him.",
+       "blanks": [
+        "part of a three-part verb",
+        "make him understand"
+       ]
+      },
+      {
+       "header": "Read it through.",
+       "blanks": [
+        "a particle",
+        "to the end"
+       ]
+      }
+     ],
+     "tokens": [
+      "part of a three-part verb",
+      "survived",
+      "a particle",
+      "a particle",
+      "a preposition",
+      "failed",
+      "a particle",
+      "in one side, out the other",
+      "to the end",
+      "make him understand"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The plan fell through. What happened?",
+     "options": [
+      "It succeeded.",
+      "It was delayed.",
+      "It failed.",
+      "It fell on the floor."
+     ],
+     "correctAnswer": "It failed."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Did you get ___ to the bank? The line was busy.",
+     "options": [
+      "over",
+      "across",
+      "by",
+      "through"
+     ],
+     "correctAnswer": "through"
+    },
+    {
+     "type": "gapFill",
+     "template": "After a week in the hospital, she pulled _____.",
+     "correctAnswers": [
+      "through"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "through",
+      "We'll",
+      "this",
+      "together.",
+      "get"
+     ],
+     "correctOrder": [
+      "We'll",
+      "get",
+      "through",
+      "this",
+      "together."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She has ___ through a lot this year.",
+     "options": [
+      "be",
+      "been",
+      "being",
+      "was"
+     ],
+     "correctAnswer": "been"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "go through",
+       "right": "experience something hard"
+      },
+      {
+       "left": "see through",
+       "right": "not be fooled by"
+      },
+      {
+       "left": "follow through",
+       "right": "finish what you started"
+      },
+      {
+       "left": "fall through",
+       "right": "fail to happen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Over and across: the arc and the crossing",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Over and across: the arc and the crossing",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "It ain't over till it's over. (Yogi Berra, baseball player, 1973)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Over draws an arc from one side to the other. Over the top means covering or controlling. Over again means repeating. Over and done means finished. Across is flatter: a straight crossing, often of an idea from one person to another.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word for a straight crossing.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "came",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "across",
+       "feedback": "come across = find by chance. A crossing.",
+       "correct": true
+      },
+      {
+       "text": "your",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "old",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "letters",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "while",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "were",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "away,",
+       "feedback": "Away: distance.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "think",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not the crossing word.",
+       "correct": false
+      },
+      {
+       "text": "over.",
+       "feedback": "Over: an arc. Think it over = consider.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "across"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Particle",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "Think it ___.",
+       "blanks": [
+        "over",
+        "consider"
+       ]
+      },
+      {
+       "header": "She took ___ the company.",
+       "blanks": [
+        "over",
+        "control"
+       ]
+      },
+      {
+       "header": "I came ___ an old photo.",
+       "blanks": [
+        "across",
+        "found by chance"
+       ]
+      },
+      {
+       "header": "He comes ___ as shy.",
+       "blanks": [
+        "across",
+        "seems"
+       ]
+      },
+      {
+       "header": "Can you come ___ tonight?",
+       "blanks": [
+        "over",
+        "visit"
+       ]
+      },
+      {
+       "header": "The party is ___.",
+       "blanks": [
+        "over",
+        "finished"
+       ]
+      }
+     ],
+     "tokens": [
+      "across",
+      "over",
+      "consider",
+      "seems",
+      "over",
+      "control",
+      "over",
+      "across",
+      "finished",
+      "over",
+      "visit",
+      "found by chance"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He came across as rude. means...",
+     "options": [
+      "He crossed the street rudely.",
+      "He seemed rude.",
+      "He found something rude.",
+      "He was rude on purpose."
+     ],
+     "correctAnswer": "He seemed rude."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It took her months to get ___ the breakup.",
+     "options": [
+      "over",
+      "across",
+      "off",
+      "on"
+     ],
+     "correctAnswer": "over"
+    },
+    {
+     "type": "gapFill",
+     "template": "I need some time to think it _____.",
+     "correctAnswers": [
+      "over",
+      "through"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "over",
+      "took",
+      "The",
+      "cat",
+      "bed.",
+      "my"
+     ],
+     "correctOrder": [
+      "The",
+      "cat",
+      "took",
+      "over",
+      "my",
+      "bed."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Let me think over it.",
+      "Let me over think it.",
+      "Let me think it across.",
+      "Let me think it over."
+     ],
+     "correctAnswer": "Let me think it over."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "get across",
+       "right": "make people understand"
+      },
+      {
+       "left": "take over",
+       "right": "take control"
+      },
+      {
+       "left": "do over",
+       "right": "do again"
+      },
+      {
+       "left": "run over",
+       "right": "hit with a car"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Away, back and around",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Away, back and around",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I'll be back. (The Terminator, 1984)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Away is distance from a starting point: leaving, fading, or keeping at a task without stopping. Back is the return trip, and also holding something from going forward. Around has no destination: aimless movement, avoiding something, or finally getting to it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word for the return trip.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "gave",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "away",
+       "feedback": "Away: distance. Given to others.",
+       "correct": false
+      },
+      {
+       "text": "her",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "old",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "clothes,",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "then",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "called",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "back",
+       "feedback": "call back = return the call.",
+       "correct": true
+      },
+      {
+       "text": "and",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "stopped",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "messing",
+       "feedback": "Not the return word.",
+       "correct": false
+      },
+      {
+       "text": "around.",
+       "feedback": "Around: no destination.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "back"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Particle",
+      "Picture",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "away",
+       "blanks": [
+        "distance",
+        "The music faded away."
+       ]
+      },
+      {
+       "header": "back",
+       "blanks": [
+        "return",
+        "I'll call you back."
+       ]
+      },
+      {
+       "header": "around",
+       "blanks": [
+        "no destination",
+        "Stop messing around."
+       ]
+      },
+      {
+       "header": "away (with work)",
+       "blanks": [
+        "keep at it",
+        "She worked away all night."
+       ]
+      },
+      {
+       "header": "back (with hold)",
+       "blanks": [
+        "stop moving forward",
+        "Hold back your tears."
+       ]
+      }
+     ],
+     "tokens": [
+      "She worked away all night.",
+      "distance",
+      "no destination",
+      "return",
+      "Hold back your tears.",
+      "keep at it",
+      "stop moving forward",
+      "Stop messing around.",
+      "The music faded away.",
+      "I'll call you back."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I finally got around to fixing the sink. means...",
+     "options": [
+      "I fixed it in a circle.",
+      "I avoided it.",
+      "I fixed it after a long delay.",
+      "I fixed it quickly."
+     ],
+     "correctAnswer": "I fixed it after a long delay."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Can I give it ___ tomorrow?",
+     "options": [
+      "away",
+      "back",
+      "around",
+      "off"
+     ],
+     "correctAnswer": "back"
+    },
+    {
+     "type": "gapFill",
+     "template": "He got _____ with it. Nobody noticed.",
+     "correctAnswers": [
+      "away"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "back",
+      "I'll",
+      "later.",
+      "you",
+      "call"
+     ],
+     "correctOrder": [
+      "I'll",
+      "call",
+      "you",
+      "back",
+      "later."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She ___ her bike away last year.",
+     "options": [
+      "give",
+      "given",
+      "gived",
+      "gave"
+     ],
+     "correctAnswer": "gave"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "give away",
+       "right": "give for free"
+      },
+      {
+       "left": "hold back",
+       "right": "not show, or not move forward"
+      },
+      {
+       "left": "come around",
+       "right": "change your mind"
+      },
+      {
+       "left": "mess around",
+       "right": "behave without purpose"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Metaphor: from place to idea",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Metaphor: from place to idea",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "HAPPY IS UP; SAD IS DOWN. (George Lakoff and Mark Johnson, Metaphors We Live By, 1980)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Most phrasal verbs started as movement in space. Then the space became an idea: more is up, known is out, control is over, finished is off. Once you see the map, a new phrasal verb isn't a list item; it's a place.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the particle that means more.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Prices",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "up,",
+       "feedback": "More is up.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "secret",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "out,",
+       "feedback": "Known is out.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "mood",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Not the more particle.",
+       "correct": false
+      },
+      {
+       "text": "down.",
+       "feedback": "Worse is down.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "up,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Particle",
+      "Idea"
+     ],
+     "rows": [
+      {
+       "header": "Prices went up.",
+       "blanks": [
+        "up",
+        "more"
+       ]
+      },
+      {
+       "header": "I'm feeling down.",
+       "blanks": [
+        "down",
+        "worse"
+       ]
+      },
+      {
+       "header": "The secret got out.",
+       "blanks": [
+        "out",
+        "known"
+       ]
+      },
+      {
+       "header": "She's in.",
+       "blanks": [
+        "in",
+        "included"
+       ]
+      },
+      {
+       "header": "The boss took over.",
+       "blanks": [
+        "over",
+        "control"
+       ]
+      },
+      {
+       "header": "The deal is off.",
+       "blanks": [
+        "off",
+        "ended"
+       ]
+      }
+     ],
+     "tokens": [
+      "more",
+      "out",
+      "control",
+      "up",
+      "worse",
+      "over",
+      "known",
+      "in",
+      "ended",
+      "off",
+      "included",
+      "down"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Things are looking up. means...",
+     "options": [
+      "Things are getting better.",
+      "People are looking at the sky.",
+      "Things are getting more expensive.",
+      "Things are finished."
+     ],
+     "correctAnswer": "Things are getting better."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Sales are ___ this month; we're worried.",
+     "options": [
+      "up",
+      "out",
+      "down",
+      "over"
+     ],
+     "correctAnswer": "down"
+    },
+    {
+     "type": "gapFill",
+     "template": "Keep your chin _____!",
+     "correctAnswers": [
+      "up"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "more is",
+       "right": "up"
+      },
+      {
+       "left": "known is",
+       "right": "out"
+      },
+      {
+       "left": "control is",
+       "right": "over"
+      },
+      {
+       "left": "finished is",
+       "right": "off"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Prices have went up.",
+      "Prices has gone up.",
+      "Prices have gone up.",
+      "Prices gone up have."
+     ],
+     "correctAnswer": "Prices have gone up."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "up,",
+      "Cheer",
+      "will",
+      "tomorrow",
+      "be",
+      "better."
+     ],
+     "correctOrder": [
+      "Cheer",
+      "up,",
+      "tomorrow",
+      "will",
+      "be",
+      "better."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phrasal verb or one-word verb?",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Phrasal verb or one-word verb?",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "This is the sort of English up with which I will not put. (attributed to Winston Churchill)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Most phrasal verbs have a formal twin from Latin or French. Speech picks the phrasal verb; formal writing picks the single word. The single word sounds stiff with friends; the phrasal verb sounds casual in a report.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the formal twin of put off.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the formal twin.",
+       "correct": false
+      },
+      {
+       "text": "meeting",
+       "feedback": "A noun.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "Not the formal twin.",
+       "correct": false
+      },
+      {
+       "text": "been",
+       "feedback": "The passive helper.",
+       "correct": false
+      },
+      {
+       "text": "postponed",
+       "feedback": "postpone = put off, in a suit.",
+       "correct": true
+      },
+      {
+       "text": "until",
+       "feedback": "Not the formal twin.",
+       "correct": false
+      },
+      {
+       "text": "further",
+       "feedback": "Not the formal twin.",
+       "correct": false
+      },
+      {
+       "text": "notice.",
+       "feedback": "A noun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "postponed"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrasal verb",
+      "Formal twin",
+      "Where you'd see it"
+     ],
+     "rows": [
+      {
+       "header": "put off",
+       "blanks": [
+        "postpone",
+        "a business email"
+       ]
+      },
+      {
+       "header": "find out",
+       "blanks": [
+        "discover",
+        "a science report"
+       ]
+      },
+      {
+       "header": "put up with",
+       "blanks": [
+        "tolerate",
+        "a contract"
+       ]
+      },
+      {
+       "header": "go up",
+       "blanks": [
+        "increase",
+        "a financial report"
+       ]
+      },
+      {
+       "header": "look into",
+       "blanks": [
+        "investigate",
+        "a police statement"
+       ]
+      }
+     ],
+     "tokens": [
+      "a financial report",
+      "postpone",
+      "investigate",
+      "a contract",
+      "tolerate",
+      "increase",
+      "a police statement",
+      "a business email",
+      "a science report",
+      "discover"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence fits a formal report?",
+     "options": [
+      "Prices went up 4%.",
+      "Prices increased by 4%.",
+      "Prices shot up like crazy.",
+      "Prices are going up and up."
+     ],
+     "correctAnswer": "Prices increased by 4%."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one sounds natural in a text to a friend?",
+     "options": [
+      "Can we postpone our dinner engagement?",
+      "Can we push dinner back?",
+      "Can we push back dinner it?",
+      "Can we push dinner to back Friday?"
+     ],
+     "correctAnswer": "Can we push dinner back?"
+    },
+    {
+     "type": "gapFill",
+     "template": "We need to _____ out why the server crashed.",
+     "correctAnswers": [
+      "find",
+      "figure",
+      "work",
+      "sort"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "investigate",
+      "will",
+      "The",
+      "police",
+      "matter.",
+      "the"
+     ],
+     "correctOrder": [
+      "The",
+      "police",
+      "will",
+      "investigate",
+      "the",
+      "matter."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The company was ___ up in 1998.",
+     "options": [
+      "setted",
+      "sat",
+      "set",
+      "setting"
+     ],
+     "correctAnswer": "set"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "carry out",
+       "right": "perform"
+      },
+      {
+       "left": "put up with",
+       "right": "tolerate"
+      },
+      {
+       "left": "turn down",
+       "right": "reject"
+      },
+      {
+       "left": "go up",
+       "right": "increase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: stress splits verb and noun",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: stress splits verb and noun",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Verbing weirds language. (Bill Watterson, Calvin and Hobbes, 1993)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Many phrasal verbs have a noun twin, and stress tells them apart. The verb stresses the particle; the noun stresses the verb. Writing shows it too: the noun is one word, or hyphenated, and the verb is two.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the noun.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "car",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "broke",
+       "feedback": "The verb, with its particle down.",
+       "correct": false
+      },
+      {
+       "text": "down,",
+       "feedback": "The particle of the verb: stressed.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "breakdown",
+       "feedback": "The noun: one word, stress on BREAK.",
+       "correct": true
+      },
+      {
+       "text": "cost",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the noun twin.",
+       "correct": false
+      },
+      {
+       "text": "fortune.",
+       "feedback": "Ouch.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "breakdown"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Verb or noun?",
+      "Stress on"
+     ],
+     "rows": [
+      {
+       "header": "to set up",
+       "blanks": [
+        "verb",
+        "up"
+       ]
+      },
+      {
+       "header": "a setup",
+       "blanks": [
+        "noun",
+        "set"
+       ]
+      },
+      {
+       "header": "to work out",
+       "blanks": [
+        "verb",
+        "out"
+       ]
+      },
+      {
+       "header": "a workout",
+       "blanks": [
+        "noun",
+        "work"
+       ]
+      },
+      {
+       "header": "to check in",
+       "blanks": [
+        "verb",
+        "in"
+       ]
+      },
+      {
+       "header": "a check-in",
+       "blanks": [
+        "noun",
+        "check"
+       ]
+      }
+     ],
+     "tokens": [
+      "verb",
+      "work",
+      "set",
+      "up",
+      "noun",
+      "verb",
+      "verb",
+      "check",
+      "out",
+      "in",
+      "noun",
+      "noun"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the noun?",
+     "options": [
+      "take off",
+      "took off",
+      "taking off",
+      "a takeoff"
+     ],
+     "correctAnswer": "a takeoff"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Check-___ closes 40 minutes before departure.",
+     "options": [
+      "in",
+      "up",
+      "on",
+      "over"
+     ],
+     "correctAnswer": "in"
+    },
+    {
+     "type": "gapFill",
+     "template": "I do a 20-minute _____ every morning.",
+     "correctAnswers": [
+      "workout",
+      "work-out"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "a breakdown",
+       "right": "a failure, or a collapse"
+      },
+      {
+       "left": "a setup",
+       "right": "an arrangement, or a trap"
+      },
+      {
+       "left": "a turnout",
+       "right": "the number of people who came"
+      },
+      {
+       "left": "a comeback",
+       "right": "a return to success"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "The car breakdowned.",
+      "The car broke-downed.",
+      "The car broke down.",
+      "The car was breakdown."
+     ],
+     "correctAnswer": "The car broke down."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "We",
+      "a",
+      "huge",
+      "turnout."
+     ],
+     "correctOrder": [
+      "We",
+      "had",
+      "a",
+      "huge",
+      "turnout."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: particle or preposition? A tree",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: particle or preposition? A tree",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Time flies like an arrow; fruit flies like a banana. (attributed to Anthony Oettinger, linguist, 1966)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The same words can hide two structures. In one sentence the small word joins the noun after it; in another it joins the verb before it. The movement test tells them apart: a particle can move after the object, a preposition can't. A tree shows where each word hangs.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that could move after the object.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the movable word.",
+       "correct": false
+      },
+      {
+       "text": "looked",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "A particle: she looked the word up. It moves.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the movable word.",
+       "correct": false
+      },
+      {
+       "text": "word",
+       "feedback": "The object.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "A preposition: in the dictionary. It stays.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the movable word.",
+       "correct": false
+      },
+      {
+       "text": "dictionary.",
+       "feedback": "Not the movable word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "up"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "up is",
+      "Can it move?"
+     ],
+     "rows": [
+      {
+       "header": "She looked up the chimney.",
+       "blanks": [
+        "a preposition",
+        "no"
+       ]
+      },
+      {
+       "header": "She looked up the word.",
+       "blanks": [
+        "a particle",
+        "yes"
+       ]
+      },
+      {
+       "header": "He ran up the stairs.",
+       "blanks": [
+        "a preposition",
+        "no"
+       ]
+      },
+      {
+       "header": "He ran up a huge bill.",
+       "blanks": [
+        "a particle",
+        "yes"
+       ]
+      },
+      {
+       "header": "They called up their friends.",
+       "blanks": [
+        "a particle",
+        "yes"
+       ]
+      },
+      {
+       "header": "They climbed up the hill.",
+       "blanks": [
+        "a preposition",
+        "no"
+       ]
+      }
+     ],
+     "tokens": [
+      "a preposition",
+      "a preposition",
+      "a preposition",
+      "a particle",
+      "a particle",
+      "yes",
+      "no",
+      "a particle",
+      "no",
+      "yes",
+      "yes",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She looked the chimney up.",
+      "She looked up it.",
+      "She looked the word up.",
+      "She up looked the word."
+     ],
+     "correctAnswer": "She looked the word up."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He ran up a huge bill. What happened?",
+     "options": [
+      "He climbed a bill.",
+      "He spent a lot.",
+      "He ran to the bill.",
+      "He paid the bill."
+     ],
+     "correctAnswer": "He spent a lot."
+    },
+    {
+     "type": "gapFill",
+     "template": "I don't know this word. I'll look it _____.",
+     "correctAnswers": [
+      "up"
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "it",
+      "up.",
+      "turn",
+      "Please"
+     ],
+     "correctOrder": [
+      "Please",
+      "turn",
+      "it",
+      "up."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Time flies like an arrow. What could flies be?",
+     "options": [
+      "only a verb",
+      "only a noun",
+      "an adjective",
+      "a verb or a noun"
+     ],
+     "correctAnswer": "a verb or a noun"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "look up the chimney",
+       "right": "up joins the chimney"
+      },
+      {
+       "left": "look up the word",
+       "right": "up joins look"
+      },
+      {
+       "left": "run up the stairs",
+       "right": "a path"
+      },
+      {
+       "left": "run up a bill",
+       "right": "a result"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: particles change the action",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: particles change the action",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Begin at the beginning... and go on till you come to the end: then stop. (Lewis Carroll, Alice in Wonderland, 1865)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A particle doesn't just add a direction; it changes the shape of the action. A plain verb can be an open activity; with a particle it gets an end point or a result. That's why phrasal verbs feel so natural to natives: the particle tells you where the action is going, and whether it gets there.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the particle that gives the action an end point.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the end-point particle.",
+       "correct": false
+      },
+      {
+       "text": "wrote",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "A preposition of time: open activity.",
+       "correct": false
+      },
+      {
+       "text": "an",
+       "feedback": "Not the end-point particle.",
+       "correct": false
+      },
+      {
+       "text": "hour,",
+       "feedback": "Open-ended.",
+       "correct": false
+      },
+      {
+       "text": "then",
+       "feedback": "Not the end-point particle.",
+       "correct": false
+      },
+      {
+       "text": "wrote",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the end-point particle.",
+       "correct": false
+      },
+      {
+       "text": "address",
+       "feedback": "Not the end-point particle.",
+       "correct": false
+      },
+      {
+       "text": "down.",
+       "feedback": "write down: fixed on paper. Done.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "down."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Open or finished?",
+      "Particle"
+     ],
+     "rows": [
+      {
+       "header": "I'm eating.",
+       "blanks": [
+        "open",
+        "none"
+       ]
+      },
+      {
+       "header": "Eat it up.",
+       "blanks": [
+        "finished",
+        "up"
+       ]
+      },
+      {
+       "header": "He was writing.",
+       "blanks": [
+        "open",
+        "none"
+       ]
+      },
+      {
+       "header": "He wrote it down.",
+       "blanks": [
+        "finished",
+        "down"
+       ]
+      },
+      {
+       "header": "They talked.",
+       "blanks": [
+        "open",
+        "none"
+       ]
+      },
+      {
+       "header": "They talked it over.",
+       "blanks": [
+        "finished",
+        "over"
+       ]
+      }
+     ],
+     "tokens": [
+      "open",
+      "finished",
+      "none",
+      "open",
+      "none",
+      "down",
+      "over",
+      "none",
+      "finished",
+      "finished",
+      "up",
+      "open"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Eat up, we're leaving! What does up add?",
+     "options": [
+      "Eat upstairs.",
+      "Eat more slowly.",
+      "Finish all of it.",
+      "Start eating."
+     ],
+     "correctAnswer": "Finish all of it."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Drink ___, it's last call!",
+     "options": [
+      "in",
+      "off",
+      "over",
+      "up"
+     ],
+     "correctAnswer": "up"
+    },
+    {
+     "type": "gapFill",
+     "template": "Tear _____ the old letters and recycle them.",
+     "correctAnswers": [
+      "up"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "eat",
+       "right": "an open activity"
+      },
+      {
+       "left": "eat up",
+       "right": "finish eating"
+      },
+      {
+       "left": "burn",
+       "right": "an open process"
+      },
+      {
+       "left": "burn down",
+       "right": "destroy completely"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Have you ___ up your mind?",
+     "options": [
+      "make",
+      "made",
+      "maked",
+      "making"
+     ],
+     "correctAnswer": "made"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "it",
+      "over.",
+      "Let's",
+      "talk"
+     ],
+     "correctOrder": [
+      "Let's",
+      "talk",
+      "it",
+      "over."
+     ]
+    }
+   ]
   }
  ]
 }

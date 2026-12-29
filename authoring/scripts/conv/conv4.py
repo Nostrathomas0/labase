@@ -8,6 +8,9 @@ for title,qs in ns['G4']:
 ns2={}; exec(open('/tmp/g4p_gi.py').read().split("\nbuild(")[0], ns2)
 for title,qs in ns2['G']:
     m=re.match(r'(.+?) (\d+)\.',title); pq[(m.group(1),int(m.group(2)))]=qs
+ns3={}; exec(open('/tmp/g4p_pc.py').read().split("\nnote=")[0], ns3)
+for title,qs in ns3['PV']+ns3['CD']:
+    m=re.match(r'(.+?) (\d+)\.',title); pq[(m.group(1),int(m.group(2)))]=qs
 pl={}; exec(open('/tmp/g4/data2.py').read(), pl); exec(open('/tmp/g4/cond.py').read(), pl)
 files=[('Participles','PART','1Participles','participles'),('Gerunds & infinitives','GI','2GerundsInfinitives','gerunds-infinitives'),('Phrasal verbs','PV','3PhrasalVerbs','phrasal-verbs'),('Conditionals','COND','4Conditionals','conditionals')]
 os.makedirs('src/data/grammar/G4',exist_ok=True)
