@@ -1,6 +1,7 @@
 // HamburgerNavigation.js - Updated with Score Display
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { isStandalone } from '../../utils/installPrompt';
 import { LEVELS, EXAMS, getLessonsByLevel, lessonPath } from '../../catalogue/catalogue';
 import { SESSIONS } from '../../data/sessions';
 
@@ -95,6 +96,12 @@ useEffect(() => {
           >
             📖 Glossary & verb chain
           </Link>
+
+          {!isStandalone() && (
+            <Link to="/install" className={`nav-item ${isActiveRoute('/install') ? 'active' : ''}`} onClick={handleLinkClick}>
+              📲 Install the app
+            </Link>
+          )}
 
  
           {progressManager && overallStats && (

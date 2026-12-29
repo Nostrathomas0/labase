@@ -71,3 +71,22 @@ content/vocab/PB0.md       vocabulary list, sent in the reminder email the day b
 | `imageDisplay` | `imagePath` (`altText` recommended) | path as in `src/imageMap.js` |
 
 Use straight apostrophes (`'`) in answers: curly ones (`’`) mark students wrong.
+
+## Installing the app with a student (on the phone)
+
+Send them **languapps.com/install** (staging: staging.languapps.com/install). No sign-in needed.
+
+- To make the installed app open on their class the first time, add the session: `languapps.com/install?go=/session/PB1`.
+- Ask: "What does the gray box say?" The code tells you which steps they see:
+
+| Code | Device | What they do |
+| --- | --- | --- |
+| AND | Android, Chrome | Blue "Install the app" button, or ⋮ → Install app |
+| AND-SAMSUNG | Samsung Internet | Button, or ☰ → Add page to → Home screen |
+| IOS | iPhone/iPad, Safari | Share → Add to Home Screen → Add |
+| IOS-OTHER | iPhone, Chrome etc. | Share → Add to Home Screen (or switch to Safari) |
+| INAPP | Link opened inside WhatsApp, Instagram… | Menu → Open in browser, then follow the new steps |
+| DESK | Computer, Chrome/Edge | Button, or the install icon in the address bar |
+| MAC-SAFARI | Mac, Safari | File → Add to Dock |
+| DESK-FIREFOX | Computer, Firefox | Can't install: use Chrome/Edge |
+| OK | Already installed | Nothing to do |

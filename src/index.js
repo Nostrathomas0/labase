@@ -1,5 +1,6 @@
 //index.js
 import './firebaseInit'
+import './utils/installPrompt'; // catch the install offer before React draws
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import './index.css';

@@ -3,9 +3,10 @@ import './firebaseInit';
 import './App.css';
 import './styles/mobile-layout.css';
 import './styles/auth.css';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AuthProvider } from './components/AuthContext';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate } from 'react-router-dom';
+import { isStandalone, takeLanding } from './utils/installPrompt';
 import ProtectedRoute from './components/ProtectedRoute';
 import { ProgressManager } from './utils/ProgressManager';
 
@@ -22,6 +23,18 @@ import GlossaryPage from './views/GlossaryPage';
 import ExamsHomePage from './views/ExamsHomePage';
 import ExamTypePage from './views/ExamTypePage';
 import SessionPage from './views/SessionPage';
+import InstallPage from './views/InstallPage';
+
+// First open of the installed app: go where /install?go=… said (e.g. the student's class session)
+function AfterInstallLanding() {
+  const navigate = useNavigate();
+  useEffect(() => {
+    if (!isStandalone()) return;
+    const to = takeLanding();
+    if (to) navigate(to, { replace: true });
+  }, [navigate]);
+  return null;
+}
 
 function App() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -33,6 +46,7 @@ function App() {
   return (
     <Router>
       <AuthProvider>
+        <AfterInstallLanding />
         <div className="app">
           <MainHeader onToggleSidebar={toggleSidebar} progressManager={progressManager} />
 
@@ -47,6 +61,7 @@ function App() {
           <main className="main-content">
             <Routes>
               <Route path="/login" element={<LoginPage />} />
+              <Route path="/install" element={<InstallPage />} />
               <Route path="/" element={<ProtectedRoute><HomePage /></ProtectedRoute>} />
 
               {/* Exams — static paths outrank the :level routes below */}
