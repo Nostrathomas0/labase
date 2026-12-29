@@ -1,0 +1,1733 @@
+{
+ "id": "en-grammar-g3-relative",
+ "title": "Relative clauses",
+ "topic": "Relative clauses",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The Man Who Knew Too Much. (Alfred Hitchcock, film title, 1934)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A clause is a group of words with a subject and a verb. A relative clause is an extra clause tucked into a noun phrase. It avoids repetition, describes a noun with a whole clause before the sentence finishes, and lets you put the important information first and the identifying details after.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that starts the relative clause.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the start of the relative clause.",
+       "correct": false
+      },
+      {
+       "text": "guy",
+       "feedback": "The noun the clause hangs off.",
+       "correct": false
+      },
+      {
+       "text": "who",
+       "feedback": "The relative pronoun: it opens the clause and stands in for the guy.",
+       "correct": true
+      },
+      {
+       "text": "sold",
+       "feedback": "Not the start of the relative clause.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the start of the relative clause.",
+       "correct": false
+      },
+      {
+       "text": "this",
+       "feedback": "Not the start of the relative clause.",
+       "correct": false
+      },
+      {
+       "text": "car",
+       "feedback": "Not the start of the relative clause.",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "feedback": "Not the start of the relative clause.",
+       "correct": false
+      },
+      {
+       "text": "vanished.",
+       "feedback": "The main verb. Suspicious.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "who"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Relative clause",
+      "Describes"
+     ],
+     "rows": [
+      {
+       "header": "The guy who sold me this car vanished.",
+       "blanks": [
+        "who sold me this car",
+        "the guy"
+       ]
+      },
+      {
+       "header": "The book that I'm reading is long.",
+       "blanks": [
+        "that I'm reading",
+        "the book"
+       ]
+      },
+      {
+       "header": "The town where I grew up is tiny.",
+       "blanks": [
+        "where I grew up",
+        "the town"
+       ]
+      },
+      {
+       "header": "The day when we met was rainy.",
+       "blanks": [
+        "when we met",
+        "the day"
+       ]
+      },
+      {
+       "header": "The woman whose car was stolen called.",
+       "blanks": [
+        "whose car was stolen",
+        "the woman"
+       ]
+      }
+     ],
+     "tokens": [
+      "where I grew up",
+      "the book",
+      "the day",
+      "when we met",
+      "the woman",
+      "the guy",
+      "that I'm reading",
+      "who sold me this car",
+      "whose car was stolen",
+      "the town"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence contains a relative clause?",
+     "options": [
+      "We danced to the song.",
+      "The song that we danced to is playing.",
+      "The song is playing now.",
+      "Dancing to songs is fun."
+     ],
+     "correctAnswer": "The song that we danced to is playing."
+    },
+    {
+     "type": "gapFill",
+     "template": "The scientist _____ discovered radium was Marie Curie.",
+     "correctAnswers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "strive",
+       "right": "striven"
+      },
+      {
+       "left": "arise",
+       "right": "arisen"
+      },
+      {
+       "left": "awake",
+       "right": "awoken"
+      },
+      {
+       "left": "slay",
+       "right": "slain"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The novel ___ begins Call me Ishmael is Moby-Dick.",
+     "options": [
+      "who",
+      "where",
+      "that",
+      "whose"
+     ],
+     "correctAnswer": "that"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Who's that? B: That's the guy ___ fixed my laptop.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "correctAnswer": "who"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "that",
+      "The",
+      "I",
+      "is",
+      "book",
+      "long.",
+      "bought"
+     ],
+     "correctOrder": [
+      "The",
+      "book",
+      "that",
+      "I",
+      "bought",
+      "is",
+      "long."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "who, which, that",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "who, which, that",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "He who laughs last laughs best. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A relative clause hangs off a noun and tells you which one, or tells you more about it. The pronoun at the front depends on the noun: who for people, which for things, that for either. The relative pronoun does two jobs at once: it links the clause to the noun, and it stands in for that noun inside the clause.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the pronoun for a thing.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "teacher",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "who",
+       "feedback": "who: for a person, the teacher.",
+       "correct": false
+      },
+      {
+       "text": "inspired",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "wrote",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "book",
+       "feedback": "The noun which hangs off.",
+       "correct": false
+      },
+      {
+       "text": "which",
+       "feedback": "which: for a thing, the book.",
+       "correct": true
+      },
+      {
+       "text": "changed",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      },
+      {
+       "text": "life.",
+       "feedback": "Not the thing pronoun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "which"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Noun",
+      "Pronoun",
+      "Also possible"
+     ],
+     "rows": [
+      {
+       "header": "the woman",
+       "blanks": [
+        "who",
+        "that"
+       ]
+      },
+      {
+       "header": "the car",
+       "blanks": [
+        "which",
+        "that"
+       ]
+      },
+      {
+       "header": "the teacher",
+       "blanks": [
+        "who",
+        "that"
+       ]
+      },
+      {
+       "header": "the movie",
+       "blanks": [
+        "which",
+        "that"
+       ]
+      },
+      {
+       "header": "my dog",
+       "blanks": [
+        "which",
+        "who, if you love it"
+       ]
+      },
+      {
+       "header": "the people",
+       "blanks": [
+        "who",
+        "that"
+       ]
+      }
+     ],
+     "tokens": [
+      "that",
+      "which",
+      "who",
+      "that",
+      "which",
+      "who",
+      "who, if you love it",
+      "that",
+      "that",
+      "that",
+      "which",
+      "who"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The phone ___ I bought last week is already broken.",
+     "options": [
+      "who",
+      "where",
+      "whose",
+      "that"
+     ],
+     "correctAnswer": "that"
+    },
+    {
+     "type": "gapFill",
+     "template": "The Titanic, _____ sank in 1912, was called unsinkable.",
+     "correctAnswers": [
+      "which"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Gregor Mendel, ___ experiments with pea plants founded genetics, was a monk.",
+     "options": [
+      "who",
+      "whose",
+      "which",
+      "that"
+     ],
+     "correctAnswer": "whose"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "lie (recline)",
+       "right": "lain"
+      },
+      {
+       "left": "lie (tell an untruth)",
+       "right": "lied"
+      },
+      {
+       "left": "lay",
+       "right": "laid"
+      },
+      {
+       "left": "hang (a picture)",
+       "right": "hung"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Which one's yours? B: The one ___ has the dent.",
+     "options": [
+      "where",
+      "who",
+      "that",
+      "what"
+     ],
+     "correctAnswer": "that"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "The people who live here are friendly.",
+      "The people who lives here are friendly.",
+      "The people who they live here are friendly.",
+      "The people which live here are friendly."
+     ],
+     "correctAnswer": "The people who live here are friendly."
+    }
+   ]
+  },
+  {
+   "title": "where, when, whose",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "where, when, whose",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Home is where the heart is. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Places and times have their own relative words: where points at a place, when at a time. Whose is the possessive; it works for things too, though it can sound formal.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the possessive relative word.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "That's",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "woman",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "whose",
+       "feedback": "whose: her car.",
+       "correct": true
+      },
+      {
+       "text": "car",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "towed",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "from",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "where",
+       "feedback": "A place.",
+       "correct": false
+      },
+      {
+       "text": "we",
+       "feedback": "Not the possessive.",
+       "correct": false
+      },
+      {
+       "text": "parked.",
+       "feedback": "Not the possessive.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "whose"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "Word",
+      "Points at"
+     ],
+     "rows": [
+      {
+       "header": "the town ___ I grew up",
+       "blanks": [
+        "where",
+        "a place"
+       ]
+      },
+      {
+       "header": "the day ___ we met",
+       "blanks": [
+        "when",
+        "a time"
+       ]
+      },
+      {
+       "header": "the woman ___ car was stolen",
+       "blanks": [
+        "whose",
+        "a possession"
+       ]
+      },
+      {
+       "header": "the year ___ the Berlin Wall fell",
+       "blanks": [
+        "when",
+        "a time"
+       ]
+      },
+      {
+       "header": "the cafe ___ we first kissed",
+       "blanks": [
+        "where",
+        "a place"
+       ]
+      }
+     ],
+     "tokens": [
+      "a possession",
+      "where",
+      "when",
+      "when",
+      "a time",
+      "where",
+      "a place",
+      "a time",
+      "a place",
+      "whose"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "1789 was the year ___ the French Revolution began.",
+     "options": [
+      "whose",
+      "where",
+      "which",
+      "when"
+     ],
+     "correctAnswer": "when"
+    },
+    {
+     "type": "gapFill",
+     "template": "Stratford-upon-Avon is the town _____ Shakespeare was born.",
+     "correctAnswers": [
+      "where",
+      "in which"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I have a friend ___ brother is a pilot.",
+     "options": [
+      "who",
+      "whose",
+      "which",
+      "who's"
+     ],
+     "correctAnswer": "whose"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "stick",
+       "right": "stuck"
+      },
+      {
+       "left": "light",
+       "right": "lit"
+      },
+      {
+       "left": "spit",
+       "right": "spat"
+      },
+      {
+       "left": "creep",
+       "right": "crept"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Remember the place ___ we had that amazing pizza? B: Yes! Let's go back.",
+     "options": [
+      "which",
+      "when",
+      "where",
+      "whose"
+     ],
+     "correctAnswer": "where"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "whose",
+      "I",
+      "a",
+      "met",
+      "is",
+      "dog",
+      "famous.",
+      "man"
+     ],
+     "correctOrder": [
+      "I",
+      "met",
+      "a",
+      "man",
+      "whose",
+      "dog",
+      "is",
+      "famous."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Leaving out the pronoun",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Leaving out the pronoun",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Everything you can imagine is real. (attributed to Pablo Picasso)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "If the pronoun is the object of its clause, you can drop it. If it's the subject, it has to stay. Test it: if a noun or pronoun comes straight after, you can drop it. Natives drop it most of the time.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the pronoun you could drop.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "film",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "we comes right after: you can drop it.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "saw",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "great,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "man",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "who",
+       "feedback": "It's the subject of sold: it stays.",
+       "correct": false
+      },
+      {
+       "text": "sold",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "tickets",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      },
+      {
+       "text": "rude.",
+       "feedback": "Not the droppable pronoun.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "that"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "Drop it?",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "the film that we saw",
+       "blanks": [
+        "yes",
+        "a subject follows"
+       ]
+      },
+      {
+       "header": "the man who called you",
+       "blanks": [
+        "no",
+        "it's the subject"
+       ]
+      },
+      {
+       "header": "the cake that I baked",
+       "blanks": [
+        "yes",
+        "a subject follows"
+       ]
+      },
+      {
+       "header": "the dog that bit me",
+       "blanks": [
+        "no",
+        "it's the subject"
+       ]
+      },
+      {
+       "header": "the city which we visited",
+       "blanks": [
+        "yes",
+        "a subject follows"
+       ]
+      }
+     ],
+     "tokens": [
+      "yes",
+      "it's the subject",
+      "a subject follows",
+      "it's the subject",
+      "no",
+      "yes",
+      "no",
+      "a subject follows",
+      "yes",
+      "a subject follows"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one can lose its pronoun?",
+     "options": [
+      "the shoes that I bought",
+      "the girl who won",
+      "the shoes that hurt my feet",
+      "the bus that left early"
+     ],
+     "correctAnswer": "the shoes that I bought"
+    },
+    {
+     "type": "gapFill",
+     "template": "The pizza _____ ordered never arrived.",
+     "correctAnswers": [
+      "we",
+      "I",
+      "they",
+      "you",
+      "she",
+      "he"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "bend",
+       "right": "bent"
+      },
+      {
+       "left": "spend",
+       "right": "spent"
+      },
+      {
+       "left": "build",
+       "right": "built"
+      },
+      {
+       "left": "wind",
+       "right": "wound"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The ring Frodo carries was made by Sauron. Which pronoun was dropped?",
+     "options": [
+      "none",
+      "who, after Frodo",
+      "which, after Sauron",
+      "that, after ring"
+     ],
+     "correctAnswer": "that, after ring"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is this the jacket ___? B: Yep, that's the one.",
+     "options": [
+      "you wanted it",
+      "you wanted",
+      "that wanted",
+      "who you wanted"
+     ],
+     "correctAnswer": "you wanted"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "The",
+      "we",
+      "is",
+      "took",
+      "delayed.",
+      "train"
+     ],
+     "correctOrder": [
+      "The",
+      "train",
+      "we",
+      "took",
+      "is",
+      "delayed."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Defining vs non-defining",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Defining vs non-defining",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Those who cannot remember the past are condemned to repeat it. (George Santayana, 1905)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A defining clause picks the noun out of a crowd. A non-defining clause adds a fact about a noun you've already identified. The commas carry the difference: non-defining clauses take commas, never take that, and never drop their pronoun. In speech, the commas are pauses.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that starts the extra information.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the start of the extra information.",
+       "correct": false
+      },
+      {
+       "text": "sister,",
+       "feedback": "The noun: already identified.",
+       "correct": false
+      },
+      {
+       "text": "who",
+       "feedback": "Between commas: extra information. I have one sister.",
+       "correct": true
+      },
+      {
+       "text": "lives",
+       "feedback": "Not the start of the extra information.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Not the start of the extra information.",
+       "correct": false
+      },
+      {
+       "text": "Lisbon,",
+       "feedback": "Not the start of the extra information.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the start of the extra information.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the start of the extra information.",
+       "correct": false
+      },
+      {
+       "text": "chef.",
+       "feedback": "The main point.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "who"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Type",
+      "Tells you"
+     ],
+     "rows": [
+      {
+       "header": "My sister who lives in Lisbon is a chef.",
+       "blanks": [
+        "defining",
+        "I have more than one sister"
+       ]
+      },
+      {
+       "header": "My sister, who lives in Lisbon, is a chef.",
+       "blanks": [
+        "non-defining",
+        "I have one sister"
+       ]
+      },
+      {
+       "header": "The students who studied passed.",
+       "blanks": [
+        "defining",
+        "only some passed"
+       ]
+      },
+      {
+       "header": "The students, who studied, passed.",
+       "blanks": [
+        "non-defining",
+        "all of them passed"
+       ]
+      }
+     ],
+     "tokens": [
+      "defining",
+      "I have one sister",
+      "only some passed",
+      "non-defining",
+      "non-defining",
+      "defining",
+      "I have more than one sister",
+      "all of them passed"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Paris, ___ is the capital of France, hosted the 2024 Olympics.",
+     "options": [
+      "that",
+      "who",
+      "which",
+      "where"
+     ],
+     "correctAnswer": "which"
+    },
+    {
+     "type": "gapFill",
+     "template": "My father, _____ is 80, still runs every morning.",
+     "correctAnswers": [
+      "who"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Charles Darwin, ___ voyage on the Beagle changed biology, was seasick for most of it.",
+     "options": [
+      "whose",
+      "who",
+      "which",
+      "that"
+     ],
+     "correctAnswer": "whose"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "weep",
+       "right": "wept"
+      },
+      {
+       "left": "keep",
+       "right": "kept"
+      },
+      {
+       "left": "sleep",
+       "right": "slept"
+      },
+      {
+       "left": "kneel",
+       "right": "knelt"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I met your brother, ___ is hilarious, by the way.",
+     "options": [
+      "that",
+      "whom",
+      "which",
+      "who"
+     ],
+     "correctAnswer": "who"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is punctuated correctly?",
+     "options": [
+      "My car which is old, still runs.",
+      "My car, which is old, still runs.",
+      "My car, which is old still runs.",
+      "My car, that is old, still runs."
+     ],
+     "correctAnswer": "My car, which is old, still runs."
+    }
+   ]
+  },
+  {
+   "title": "which pointing back at a whole clause",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "which pointing back at a whole clause",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Sometimes which doesn't point at a noun; it points back at everything that came before it. This which always follows a comma, and it's how speakers add a comment after the fact. That can't do this job.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that points back at the whole idea.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "He",
+       "feedback": "Not the pointing word.",
+       "correct": false
+      },
+      {
+       "text": "didn't",
+       "feedback": "Not the pointing word.",
+       "correct": false
+      },
+      {
+       "text": "call,",
+       "feedback": "The end of the idea which points back at.",
+       "correct": false
+      },
+      {
+       "text": "which",
+       "feedback": "which = the fact that he didn't call.",
+       "correct": true
+      },
+      {
+       "text": "was",
+       "feedback": "Not the pointing word.",
+       "correct": false
+      },
+      {
+       "text": "strange.",
+       "feedback": "The comment.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "which"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "which points at",
+      "Comma?"
+     ],
+     "rows": [
+      {
+       "header": "He didn't call, which was strange.",
+       "blanks": [
+        "the whole clause",
+        "yes"
+       ]
+      },
+      {
+       "header": "The car which I bought is red.",
+       "blanks": [
+        "the car",
+        "no"
+       ]
+      },
+      {
+       "header": "She passed, which surprised everyone.",
+       "blanks": [
+        "the whole clause",
+        "yes"
+       ]
+      },
+      {
+       "header": "The book, which was long, was boring.",
+       "blanks": [
+        "the book",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "the book",
+      "yes",
+      "the whole clause",
+      "yes",
+      "no",
+      "yes",
+      "the whole clause",
+      "the car"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It rained all week, ___ ruined our vacation.",
+     "options": [
+      "that",
+      "what",
+      "which",
+      "who"
+     ],
+     "correctAnswer": "which"
+    },
+    {
+     "type": "gapFill",
+     "template": "The train was late, _____ meant I missed my interview.",
+     "correctAnswers": [
+      "which"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Galileo argued that the Earth moved around the Sun, ___ got him into serious trouble with the Church.",
+     "options": [
+      "which",
+      "that",
+      "what",
+      "who"
+     ],
+     "correctAnswer": "which"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "beat",
+       "right": "beaten"
+      },
+      {
+       "left": "get",
+       "right": "gotten"
+      },
+      {
+       "left": "tread",
+       "right": "trodden"
+      },
+      {
+       "left": "prove",
+       "right": "proven"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My flight got canceled, ___ means I'm stuck here tonight.",
+     "options": [
+      "that",
+      "what",
+      "it",
+      "which"
+     ],
+     "correctAnswer": "which"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "She quit her job, that nobody expected.",
+      "She quit her job, which nobody expected.",
+      "She quit her job, what nobody expected.",
+      "She quit her job which, nobody expected."
+     ],
+     "correctAnswer": "She quit her job, which nobody expected."
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: the preposition at the end",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: the preposition at the end",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Ask not for whom the bell tolls; it tolls for thee. (John Donne, 1624)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When the relative pronoun is the object of a preposition, the preposition has two places to go: in front of whom or which, which is formal, or at the end, which is everyday. The old rule against ending a sentence on a preposition never matched how English is spoken.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the preposition that ended up at the end.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Who",
+       "feedback": "The question word.",
+       "correct": false
+      },
+      {
+       "text": "are",
+       "feedback": "Not the end preposition.",
+       "correct": false
+      },
+      {
+       "text": "you",
+       "feedback": "Not the end preposition.",
+       "correct": false
+      },
+      {
+       "text": "talking",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "to?",
+       "feedback": "Everyday English: the preposition waits at the end.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "to?"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Everyday",
+      "Formal",
+      "Preposition"
+     ],
+     "rows": [
+      {
+       "header": "the person I spoke to",
+       "blanks": [
+        "the person to whom I spoke",
+        "to"
+       ]
+      },
+      {
+       "header": "the house I grew up in",
+       "blanks": [
+        "the house in which I grew up",
+        "in"
+       ]
+      },
+      {
+       "header": "the topic we argued about",
+       "blanks": [
+        "the topic about which we argued",
+        "about"
+       ]
+      },
+      {
+       "header": "the friend I live with",
+       "blanks": [
+        "the friend with whom I live",
+        "with"
+       ]
+      }
+     ],
+     "tokens": [
+      "to",
+      "the person to whom I spoke",
+      "the topic about which we argued",
+      "the friend with whom I live",
+      "about",
+      "the house in which I grew up",
+      "in",
+      "with"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which question sounds natural in conversation?",
+     "options": [
+      "At what are you looking?",
+      "What are you looking?",
+      "What are you looking at?",
+      "At what you are looking?"
+     ],
+     "correctAnswer": "What are you looking at?"
+    },
+    {
+     "type": "gapFill",
+     "template": "That's the restaurant I told you _____.",
+     "correctAnswers": [
+      "about"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Hemingway's title For Whom the Bell Tolls, in everyday English, would be...",
+     "options": [
+      "Who the Bell Tolls For",
+      "Whom For the Bell Tolls",
+      "For Who Tolls the Bell",
+      "The Bell Tolls Whom For"
+     ],
+     "correctAnswer": "Who the Bell Tolls For"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "fall",
+       "right": "fallen"
+      },
+      {
+       "left": "rise",
+       "right": "risen"
+      },
+      {
+       "left": "drive",
+       "right": "driven"
+      },
+      {
+       "left": "wake",
+       "right": "woken"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "This is the box I keep my tools in it.",
+      "This is the box in I keep my tools.",
+      "This is the box which in I keep my tools.",
+      "This is the box I keep my tools in."
+     ],
+     "correctAnswer": "This is the box I keep my tools in."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "about?",
+      "What",
+      "you",
+      "are",
+      "talking"
+     ],
+     "correctOrder": [
+      "What",
+      "are",
+      "you",
+      "talking",
+      "about?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: the gap",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: the gap",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Everything that can go wrong will go wrong. (Murphy's law)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Every relative clause has a hole in it: the noun the clause hangs off is missing from inside the clause. Find the gap and you know the pronoun's job. A gap in the subject position means the pronoun must stay; a gap anywhere else means it can go. Shortened relative clauses drop the operator too; see Participles.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb whose object is missing.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the verb with the gap.",
+       "correct": false
+      },
+      {
+       "text": "book",
+       "feedback": "Not the verb with the gap.",
+       "correct": false
+      },
+      {
+       "text": "that",
+       "feedback": "Not the verb with the gap.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the verb with the gap.",
+       "correct": false
+      },
+      {
+       "text": "bought",
+       "feedback": "bought what? The gap: the book itself.",
+       "correct": true
+      },
+      {
+       "text": "is",
+       "feedback": "The main verb.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Not the verb with the gap.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the verb with the gap.",
+       "correct": false
+      },
+      {
+       "text": "table.",
+       "feedback": "A place.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "bought"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Clause",
+      "Gap in",
+      "Pronoun"
+     ],
+     "rows": [
+      {
+       "header": "the man [who ___ called]",
+       "blanks": [
+        "subject",
+        "must stay"
+       ]
+      },
+      {
+       "header": "the book [that I bought ___]",
+       "blanks": [
+        "object",
+        "can go"
+       ]
+      },
+      {
+       "header": "the friend [I went with ___]",
+       "blanks": [
+        "after a preposition",
+        "can go"
+       ]
+      },
+      {
+       "header": "the dog [that ___ bit me]",
+       "blanks": [
+        "subject",
+        "must stay"
+       ]
+      },
+      {
+       "header": "the song [that we danced to ___]",
+       "blanks": [
+        "after a preposition",
+        "can go"
+       ]
+      }
+     ],
+     "tokens": [
+      "after a preposition",
+      "must stay",
+      "subject",
+      "can go",
+      "object",
+      "subject",
+      "can go",
+      "after a preposition",
+      "must stay",
+      "can go"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In the cake that I baked, what's missing after baked?",
+     "options": [
+      "the subject",
+      "the object: the cake",
+      "a preposition",
+      "nothing"
+     ],
+     "correctAnswer": "the object: the cake"
+    },
+    {
+     "type": "gapFill",
+     "template": "The man sitting there is my uncle = The man _____ is sitting there is my uncle.",
+     "correctAnswers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "DNA is the molecule ___ carries genetic information.",
+     "options": [
+      "where",
+      "who",
+      "that",
+      "whose"
+     ],
+     "correctAnswer": "that"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "seek",
+       "right": "sought"
+      },
+      {
+       "left": "deal",
+       "right": "dealt"
+      },
+      {
+       "left": "sit",
+       "right": "sat"
+      },
+      {
+       "left": "win",
+       "right": "won"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: What's that thing ___? B: A garlic press.",
+     "options": [
+      "you're holding",
+      "you're holding it",
+      "that holding",
+      "who you're holding"
+     ],
+     "correctAnswer": "you're holding"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which pronoun must stay?",
+     "options": [
+      "the woman who you called",
+      "the woman that I met",
+      "the car that we rented",
+      "the woman who called you"
+     ],
+     "correctAnswer": "the woman who called you"
+    }
+   ]
+  }
+ ]
+}

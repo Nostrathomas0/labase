@@ -1,0 +1,1476 @@
+{
+ "id": "en-grammar-g3-causatives",
+ "title": "Causatives",
+ "topic": "Causatives",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I'll have what she's having. (When Harry Met Sally, 1989)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A causative says that someone made something happen without doing it themselves. There are two patterns: name the person who does the job, or focus on the job and leave the person out.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that show someone else did the job.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not part of the causative.",
+       "correct": false
+      },
+      {
+       "text": "had",
+       "feedback": "have: the causative verb.",
+       "correct": true
+      },
+      {
+       "text": "her",
+       "feedback": "Not part of the causative.",
+       "correct": false
+      },
+      {
+       "text": "car",
+       "feedback": "The object: what got repaired.",
+       "correct": false
+      },
+      {
+       "text": "repaired",
+       "feedback": "The V3: the job someone else did.",
+       "correct": true
+      },
+      {
+       "text": "after",
+       "feedback": "Not part of the causative.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not part of the causative.",
+       "correct": false
+      },
+      {
+       "text": "crash.",
+       "feedback": "How it started.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "had",
+      "repaired"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Who did it?",
+      "Causative?"
+     ],
+     "rows": [
+      {
+       "header": "I cut my hair.",
+       "blanks": [
+        "I did",
+        "no"
+       ]
+      },
+      {
+       "header": "I had my hair cut.",
+       "blanks": [
+        "someone else",
+        "yes"
+       ]
+      },
+      {
+       "header": "I had the barber cut my hair.",
+       "blanks": [
+        "the barber",
+        "yes"
+       ]
+      },
+      {
+       "header": "She painted the house.",
+       "blanks": [
+        "she did",
+        "no"
+       ]
+      },
+      {
+       "header": "She got the house painted.",
+       "blanks": [
+        "someone else",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "the barber",
+      "yes",
+      "no",
+      "she did",
+      "yes",
+      "no",
+      "someone else",
+      "I did",
+      "someone else",
+      "yes"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence uses a causative correctly?",
+     "options": [
+      "She did her homework checked.",
+      "She got her homework to check.",
+      "She had her homework checked.",
+      "She has been checked her homework."
+     ],
+     "correctAnswer": "She had her homework checked."
+    },
+    {
+     "type": "gapFill",
+     "template": "They _____ (get) their house painted last summer.",
+     "correctAnswers": [
+      "got"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "sew",
+       "right": "sewn"
+      },
+      {
+       "left": "dig",
+       "right": "dug"
+      },
+      {
+       "left": "shake",
+       "right": "shaken"
+      },
+      {
+       "left": "wear",
+       "right": "worn"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Around 1503, Lisa Gherardini's husband is believed to have had her portrait ___ by Leonardo da Vinci.",
+     "options": [
+      "painted",
+      "paint",
+      "painting",
+      "to paint"
+     ],
+     "correctAnswer": "painted"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Your hair looks great! B: Thanks, I ___ it done yesterday.",
+     "options": [
+      "did",
+      "made",
+      "let",
+      "got"
+     ],
+     "correctAnswer": "got"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "I",
+      "my",
+      "cleaned.",
+      "teeth"
+     ],
+     "correctOrder": [
+      "I",
+      "had",
+      "my",
+      "teeth",
+      "cleaned."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "have something done",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "have something done",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "If you want something done right, do it yourself. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Have + object + V3 is the everyday causative for services. It works in any tense, because only have changes.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the have that makes the causative.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We've",
+       "feedback": "The perfect auxiliary, not the causative.",
+       "correct": false
+      },
+      {
+       "text": "just",
+       "feedback": "Not the causative have.",
+       "correct": false
+      },
+      {
+       "text": "had",
+       "feedback": "have, the causative, here as V3 after 've.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the causative have.",
+       "correct": false
+      },
+      {
+       "text": "kitchen",
+       "feedback": "Not the causative have.",
+       "correct": false
+      },
+      {
+       "text": "painted.",
+       "feedback": "The job, in V3.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "had"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Tense",
+      "Causative",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "present",
+       "blanks": [
+        "have it done",
+        "I have my nails done every month."
+       ]
+      },
+      {
+       "header": "past",
+       "blanks": [
+        "had it done",
+        "I had my car serviced."
+       ]
+      },
+      {
+       "header": "present perfect",
+       "blanks": [
+        "have had it done",
+        "I've just had my eyes tested."
+       ]
+      },
+      {
+       "header": "future",
+       "blanks": [
+        "will have it done",
+        "I'll have it sent to you."
+       ]
+      },
+      {
+       "header": "continuous",
+       "blanks": [
+        "am having it done",
+        "We're having the roof fixed."
+       ]
+      }
+     ],
+     "tokens": [
+      "I had my car serviced.",
+      "have it done",
+      "We're having the roof fixed.",
+      "am having it done",
+      "will have it done",
+      "have had it done",
+      "I'll have it sent to you.",
+      "I've just had my eyes tested.",
+      "had it done",
+      "I have my nails done every month."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm having my suit ___ for the wedding.",
+     "options": [
+      "make",
+      "made",
+      "making",
+      "to make"
+     ],
+     "correctAnswer": "made"
+    },
+    {
+     "type": "gapFill",
+     "template": "Fix the V3: We had the windows _____ (clean) last week.",
+     "correctAnswers": [
+      "cleaned"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "sweep",
+       "right": "swept"
+      },
+      {
+       "left": "lay",
+       "right": "laid"
+      },
+      {
+       "left": "spin",
+       "right": "spun"
+      },
+      {
+       "left": "weave",
+       "right": "woven"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The pharaohs had their pyramids ___ by thousands of paid workers.",
+     "options": [
+      "build",
+      "building",
+      "built",
+      "to build"
+     ],
+     "correctAnswer": "built"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is your laptop still broken? B: No, I ___ it fixed last week.",
+     "options": [
+      "had",
+      "have",
+      "was",
+      "did"
+     ],
+     "correctAnswer": "had"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "have",
+      "to",
+      "you.",
+      "I'll",
+      "sent",
+      "it"
+     ],
+     "correctOrder": [
+      "I'll",
+      "have",
+      "it",
+      "sent",
+      "to",
+      "you."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "get something done",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "get something done",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Getting Things Done. (David Allen, book title, 2001)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Get works the same way and is more informal. It often suggests effort or arranging. In speech, get is more common than have; in writing, have sounds more neutral.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the more informal causative verb.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the causative verb.",
+       "correct": false
+      },
+      {
+       "text": "need",
+       "feedback": "A main verb: necessity.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the causative verb.",
+       "correct": false
+      },
+      {
+       "text": "get",
+       "feedback": "get: the informal causative.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "Not the causative verb.",
+       "correct": false
+      },
+      {
+       "text": "phone",
+       "feedback": "Not the causative verb.",
+       "correct": false
+      },
+      {
+       "text": "fixed",
+       "feedback": "The job, in V3.",
+       "correct": false
+      },
+      {
+       "text": "before",
+       "feedback": "Not the causative verb.",
+       "correct": false
+      },
+      {
+       "text": "Friday.",
+       "feedback": "Not the causative verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "get"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Verb",
+      "Feels"
+     ],
+     "rows": [
+      {
+       "header": "I had my passport renewed.",
+       "blanks": [
+        "have",
+        "neutral"
+       ]
+      },
+      {
+       "header": "I finally got the contract signed.",
+       "blanks": [
+        "get",
+        "effort"
+       ]
+      },
+      {
+       "header": "I need to get my phone fixed.",
+       "blanks": [
+        "get",
+        "informal"
+       ]
+      },
+      {
+       "header": "She has her hair done weekly.",
+       "blanks": [
+        "have",
+        "routine"
+       ]
+      },
+      {
+       "header": "We got the car towed.",
+       "blanks": [
+        "get",
+        "informal"
+       ]
+      }
+     ],
+     "tokens": [
+      "informal",
+      "have",
+      "have",
+      "get",
+      "effort",
+      "get",
+      "informal",
+      "routine",
+      "neutral",
+      "get"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "At last, I ___ my bike repaired.",
+     "options": [
+      "finally made",
+      "finally get got",
+      "got finally repair",
+      "finally got"
+     ],
+     "correctAnswer": "finally got"
+    },
+    {
+     "type": "gapFill",
+     "template": "You should get that tooth _____ (look) at.",
+     "correctAnswers": [
+      "looked"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "mow",
+       "right": "mown"
+      },
+      {
+       "left": "saw",
+       "right": "sawn"
+      },
+      {
+       "left": "tear",
+       "right": "torn"
+      },
+      {
+       "left": "swear",
+       "right": "sworn"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Before sailing in 1492, Columbus had to get his voyage ___ by the Spanish crown.",
+     "options": [
+      "fund",
+      "funded",
+      "funding",
+      "to fund"
+     ],
+     "correctAnswer": "funded"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Your car's making a weird noise. B: I know, I need to ___.",
+     "options": [
+      "get it check",
+      "get checked it",
+      "get it checked",
+      "get to check it"
+     ],
+     "correctAnswer": "get it checked"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "got",
+      "I",
+      "the",
+      "finally",
+      "signed.",
+      "contract"
+     ],
+     "correctOrder": [
+      "I",
+      "finally",
+      "got",
+      "the",
+      "contract",
+      "signed."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "make, let, have someone do",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "make, let, have someone do",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "You can lead a horse to water, but you can't make it drink. (English proverb)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "These three take an object and the bare infinitive, with no to. Make is force, let is permission, have is instruction. In the passive, make gets its to back; let has no passive, so use be allowed to.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb with no to in front of it.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the root after make.",
+       "correct": false
+      },
+      {
+       "text": "boss",
+       "feedback": "Not the root after make.",
+       "correct": false
+      },
+      {
+       "text": "made",
+       "feedback": "The causative verb.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "The person forced.",
+       "correct": false
+      },
+      {
+       "text": "redo",
+       "feedback": "make + person + root: no to.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the root after make.",
+       "correct": false
+      },
+      {
+       "text": "whole",
+       "feedback": "Not the root after make.",
+       "correct": false
+      },
+      {
+       "text": "report.",
+       "feedback": "The victim.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "redo"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "Means",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "make",
+       "blanks": [
+        "force",
+        "She made me apologize."
+       ]
+      },
+      {
+       "header": "let",
+       "blanks": [
+        "permission",
+        "My parents let me stay out late."
+       ]
+      },
+      {
+       "header": "have",
+       "blanks": [
+        "instruction",
+        "I'll have my assistant call you."
+       ]
+      },
+      {
+       "header": "be made to",
+       "blanks": [
+        "force, passive",
+        "I was made to wait."
+       ]
+      },
+      {
+       "header": "be allowed to",
+       "blanks": [
+        "permission, passive",
+        "I was allowed to leave."
+       ]
+      }
+     ],
+     "tokens": [
+      "instruction",
+      "My parents let me stay out late.",
+      "I'll have my assistant call you.",
+      "I was made to wait.",
+      "force, passive",
+      "force",
+      "permission",
+      "She made me apologize.",
+      "permission, passive",
+      "I was allowed to leave."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "My parents never let me ___ out after ten.",
+     "options": [
+      "stay",
+      "to stay",
+      "staying",
+      "stayed"
+     ],
+     "correctAnswer": "stay"
+    },
+    {
+     "type": "gapFill",
+     "template": "In the passive, make gets its to back: I was made _____ wait an hour.",
+     "correctAnswers": [
+      "to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She made me to laugh.",
+      "She made me laughing.",
+      "She made to me laugh.",
+      "She made me laugh."
+     ],
+     "correctAnswer": "She made me laugh."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In Romeo and Juliet, Juliet's father tries to make her ___ Paris.",
+     "options": [
+      "to marry",
+      "marry",
+      "marrying",
+      "married"
+     ],
+     "correctAnswer": "marry"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "forbid",
+       "right": "forbidden"
+      },
+      {
+       "left": "shrink",
+       "right": "shrunk"
+      },
+      {
+       "left": "stink",
+       "right": "stunk"
+      },
+      {
+       "left": "spring",
+       "right": "sprung"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Can I borrow your car? B: Sure, I'll ___ you take it tonight.",
+     "options": [
+      "make",
+      "have",
+      "let",
+      "get"
+     ],
+     "correctAnswer": "let"
+    }
+   ]
+  },
+  {
+   "title": "get someone to do, help (to) do",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "get someone to do, help (to) do",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Help me help you. (Jerry Maguire, 1996)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Get + person + to is persuading; it suggests the person needed convincing. Help takes either form, with or without to; without is more common in speech.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the to that shows persuading.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the persuading to.",
+       "correct": false
+      },
+      {
+       "text": "got",
+       "feedback": "The causative verb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the persuading to.",
+       "correct": false
+      },
+      {
+       "text": "brother",
+       "feedback": "The person persuaded.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "get + person + to: he needed convincing.",
+       "correct": true
+      },
+      {
+       "text": "lend",
+       "feedback": "Not the persuading to.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the persuading to.",
+       "correct": false
+      },
+      {
+       "text": "his",
+       "feedback": "Not the persuading to.",
+       "correct": false
+      },
+      {
+       "text": "car.",
+       "feedback": "Not the persuading to.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "to"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Pattern",
+      "Means"
+     ],
+     "rows": [
+      {
+       "header": "I got him to lend me his car.",
+       "blanks": [
+        "get + person + to",
+        "persuading"
+       ]
+      },
+      {
+       "header": "She helped me move.",
+       "blanks": [
+        "help + root",
+        "helping, everyday"
+       ]
+      },
+      {
+       "header": "She helped me to move.",
+       "blanks": [
+        "help + to",
+        "helping, also fine"
+       ]
+      },
+      {
+       "header": "I made him lend me his car.",
+       "blanks": [
+        "make + root",
+        "forcing"
+       ]
+      },
+      {
+       "header": "I let him borrow my car.",
+       "blanks": [
+        "let + root",
+        "allowing"
+       ]
+      }
+     ],
+     "tokens": [
+      "let + root",
+      "persuading",
+      "help + root",
+      "helping, everyday",
+      "help + to",
+      "helping, also fine",
+      "get + person + to",
+      "allowing",
+      "make + root",
+      "forcing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How did you get your kids ___ broccoli?",
+     "options": [
+      "to eat",
+      "eat",
+      "eating",
+      "ate"
+     ],
+     "correctAnswer": "to eat"
+    },
+    {
+     "type": "gapFill",
+     "template": "Can you help me _____ this sofa upstairs?",
+     "correctAnswers": [
+      "carry",
+      "move",
+      "get",
+      "to carry",
+      "to move",
+      "lift"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "I got her sign the form.",
+      "I got her signing to the form.",
+      "I got to her sign the form.",
+      "I got her to sign the form."
+     ],
+     "correctAnswer": "I got her to sign the form."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In Mark Twain's novel, Tom Sawyer gets his friends ___ the fence for him, and they pay him for the privilege.",
+     "options": [
+      "whitewash",
+      "to whitewash",
+      "whitewashing",
+      "whitewashed"
+     ],
+     "correctAnswer": "to whitewash"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "lead",
+       "right": "led"
+      },
+      {
+       "left": "bleed",
+       "right": "bled"
+      },
+      {
+       "left": "flee",
+       "right": "fled"
+      },
+      {
+       "left": "breed",
+       "right": "bred"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: How did you convince him? B: I just got him ___ it my way.",
+     "options": [
+      "see",
+      "seeing",
+      "to see",
+      "seen"
+     ],
+     "correctAnswer": "to see"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: have that isn't causative",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: have that isn't causative",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The same structure can describe something that happened to you, not something you arranged. Nobody pays for that. Context tells you which: if the subject wouldn't want it, it's an experience, not a service.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that shows something happened to you.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the experience have.",
+       "correct": false
+      },
+      {
+       "text": "had",
+       "feedback": "have, but nobody arranged this: an experience.",
+       "correct": true
+      },
+      {
+       "text": "my",
+       "feedback": "Not the experience have.",
+       "correct": false
+      },
+      {
+       "text": "wallet",
+       "feedback": "Gone.",
+       "correct": false
+      },
+      {
+       "text": "stolen",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Not the experience have.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the experience have.",
+       "correct": false
+      },
+      {
+       "text": "train.",
+       "feedback": "The scene.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "had"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Service or experience?",
+      "Wanted it?"
+     ],
+     "rows": [
+      {
+       "header": "I had my hair cut.",
+       "blanks": [
+        "service",
+        "yes"
+       ]
+      },
+      {
+       "header": "I had my bag stolen.",
+       "blanks": [
+        "experience",
+        "no"
+       ]
+      },
+      {
+       "header": "He had his license taken away.",
+       "blanks": [
+        "experience",
+        "no"
+       ]
+      },
+      {
+       "header": "We had the roof fixed.",
+       "blanks": [
+        "service",
+        "yes"
+       ]
+      },
+      {
+       "header": "She had her flight canceled.",
+       "blanks": [
+        "experience",
+        "no"
+       ]
+      },
+      {
+       "header": "They had a pool built.",
+       "blanks": [
+        "service",
+        "yes"
+       ]
+      }
+     ],
+     "tokens": [
+      "service",
+      "no",
+      "service",
+      "experience",
+      "experience",
+      "yes",
+      "service",
+      "no",
+      "experience",
+      "yes",
+      "yes",
+      "no"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He had his phone stolen. Did he arrange it?",
+     "options": [
+      "No, it happened to him.",
+      "Yes, he paid for it.",
+      "Yes, he asked a friend.",
+      "He stole it himself."
+     ],
+     "correctAnswer": "No, it happened to him."
+    },
+    {
+     "type": "gapFill",
+     "template": "She had her purse _____ on the street.",
+     "correctAnswers": [
+      "snatched",
+      "stolen",
+      "taken",
+      "grabbed"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "strike",
+       "right": "struck"
+      },
+      {
+       "left": "sting",
+       "right": "stung"
+      },
+      {
+       "left": "swing",
+       "right": "swung"
+      },
+      {
+       "left": "slide",
+       "right": "slid"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In 1066, King Harold had his army ___ at the Battle of Hastings.",
+     "options": [
+      "defeat",
+      "defeating",
+      "to defeat",
+      "defeated"
+     ],
+     "correctAnswer": "defeated"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Why are you on foot? B: I had my bike ___ last night.",
+     "options": [
+      "steal",
+      "stolen",
+      "stole",
+      "stealing"
+     ],
+     "correctAnswer": "stolen"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "his",
+      "taken",
+      "license",
+      "He",
+      "away."
+     ],
+     "correctOrder": [
+      "He",
+      "had",
+      "his",
+      "license",
+      "taken",
+      "away."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: a causative adds a participant",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: a causative adds a participant",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Let them eat cake. (wrongly attributed to Marie Antoinette)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A normal verb has a doer and maybe a receiver. A causative adds a third role: the one who causes it. The causative verb, have, get, make or let, is the new top layer, and the original sentence hangs underneath, active or passive.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the person who caused it.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "The causer: the new top layer.",
+       "correct": true
+      },
+      {
+       "text": "had",
+       "feedback": "The causative verb.",
+       "correct": false
+      },
+      {
+       "text": "the barber",
+       "feedback": "The doer: he held the scissors.",
+       "correct": false
+      },
+      {
+       "text": "cut",
+       "feedback": "Not the causer.",
+       "correct": false
+      },
+      {
+       "text": "my hair.",
+       "feedback": "The receiver.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "I"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Causer",
+      "Doer"
+     ],
+     "rows": [
+      {
+       "header": "The barber cut my hair.",
+       "blanks": [
+        "none",
+        "the barber"
+       ]
+      },
+      {
+       "header": "I had the barber cut my hair.",
+       "blanks": [
+        "I",
+        "the barber"
+       ]
+      },
+      {
+       "header": "I had my hair cut.",
+       "blanks": [
+        "I",
+        "not said"
+       ]
+      },
+      {
+       "header": "She made him apologize.",
+       "blanks": [
+        "she",
+        "him"
+       ]
+      },
+      {
+       "header": "We got the car fixed.",
+       "blanks": [
+        "we",
+        "not said"
+       ]
+      }
+     ],
+     "tokens": [
+      "him",
+      "not said",
+      "we",
+      "I",
+      "none",
+      "she",
+      "the barber",
+      "the barber",
+      "not said",
+      "I"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "How many participants are in I had the barber cut my hair?",
+     "options": [
+      "two",
+      "one",
+      "three",
+      "four"
+     ],
+     "correctAnswer": "three"
+    },
+    {
+     "type": "gapFill",
+     "template": "I had my nails _____ (do) for the wedding.",
+     "correctAnswers": [
+      "done"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "undo",
+       "right": "undone"
+      },
+      {
+       "left": "overcome",
+       "right": "overcome"
+      },
+      {
+       "left": "mistake",
+       "right": "mistaken"
+      },
+      {
+       "left": "foresee",
+       "right": "foreseen"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Louis XIV had his father's hunting lodge ___ into the Palace of Versailles.",
+     "options": [
+      "turned",
+      "turn",
+      "turning",
+      "to turn"
+     ],
+     "correctAnswer": "turned"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a causative?",
+     "options": [
+      "We had painted the house.",
+      "We painted the house.",
+      "The house was painted.",
+      "We had the house painted."
+     ],
+     "correctAnswer": "We had the house painted."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "had",
+      "tested.",
+      "I",
+      "my",
+      "eyes"
+     ],
+     "correctOrder": [
+      "I",
+      "had",
+      "my",
+      "eyes",
+      "tested."
+     ]
+    }
+   ]
+  }
+ ]
+}
