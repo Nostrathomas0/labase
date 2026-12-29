@@ -1,0 +1,1377 @@
+{
+ "id": "en-grammar-g2-linking",
+ "title": "Linking",
+ "topic": "Linking",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Only connect! (E. M. Forster, Howards End, 1910)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Ideas can be joined by three kinds of words, and each has its own grammar. Conjunctions join two clauses in one sentence. Linking adverbs connect two sentences. Prepositions take a noun or an -ing form. The meaning can be identical; what changes is the grammar after the word.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the linking words.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "pouring,",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "A conjunction: joins two clauses.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "anyway;",
+       "feedback": "An adverb, but it doesn't link the two ideas here.",
+       "correct": false
+      },
+      {
+       "text": "however,",
+       "feedback": "A linking adverb: after a semicolon, with a comma.",
+       "correct": true
+      },
+      {
+       "text": "we",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "regretted",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "it",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "despite",
+       "feedback": "A preposition: + a noun.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a linker.",
+       "correct": false
+      },
+      {
+       "text": "umbrellas.",
+       "feedback": "A noun. Useless, apparently.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "but",
+      "despite",
+      "however,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Linker",
+      "Word class",
+      "What follows"
+     ],
+     "rows": [
+      {
+       "header": "but",
+       "blanks": [
+        "conjunction",
+        "a clause"
+       ]
+      },
+      {
+       "header": "however",
+       "blanks": [
+        "linking adverb",
+        "a new sentence"
+       ]
+      },
+      {
+       "header": "despite",
+       "blanks": [
+        "preposition",
+        "a noun or -ing"
+       ]
+      },
+      {
+       "header": "because",
+       "blanks": [
+        "conjunction",
+        "a clause"
+       ]
+      },
+      {
+       "header": "therefore",
+       "blanks": [
+        "linking adverb",
+        "a new sentence"
+       ]
+      },
+      {
+       "header": "because of",
+       "blanks": [
+        "preposition",
+        "a noun or -ing"
+       ]
+      }
+     ],
+     "tokens": [
+      "conjunction",
+      "linking adverb",
+      "preposition",
+      "conjunction",
+      "linking adverb",
+      "a clause",
+      "preposition",
+      "a noun or -ing",
+      "a noun or -ing",
+      "a clause",
+      "a new sentence",
+      "a new sentence"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ the traffic, we made it on time.",
+     "options": [
+      "Although",
+      "Despite",
+      "However",
+      "But"
+     ],
+     "correctAnswer": "Despite"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which reply sounds most natural in conversation?",
+     "options": [
+      "It was expensive; nevertheless, it was worth it.",
+      "It was expensive despite worth it.",
+      "Although it was expensive, but it was worth it.",
+      "It was expensive, but it was worth it."
+     ],
+     "correctAnswer": "It was expensive, but it was worth it."
+    },
+    {
+     "type": "gapFill",
+     "template": "Penguins are birds, _____ they can't fly.",
+     "correctAnswers": [
+      "but",
+      "yet",
+      "though",
+      "although",
+      "even though"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Although it was late, we stayed.",
+      "Although it was late, but we stayed.",
+      "Despite it was late, we stayed.",
+      "However it was late, we stayed."
+     ],
+     "correctAnswer": "Although it was late, we stayed."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "It",
+      "was",
+      "late.",
+      "However,",
+      "we",
+      "stayed."
+     ],
+     "correctOrder": [
+      "It",
+      "was",
+      "late.",
+      "However,",
+      "we",
+      "stayed."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "but",
+       "right": "joins two clauses"
+      },
+      {
+       "left": "however",
+       "right": "starts a new sentence"
+      },
+      {
+       "left": "despite",
+       "right": "takes a noun"
+      },
+      {
+       "left": "although",
+       "right": "opens a dependent clause"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adding and contrast: and, also, too, but, although",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Adding and contrast: and, also, too, but, although",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I'm not superstitious, but I am a little stitious. (Michael Scott, The Office, 2007)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "And joins inside the sentence. Also usually goes before the main verb; too and as well go at the end. Formal writing adds openers like in addition, moreover and furthermore, which sound heavy in speech. For contrast, but sits between two clauses, while although and though open a dependent clause that can go first or second. Even though makes the surprise bigger. One linking word per link: never although and but together.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the adding word that sits at the end.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "feedback": "Not the end-position word.",
+       "correct": false
+      },
+      {
+       "text": "dad",
+       "feedback": "Not the end-position word.",
+       "correct": false
+      },
+      {
+       "text": "cooks,",
+       "feedback": "Not the end-position word.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Adds inside the sentence, between the clauses.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "Not the end-position word.",
+       "correct": false
+      },
+      {
+       "text": "bakes",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "bread",
+       "feedback": "Not the end-position word.",
+       "correct": false
+      },
+      {
+       "text": "too.",
+       "feedback": "too and as well go at the end.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "too."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Where it goes",
+      "Sounds"
+     ],
+     "rows": [
+      {
+       "header": "also",
+       "blanks": [
+        "before the main verb",
+        "everyday"
+       ]
+      },
+      {
+       "header": "too",
+       "blanks": [
+        "at the end",
+        "everyday"
+       ]
+      },
+      {
+       "header": "as well",
+       "blanks": [
+        "at the end",
+        "everyday"
+       ]
+      },
+      {
+       "header": "moreover",
+       "blanks": [
+        "at the start",
+        "formal"
+       ]
+      },
+      {
+       "header": "in addition",
+       "blanks": [
+        "at the start",
+        "formal"
+       ]
+      },
+      {
+       "header": "but",
+       "blanks": [
+        "between two clauses",
+        "everyday"
+       ]
+      }
+     ],
+     "tokens": [
+      "formal",
+      "at the start",
+      "between two clauses",
+      "everyday",
+      "at the end",
+      "at the end",
+      "formal",
+      "everyday",
+      "everyday",
+      "everyday",
+      "at the start",
+      "before the main verb"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "She speaks also German.",
+      "Also she speaks German too.",
+      "She also speaks German.",
+      "She speaks German also too."
+     ],
+     "correctAnswer": "She also speaks German."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: I love jazz. B: ___",
+     "options": [
+      "Me also.",
+      "Me too.",
+      "I too also.",
+      "Me as well too."
+     ],
+     "correctAnswer": "Me too."
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ it was freezing, we went swimming in the lake.",
+     "correctAnswers": [
+      "Although",
+      "Though",
+      "Even though"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Tomatoes are botanically fruits, ___ most people treat them as vegetables.",
+     "options": [
+      "so",
+      "because",
+      "but",
+      "and also"
+     ],
+     "correctAnswer": "but"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Even I'd seen it twice, I cried.",
+      "Even though I'd seen it twice, but I cried.",
+      "I cried even though to see it twice.",
+      "Even though I'd seen it twice, I cried."
+     ],
+     "correctAnswer": "Even though I'd seen it twice, I cried."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "Even",
+      "though",
+      "she",
+      "was",
+      "tired,",
+      "she",
+      "finished."
+     ],
+     "correctOrder": [
+      "Even",
+      "though",
+      "she",
+      "was",
+      "tired,",
+      "she",
+      "finished."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "despite, however, whereas",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "despite, however, whereas",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "On the other hand, you have different fingers. (Steven Wright, comedian)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Despite and in spite of mean although, but they're prepositions: a noun or -ing follows, never a clause. To keep a clause, add the fact that. However and nevertheless are linking adverbs: they start a new sentence, or follow a semicolon, with a comma after. Whereas and while set two facts side by side to show a difference, with no surprise involved; that's what separates them from although.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the preposition among the linkers.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Despite",
+       "feedback": "A preposition: + a noun, the delay.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "delay,",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "flight",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "smooth;",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "however,",
+       "feedback": "A linking adverb.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "luggage",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Not the preposition-linker.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "A preposition of movement, not a linker.",
+       "correct": false
+      },
+      {
+       "text": "Lisbon.",
+       "feedback": "Where the luggage is having a better time.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "Despite"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Linker",
+      "What follows"
+     ],
+     "rows": [
+      {
+       "header": "___ the rain, we played.",
+       "blanks": [
+        "Despite",
+        "a noun"
+       ]
+      },
+      {
+       "header": "___ it rained, we played.",
+       "blanks": [
+        "Although",
+        "a clause"
+       ]
+      },
+      {
+       "header": "It rained. ___, we played.",
+       "blanks": [
+        "However",
+        "a new sentence"
+       ]
+      },
+      {
+       "header": "I like tea, ___ my wife prefers coffee.",
+       "blanks": [
+        "whereas",
+        "a contrasting clause"
+       ]
+      },
+      {
+       "header": "___ being tired, she finished.",
+       "blanks": [
+        "In spite of",
+        "an -ing form"
+       ]
+      }
+     ],
+     "tokens": [
+      "a new sentence",
+      "Despite",
+      "whereas",
+      "Although",
+      "a clause",
+      "In spite of",
+      "an -ing form",
+      "a contrasting clause",
+      "a noun",
+      "However"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ feeling sick, she gave a great speech.",
+     "options": [
+      "Although",
+      "However",
+      "Despite",
+      "Whereas"
+     ],
+     "correctAnswer": "Despite"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Despite it rained, we went out.",
+      "Despite of the rain, we went out.",
+      "In spite the rain, we went out.",
+      "Despite the fact that it rained, we went out."
+     ],
+     "correctAnswer": "Despite the fact that it rained, we went out."
+    },
+    {
+     "type": "gapFill",
+     "template": "It was expensive. _____, it was worth every penny.",
+     "correctAnswers": [
+      "However",
+      "Still",
+      "Nevertheless",
+      "Even so",
+      "Mind you"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm a morning person, whereas my husband is a night owl. What does whereas show?",
+     "options": [
+      "a surprise",
+      "a simple difference",
+      "a reason",
+      "a time"
+     ],
+     "correctAnswer": "a simple difference"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Iceland is mostly green, ___ Greenland is mostly ice.",
+     "options": [
+      "despite",
+      "however",
+      "because",
+      "whereas"
+     ],
+     "correctAnswer": "whereas"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "despite",
+       "right": "+ noun or -ing"
+      },
+      {
+       "left": "although",
+       "right": "+ clause"
+      },
+      {
+       "left": "however",
+       "right": "new sentence + comma"
+      },
+      {
+       "left": "whereas",
+       "right": "a difference, no surprise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reason and result: because, so, therefore",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Reason and result: because, so, therefore",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Because I said so. (every parent, ever)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Because takes a clause; because of and due to take a noun. Since and as also give reasons, usually ones the listener already knows, and they often come first. For the result, so joins inside the sentence; therefore and as a result start a new one or follow a semicolon. In speech, that's why does the same job.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word for the result.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Because",
+       "feedback": "The reason.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "printer",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "jammed,",
+       "feedback": "The verb in the reason clause.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "late,",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "The result: inside the sentence.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "bought",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "coffee",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "for",
+       "feedback": "Not the result word.",
+       "correct": false
+      },
+      {
+       "text": "everyone.",
+       "feedback": "Not the result word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "so"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Linker",
+      "Reason or result?",
+      "What follows"
+     ],
+     "rows": [
+      {
+       "header": "because",
+       "blanks": [
+        "reason",
+        "a clause"
+       ]
+      },
+      {
+       "header": "because of",
+       "blanks": [
+        "reason",
+        "a noun"
+       ]
+      },
+      {
+       "header": "due to",
+       "blanks": [
+        "reason",
+        "a noun"
+       ]
+      },
+      {
+       "header": "so",
+       "blanks": [
+        "result",
+        "a clause"
+       ]
+      },
+      {
+       "header": "therefore",
+       "blanks": [
+        "result",
+        "a new sentence"
+       ]
+      },
+      {
+       "header": "as a result",
+       "blanks": [
+        "result",
+        "a new sentence"
+       ]
+      }
+     ],
+     "tokens": [
+      "a new sentence",
+      "a clause",
+      "result",
+      "result",
+      "a clause",
+      "a new sentence",
+      "reason",
+      "reason",
+      "reason",
+      "a noun",
+      "a noun",
+      "result"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The match was canceled ___ the storm.",
+     "options": [
+      "because",
+      "because of",
+      "so",
+      "therefore"
+     ],
+     "correctAnswer": "because of"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I missed the bus. ___ I'm late.",
+     "options": [
+      "Because",
+      "Therefore of",
+      "Due to",
+      "That's why"
+     ],
+     "correctAnswer": "That's why"
+    },
+    {
+     "type": "gapFill",
+     "template": "_____ you're here, can you help me move this sofa?",
+     "correctAnswers": [
+      "Since",
+      "As",
+      "Now that",
+      "Seeing as"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Leaves are green ___ chlorophyll.",
+     "options": [
+      "because",
+      "because of",
+      "so",
+      "therefore"
+     ],
+     "correctAnswer": "because of"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "The flight was canceled, as a result we missed the wedding.",
+      "As a result of the flight was canceled, we missed the wedding.",
+      "The flight was canceled. As a result, we missed the wedding.",
+      "Due to the flight was canceled, we missed the wedding."
+     ],
+     "correctAnswer": "The flight was canceled. As a result, we missed the wedding."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "because",
+      "stayed",
+      "We",
+      "in",
+      "of",
+      "rain.",
+      "the"
+     ],
+     "correctOrder": [
+      "We",
+      "stayed",
+      "in",
+      "because",
+      "of",
+      "the",
+      "rain."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Purpose: to, in order to, so that",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Purpose: to, in order to, so that",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Why did the chicken cross the road? To get to the other side. (riddle, 1847)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "To say why someone acts, so that takes a full clause, usually with a modal; to and in order to take the root. So as not to and in order not to make it negative. For more on to + root, see Gerunds & infinitives.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that give the purpose.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I left early",
+       "feedback": "The action.",
+       "correct": false
+      },
+      {
+       "text": "so that",
+       "feedback": "so that + a clause with a modal: the purpose.",
+       "correct": true
+      },
+      {
+       "text": "I could get a good seat.",
+       "feedback": "The goal.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "so that"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Linker",
+      "What follows"
+     ],
+     "rows": [
+      {
+       "header": "I left early ___ get a seat.",
+       "blanks": [
+        "to",
+        "a root"
+       ]
+      },
+      {
+       "header": "I left early ___ I could get a seat.",
+       "blanks": [
+        "so that",
+        "a clause"
+       ]
+      },
+      {
+       "header": "She whispered ___ wake the baby.",
+       "blanks": [
+        "so as not to",
+        "a root"
+       ]
+      },
+      {
+       "header": "We saved money ___ buy a house.",
+       "blanks": [
+        "in order to",
+        "a root"
+       ]
+      },
+      {
+       "header": "Speak slowly ___ everyone understands.",
+       "blanks": [
+        "so that",
+        "a clause"
+       ]
+      }
+     ],
+     "tokens": [
+      "so that",
+      "a root",
+      "so that",
+      "a clause",
+      "so as not to",
+      "a root",
+      "to",
+      "a clause",
+      "in order to",
+      "a root"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm learning Spanish ___ I can talk to my in-laws.",
+     "options": [
+      "in order to",
+      "for",
+      "to",
+      "so that"
+     ],
+     "correctAnswer": "so that"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Why are you going to the store? ___",
+     "options": [
+      "To get milk.",
+      "For get milk.",
+      "For to get milk.",
+      "So that milk."
+     ],
+     "correctAnswer": "To get milk."
+    },
+    {
+     "type": "gapFill",
+     "template": "She set two alarms so _____ she wouldn't oversleep.",
+     "correctAnswers": [
+      "that"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Camels store fat in their humps ___ survive long trips without food.",
+     "options": [
+      "so that",
+      "to",
+      "for",
+      "because"
+     ],
+     "correctAnswer": "to"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "We left early for not missing the train.",
+      "We left early so as not to miss the train.",
+      "We left early in order not miss the train.",
+      "We left early so that not to miss the train."
+     ],
+     "correctAnswer": "We left early so as not to miss the train."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "to + root",
+       "right": "everyday purpose"
+      },
+      {
+       "left": "in order to",
+       "right": "formal purpose"
+      },
+      {
+       "left": "so that + clause",
+       "right": "purpose with a new subject"
+      },
+      {
+       "left": "so as not to",
+       "right": "negative purpose"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge and overview: the comma splice, one meaning, three grammars",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge and overview: the comma splice, one meaning, three grammars",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Let's eat Grandma! Punctuation saves lives. (internet meme)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Linking adverbs can't join two sentences with only a comma; they need a full stop or a semicolon in front. Conjunctions can: that's the quickest test of which kind of word you have. Contrast can be said three ways, with but, however or despite; reason too, with because, therefore or because of. The meaning sits in the word, the grammar sits in its word class. Learn each linker with what follows it, and the punctuation takes care of itself.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that needs a full stop or a semicolon before it.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "tired,",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "A conjunction: a comma is enough.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "went",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "out;",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "however,",
+       "feedback": "A linking adverb: it can't hang on a comma.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "came",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "home",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      },
+      {
+       "text": "early.",
+       "feedback": "Not the one that needs a full stop.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "however,"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Correct?",
+      "Fix"
+     ],
+     "rows": [
+      {
+       "header": "It was late, however we stayed.",
+       "blanks": [
+        "no",
+        "It was late; however, we stayed."
+       ]
+      },
+      {
+       "header": "It was late, but we stayed.",
+       "blanks": [
+        "yes",
+        "no change"
+       ]
+      },
+      {
+       "header": "It was late. However, we stayed.",
+       "blanks": [
+        "yes",
+        "no change"
+       ]
+      },
+      {
+       "header": "Despite it was late, we stayed.",
+       "blanks": [
+        "no",
+        "Although it was late, we stayed."
+       ]
+      },
+      {
+       "header": "It was late, therefore we left.",
+       "blanks": [
+        "no",
+        "It was late. Therefore, we left."
+       ]
+      }
+     ],
+     "tokens": [
+      "It was late. Therefore, we left.",
+      "no",
+      "yes",
+      "no change",
+      "no",
+      "yes",
+      "It was late; however, we stayed.",
+      "no",
+      "Although it was late, we stayed.",
+      "no change"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which three say the same thing in three grammars?",
+     "options": [
+      "but / however / despite",
+      "but / because / so",
+      "despite / because of / so that",
+      "however / therefore / since"
+     ],
+     "correctAnswer": "but / however / despite"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "The shop was closed, therefore we went home.",
+      "The shop was closed therefore, we went home.",
+      "Therefore the shop was closed, we went home.",
+      "The shop was closed; therefore, we went home."
+     ],
+     "correctAnswer": "The shop was closed; therefore, we went home."
+    },
+    {
+     "type": "gapFill",
+     "template": "It was raining; _____, we went for a walk.",
+     "correctAnswers": [
+      "however",
+      "nevertheless",
+      "still",
+      "even so"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In a text message, which one sounds natural?",
+     "options": [
+      "I am running late; consequently, I apologize.",
+      "Running late, sorry! Traffic's crazy.",
+      "Despite traffic, so I'm late.",
+      "Because of I'm late, traffic."
+     ],
+     "correctAnswer": "Running late, sorry! Traffic's crazy."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "It",
+      "was",
+      "expensive;",
+      "however,",
+      "it",
+      "was",
+      "worth",
+      "it."
+     ],
+     "correctOrder": [
+      "It",
+      "was",
+      "expensive;",
+      "however,",
+      "it",
+      "was",
+      "worth",
+      "it."
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "conjunction",
+       "right": "but, because, although"
+      },
+      {
+       "left": "linking adverb",
+       "right": "however, therefore, moreover"
+      },
+      {
+       "left": "preposition",
+       "right": "despite, because of, due to"
+      },
+      {
+       "left": "comma splice",
+       "right": "two sentences joined by only a comma"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

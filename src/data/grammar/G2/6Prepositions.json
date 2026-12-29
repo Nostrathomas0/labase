@@ -1,0 +1,1621 @@
+{
+ "id": "en-grammar-g2-prepositions",
+ "title": "Prepositions",
+ "topic": "Prepositions",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Location, location, location. (real estate saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Prepositions are the small words that say where things are and when things happen. A preposition always comes before a noun or pronoun, and together they make a prepositional phrase. They carry a relation, of place, time, movement or belonging, from a verb or adjective to a noun. They're function words, and their meaning is abstract.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the prepositions.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "We",
+       "feedback": "Not a preposition.",
+       "correct": false
+      },
+      {
+       "text": "met",
+       "feedback": "The verb.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "A point: at a cafe.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not a preposition.",
+       "correct": false
+      },
+      {
+       "text": "cafe",
+       "feedback": "Not a preposition.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Inside a space: in Rome.",
+       "correct": true
+      },
+      {
+       "text": "Rome",
+       "feedback": "Not a preposition.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "A day: on a Tuesday.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not a preposition.",
+       "correct": false
+      },
+      {
+       "text": "rainy",
+       "feedback": "An adjective.",
+       "correct": false
+      },
+      {
+       "text": "Tuesday.",
+       "feedback": "Not a preposition.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "at",
+      "in",
+      "on"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Phrase",
+      "Preposition",
+      "Relation"
+     ],
+     "rows": [
+      {
+       "header": "under the table",
+       "blanks": [
+        "under",
+        "place"
+       ]
+      },
+      {
+       "header": "after lunch",
+       "blanks": [
+        "after",
+        "time"
+       ]
+      },
+      {
+       "header": "into the room",
+       "blanks": [
+        "into",
+        "movement"
+       ]
+      },
+      {
+       "header": "the roof of the house",
+       "blanks": [
+        "of",
+        "belonging"
+       ]
+      },
+      {
+       "header": "with a spoon",
+       "blanks": [
+        "with",
+        "instrument"
+       ]
+      },
+      {
+       "header": "since Monday",
+       "blanks": [
+        "since",
+        "time"
+       ]
+      }
+     ],
+     "tokens": [
+      "under",
+      "with",
+      "into",
+      "of",
+      "after",
+      "belonging",
+      "since",
+      "time",
+      "movement",
+      "place",
+      "instrument",
+      "time"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which word is NOT a preposition?",
+     "options": [
+      "between",
+      "during",
+      "without",
+      "quickly"
+     ],
+     "correctAnswer": "quickly"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The remote fell into the gap between two cushions. It's ___ them.",
+     "options": [
+      "among",
+      "between",
+      "behind",
+      "across"
+     ],
+     "correctAnswer": "between"
+    },
+    {
+     "type": "gapFill",
+     "template": "I can't live _____ coffee.",
+     "correctAnswers": [
+      "without"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Paris is ___ France.",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+     ],
+     "correctAnswer": "in"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She's interested in learn Greek.",
+      "She's interested for learning Greek.",
+      "She's interested in learning Greek.",
+      "She's interested to learning Greek."
+     ],
+     "correctAnswer": "She's interested in learning Greek."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "the",
+      "under",
+      "is",
+      "cat",
+      "bed.",
+      "The"
+     ],
+     "correctOrder": [
+      "The",
+      "cat",
+      "is",
+      "under",
+      "the",
+      "bed."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Place: in, on, at and the rest",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Place: in, on, at and the rest",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The cat sat on the mat. (children's reading primer)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Three words do most of the work. In is inside a space, on is touching a surface, at is a point on the map: the smaller and more exact the place, the more likely it's at. Others place one thing against another: next to, between, behind, in front of, opposite, above, below. Some take two or three words but act as one.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the preposition for a point on the map.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'm",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "A point: at the station.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "station,",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "train",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "A surface or a level: on platform 4.",
+       "correct": false
+      },
+      {
+       "text": "platform",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "4,",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "my",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "bag",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "Inside a space: in the car.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      },
+      {
+       "text": "car.",
+       "feedback": "Not the point preposition.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "at"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Place",
+      "in, on or at?",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "___ the kitchen",
+       "blanks": [
+        "in",
+        "inside a space"
+       ]
+      },
+      {
+       "header": "___ the wall",
+       "blanks": [
+        "on",
+        "touching a surface"
+       ]
+      },
+      {
+       "header": "___ the bus stop",
+       "blanks": [
+        "at",
+        "a point"
+       ]
+      },
+      {
+       "header": "___ Paris",
+       "blanks": [
+        "in",
+        "a city is a space"
+       ]
+      },
+      {
+       "header": "___ the third floor",
+       "blanks": [
+        "on",
+        "a level"
+       ]
+      },
+      {
+       "header": "___ the door",
+       "blanks": [
+        "at",
+        "a point"
+       ]
+      }
+     ],
+     "tokens": [
+      "a city is a space",
+      "in",
+      "at",
+      "touching a surface",
+      "on",
+      "at",
+      "a level",
+      "inside a space",
+      "a point",
+      "a point",
+      "on",
+      "in"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The bank is ___ the post office, across the street.",
+     "options": [
+      "next",
+      "between",
+      "opposite",
+      "behind of"
+     ],
+     "correctAnswer": "opposite"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Where are you? B: I'm ___ work.",
+     "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+     ],
+     "correctAnswer": "at"
+    },
+    {
+     "type": "gapFill",
+     "template": "The picture is hanging _____ the wall.",
+     "correctAnswers": [
+      "on"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Statue of Liberty stands ___ an island in New York Harbor.",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "into"
+     ],
+     "correctAnswer": "on"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "The cafe is next the bank.",
+      "The cafe is next of the bank.",
+      "The cafe is near to of the bank.",
+      "The cafe is next to the bank."
+     ],
+     "correctAnswer": "The cafe is next to the bank."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "in front of",
+       "right": "facing the front of"
+      },
+      {
+       "left": "behind",
+       "right": "at the back of"
+      },
+      {
+       "left": "opposite",
+       "right": "across from, facing"
+      },
+      {
+       "left": "between",
+       "right": "in the middle of two things"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Time: in, on, at",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Time: in, on, at",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Not on my watch. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Time borrows the place words. At is for points on the clock, on for days and dates, in for longer stretches: months, years, seasons and parts of the day. No preposition before this, next, last or every.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the preposition for a day.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the day preposition.",
+       "correct": false
+      },
+      {
+       "text": "party",
+       "feedback": "Not the day preposition.",
+       "correct": false
+      },
+      {
+       "text": "starts",
+       "feedback": "Not the day preposition.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "A point on the clock.",
+       "correct": false
+      },
+      {
+       "text": "nine",
+       "feedback": "Not the day preposition.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "Days and dates: on Friday.",
+       "correct": true
+      },
+      {
+       "text": "Friday",
+       "feedback": "Not the day preposition.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "A month: a longer stretch.",
+       "correct": false
+      },
+      {
+       "text": "December.",
+       "feedback": "Not the day preposition.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "on"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Time",
+      "Preposition",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "___ 6 o'clock",
+       "blanks": [
+        "at",
+        "a point on the clock"
+       ]
+      },
+      {
+       "header": "___ Monday",
+       "blanks": [
+        "on",
+        "a day"
+       ]
+      },
+      {
+       "header": "___ June",
+       "blanks": [
+        "in",
+        "a month"
+       ]
+      },
+      {
+       "header": "___ 2026",
+       "blanks": [
+        "in",
+        "a year"
+       ]
+      },
+      {
+       "header": "___ night",
+       "blanks": [
+        "at",
+        "a fixed phrase"
+       ]
+      },
+      {
+       "header": "___ my birthday",
+       "blanks": [
+        "on",
+        "a date"
+       ]
+      }
+     ],
+     "tokens": [
+      "a fixed phrase",
+      "at",
+      "on",
+      "a month",
+      "a year",
+      "a date",
+      "in",
+      "in",
+      "a point on the clock",
+      "at",
+      "a day",
+      "on"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "See you ___ Tuesday!",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "correctAnswer": "on"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "I'll call you in next week.",
+      "I'll call you next week.",
+      "I'll call you at next week.",
+      "I'll call you on next week."
+     ],
+     "correctAnswer": "I'll call you next week."
+    },
+    {
+     "type": "gapFill",
+     "template": "I always drink coffee _____ the morning.",
+     "correctAnswers": [
+      "in"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Berlin Wall fell ___ 1989.",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "since"
+     ],
+     "correctAnswer": "in"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: When's your flight? B: ___",
+     "options": [
+      "In 7:15, at Saturday.",
+      "On 7:15, in Saturday.",
+      "At 7:15, on Saturday.",
+      "At 7:15, in Saturday."
+     ],
+     "correctAnswer": "At 7:15, on Saturday."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "We",
+      "in",
+      "summer.",
+      "travel",
+      "the"
+     ],
+     "correctOrder": [
+      "We",
+      "travel",
+      "in",
+      "the",
+      "summer."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Movement: to, into, through, across",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Movement: to, into, through, across",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Over the river and through the wood, to Grandfather's house we go. (Lydia Maria Child, 1844)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Place prepositions say where something is; movement prepositions say where it's going. To gives the destination, into goes inside, out of comes out, through goes in one side and out the other, across goes from side to side. A verb of movement usually comes first.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the preposition for going inside.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      },
+      {
+       "text": "cat",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      },
+      {
+       "text": "ran",
+       "feedback": "The verb of movement.",
+       "correct": false
+      },
+      {
+       "text": "across",
+       "feedback": "Side to side.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      },
+      {
+       "text": "street",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      },
+      {
+       "text": "into",
+       "feedback": "into: entering a space.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      },
+      {
+       "text": "bakery.",
+       "feedback": "Not the going-inside preposition.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "into"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Preposition",
+      "Path"
+     ],
+     "rows": [
+      {
+       "header": "We walked ___ the bridge.",
+       "blanks": [
+        "across",
+        "side to side"
+       ]
+      },
+      {
+       "header": "She ran ___ the house.",
+       "blanks": [
+        "into",
+        "inside"
+       ]
+      },
+      {
+       "header": "The train went ___ the tunnel.",
+       "blanks": [
+        "through",
+        "in one side, out the other"
+       ]
+      },
+      {
+       "header": "He climbed ___ of the pool.",
+       "blanks": [
+        "out",
+        "from inside to outside"
+       ]
+      },
+      {
+       "header": "I'm going ___ Madrid.",
+       "blanks": [
+        "to",
+        "the destination"
+       ]
+      }
+     ],
+     "tokens": [
+      "through",
+      "inside",
+      "in one side, out the other",
+      "from inside to outside",
+      "out",
+      "across",
+      "into",
+      "side to side",
+      "to",
+      "the destination"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I'm going ___ Tokyo next week.",
+     "options": [
+      "at",
+      "in",
+      "to",
+      "into"
+     ],
+     "correctAnswer": "to"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Get ___ of my room!",
+     "options": [
+      "out",
+      "off",
+      "away",
+      "outside"
+     ],
+     "correctAnswer": "out"
+    },
+    {
+     "type": "gapFill",
+     "template": "We swam _____ the lake to the other shore.",
+     "correctAnswers": [
+      "across"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Danube flows ___ ten countries.",
+     "options": [
+      "across",
+      "to",
+      "through",
+      "into"
+     ],
+     "correctAnswer": "through"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She walked in the room into.",
+      "She walked to into the room.",
+      "She walked into the room.",
+      "She into walked the room."
+     ],
+     "correctAnswer": "She walked into the room."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "to",
+       "right": "the destination"
+      },
+      {
+       "left": "into",
+       "right": "entering"
+      },
+      {
+       "left": "through",
+       "right": "in one side, out the other"
+      },
+      {
+       "left": "across",
+       "right": "from side to side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "for / since, by / until, during / while",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "for / since, by / until, during / while",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The best thing since sliced bread. (English saying)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Three pairs look alike but measure time differently. For counts the length; since gives the starting point. Until lasts the whole way up to a point; by is a deadline, any time before it. During takes a noun; while takes a clause. For the tense that goes with for and since, see The Perfect Aspect.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the deadline word.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I'll",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "be",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "A place: in a meeting.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "meeting",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "until",
+       "feedback": "The whole time up to four.",
+       "correct": false
+      },
+      {
+       "text": "four,",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "I'll",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "reply",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      },
+      {
+       "text": "by",
+       "feedback": "by: any time before five. A deadline.",
+       "correct": true
+      },
+      {
+       "text": "five.",
+       "feedback": "Not the deadline word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "by"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Word",
+      "Measures"
+     ],
+     "rows": [
+      {
+       "header": "I've lived here ___ 2019.",
+       "blanks": [
+        "since",
+        "the starting point"
+       ]
+      },
+      {
+       "header": "I've lived here ___ six years.",
+       "blanks": [
+        "for",
+        "the length"
+       ]
+      },
+      {
+       "header": "Finish it ___ Friday.",
+       "blanks": [
+        "by",
+        "a deadline"
+       ]
+      },
+      {
+       "header": "Wait here ___ I come back.",
+       "blanks": [
+        "until",
+        "the whole time up to a point"
+       ]
+      },
+      {
+       "header": "I fell asleep ___ the movie.",
+       "blanks": [
+        "during",
+        "+ a noun"
+       ]
+      },
+      {
+       "header": "I fell asleep ___ we were watching.",
+       "blanks": [
+        "while",
+        "+ a clause"
+       ]
+      }
+     ],
+     "tokens": [
+      "during",
+      "the whole time up to a point",
+      "while",
+      "the length",
+      "+ a clause",
+      "since",
+      "until",
+      "a deadline",
+      "for",
+      "by",
+      "+ a noun",
+      "the starting point"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Please submit the form ___ March 1st.",
+     "options": [
+      "until",
+      "since",
+      "by",
+      "during"
+     ],
+     "correctAnswer": "by"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: How long have you known Jo? B: ___ high school.",
+     "options": [
+      "For",
+      "Since",
+      "From",
+      "During"
+     ],
+     "correctAnswer": "Since"
+    },
+    {
+     "type": "gapFill",
+     "template": "My phone rang _____ the meeting. So embarrassing.",
+     "correctAnswers": [
+      "during",
+      "in",
+      "in the middle of"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Hundred Years' War actually lasted ___ 116 years.",
+     "options": [
+      "since",
+      "during",
+      "by",
+      "for"
+     ],
+     "correctAnswer": "for"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "While we were eating, it started to snow.",
+      "During we were eating, it started to snow.",
+      "While the dinner, it started to snow.",
+      "During eating we were, it snowed."
+     ],
+     "correctAnswer": "While we were eating, it started to snow."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "until",
+      "here",
+      "Wait",
+      "I",
+      "back.",
+      "come"
+     ],
+     "correctOrder": [
+      "Wait",
+      "here",
+      "until",
+      "I",
+      "come",
+      "back."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fixed pairs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Fixed pairs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "You can't depend on your eyes when your imagination is out of focus. (Mark Twain, 1889)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Many verbs, adjectives and nouns come with their own preposition, and the pairing has to be learned: learn them as one unit. A verb after a preposition takes -ing.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the prepositions that are part of fixed pairs.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "depends",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "on",
+       "feedback": "depend on: a fixed pair.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "weather,",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "I'm",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "not",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "good",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      },
+      {
+       "text": "at",
+       "feedback": "good at: a fixed pair.",
+       "correct": true
+      },
+      {
+       "text": "driving",
+       "feedback": "The -ing after at.",
+       "correct": false
+      },
+      {
+       "text": "in",
+       "feedback": "A place: in snow. Not fixed.",
+       "correct": false
+      },
+      {
+       "text": "snow.",
+       "feedback": "Not a fixed-pair preposition.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Preposition",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "depend",
+       "blanks": [
+        "on",
+        "It depends on the weather."
+       ]
+      },
+      {
+       "header": "interested",
+       "blanks": [
+        "in",
+        "I'm interested in art."
+       ]
+      },
+      {
+       "header": "afraid",
+       "blanks": [
+        "of",
+        "She's afraid of spiders."
+       ]
+      },
+      {
+       "header": "good",
+       "blanks": [
+        "at",
+        "He's good at math."
+       ]
+      },
+      {
+       "header": "a reason",
+       "blanks": [
+        "for",
+        "There's a reason for this."
+       ]
+      },
+      {
+       "header": "married",
+       "blanks": [
+        "to",
+        "She's married to a chef."
+       ]
+      }
+     ],
+     "tokens": [
+      "on",
+      "There's a reason for this.",
+      "to",
+      "in",
+      "for",
+      "She's married to a chef.",
+      "at",
+      "She's afraid of spiders.",
+      "of",
+      "He's good at math.",
+      "It depends on the weather.",
+      "I'm interested in art."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She's married ___ a chef.",
+     "options": [
+      "with",
+      "to",
+      "at",
+      "for"
+     ],
+     "correctAnswer": "to"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Can we go tomorrow? B: It depends ___ the weather.",
+     "options": [
+      "of",
+      "from",
+      "on",
+      "to"
+     ],
+     "correctAnswer": "on"
+    },
+    {
+     "type": "gapFill",
+     "template": "I'm really looking forward _____ the holidays.",
+     "correctAnswers": [
+      "to"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Bees are responsible ___ pollinating about a third of our crops.",
+     "options": [
+      "of",
+      "for",
+      "to",
+      "on"
+     ],
+     "correctAnswer": "for"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "Thanks for help me.",
+      "Thanks to helping me.",
+      "Thanks for to help me.",
+      "Thanks for helping me."
+     ],
+     "correctAnswer": "Thanks for helping me."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "rely",
+       "right": "on"
+      },
+      {
+       "left": "proud",
+       "right": "of"
+      },
+      {
+       "left": "different",
+       "right": "from"
+      },
+      {
+       "left": "apologize",
+       "right": "for"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hard edge and overview: particle or preposition, and time as place",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge and overview: particle or preposition, and time as place",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Time is what keeps everything from happening at once. (Ray Cummings, 1922)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "The same little word can be a preposition or part of a phrasal verb. The test is movement: a particle can jump after the object, a preposition can't, and in speech the particle takes the stress. Zoom out, and English talks about time as if it were a place: in a month as in a room, at a moment as at a door, looking forward to the future and back on the past. Learn the place meaning first and the time meaning becomes predictable.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the up that's a particle, not a preposition.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "looked",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "looked up the address: a particle. She looked the address up.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "address",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "walked",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "up",
+       "feedback": "walked up the hill: a preposition. A path, and it can't move.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the particle.",
+       "correct": false
+      },
+      {
+       "text": "hill.",
+       "feedback": "Not the particle.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "up"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Word",
+      "Place",
+      "Time"
+     ],
+     "rows": [
+      {
+       "header": "in",
+       "blanks": [
+        "in a room",
+        "in June"
+       ]
+      },
+      {
+       "header": "at",
+       "blanks": [
+        "at the door",
+        "at noon"
+       ]
+      },
+      {
+       "header": "on",
+       "blanks": [
+        "on the table",
+        "on Monday"
+       ]
+      },
+      {
+       "header": "before",
+       "blanks": [
+        "before the gate",
+        "before lunch"
+       ]
+      },
+      {
+       "header": "through",
+       "blanks": [
+        "through the tunnel",
+        "through the night"
+       ]
+      },
+      {
+       "header": "behind",
+       "blanks": [
+        "behind the house",
+        "behind schedule"
+       ]
+      }
+     ],
+     "tokens": [
+      "in a room",
+      "through the tunnel",
+      "behind schedule",
+      "on the table",
+      "before lunch",
+      "on Monday",
+      "at noon",
+      "before the gate",
+      "behind the house",
+      "at the door",
+      "through the night",
+      "in June"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "She looked the word up. Why can up move?",
+     "options": [
+      "It's a particle.",
+      "It's a preposition.",
+      "It's an adverb of time.",
+      "It's the main verb."
+     ],
+     "correctAnswer": "It's a particle."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Are we on time? B: No, we're two weeks behind ___.",
+     "options": [
+      "lately",
+      "schedule",
+      "yesterday",
+      "later"
+     ],
+     "correctAnswer": "schedule"
+    },
+    {
+     "type": "gapFill",
+     "template": "We're looking _____ to the summer.",
+     "correctAnswers": [
+      "forward"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The meeting is at noon. Where does at come from?",
+     "options": [
+      "the place meaning: a point",
+      "the verb meet",
+      "a fixed phrase only",
+      "nowhere: it's random"
+     ],
+     "correctAnswer": "the place meaning: a point"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She looked up it.",
+      "She up looked it.",
+      "She looked it upon.",
+      "She looked it up."
+     ],
+     "correctAnswer": "She looked it up."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "the",
+      "look",
+      "to",
+      "forward",
+      "We",
+      "weekend."
+     ],
+     "correctOrder": [
+      "We",
+      "look",
+      "forward",
+      "to",
+      "the",
+      "weekend."
+     ]
+    }
+   ]
+  }
+ ]
+}

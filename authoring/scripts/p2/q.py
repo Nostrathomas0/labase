@@ -1,0 +1,202 @@
+exec(open('/tmp/g2/lib.py').read())
+def W(sent, right, fb):
+    return [(t, t in right, right.get(t) if t in right else fb.get(t, fb.get('*','Not this one.'))) for t in sent.split(' ')]
+def T(tokens, right, fb):
+    return [(t, t in right, right.get(t) if t in right else fb.get(t, fb.get('*','Not this one.'))) for t in tokens]
+def WN(sent, word, n, fb_right, fb_other, fb):
+    out=[]; k=0
+    for t in sent.split(' '):
+        if t==word:
+            k+=1; out.append((t, k==n, fb_right if k==n else fb_other))
+        else: out.append((t, False, fb.get(t, fb.get('*','Not this one.'))))
+    return out
+def PBX(cols, rows):
+    return [("Columns", None, cols)] + [(h, None, b) for h, b in rows] + [("Tokens", None, ", ".join(x.strip() for h, b in rows for x in b.split('|')))]
+def MCQ(stem, opts): return (MC, stem, None, opts)
+Q = [
+ ("Linking 1. Intro", [
+  (H, "Choose the linking words.", None,
+   W("It was pouring, but we went anyway; however, we regretted it despite the umbrellas.",
+     {"but":"A conjunction: joins two clauses.","however,":"A linking adverb: after a semicolon, with a comma.","despite":"A preposition: + a noun."},
+     {"anyway;":"An adverb, but it doesn't link the two ideas here.","pouring,":"The verb.","umbrellas.":"A noun. Useless, apparently.","*":"Not a linker."})),
+  (PB, "Drag the word class, then what follows.", None, PBX("Linker | Word class | What follows",
+    [("but", "conjunction | a clause"), ("however", "linking adverb | a new sentence"), ("despite", "preposition | a noun or -ing"),
+     ("because", "conjunction | a clause"), ("therefore", "linking adverb | a new sentence"), ("because of", "preposition | a noun or -ing")])),
+  MCQ("___ the traffic, we made it on time.", [("Although", False, "near: although needs a clause"), ("Despite", True, "correct"), ("However", False, "near: however needs a new sentence"), ("But", False, "near: but joins two clauses")]),
+  MCQ("Which reply sounds most natural in conversation?", [("It was expensive; nevertheless, it was worth it.", False, "near: correct, but formal"), ("It was expensive despite worth it.", False, "near: despite needs a noun"), ("Although it was expensive, but it was worth it.", False, "near: one linker per link"), ("It was expensive, but it was worth it.", True, "correct")]),
+  (GF, "Penguins are birds, ___ they can't fly.", None, [("but / yet / though / although / even though", True, "")]),
+  MCQ("Which one is grammatical?", [("Although it was late, we stayed.", True, "correct"), ("Although it was late, but we stayed.", False, "near: one linker per link"), ("Despite it was late, we stayed.", False, "near: despite + noun"), ("However it was late, we stayed.", False, "near: however + a new sentence")]),
+  (SB, "Put the words in order.", None, [("It / was / late. / However, / we / stayed.", None, "It was late. However, we stayed.")]),
+  (MP, "Match each linker to its grammar.", None, [("but", None, "joins two clauses"), ("however", None, "starts a new sentence"), ("despite", None, "takes a noun"), ("although", None, "opens a dependent clause")]),
+ ]),
+ ("Linking 2. Adding and contrast: and, also, too, but, although", [
+  (H, "Choose the adding word that sits at the end.", None,
+   W("My dad cooks, and he bakes bread too.", {"too.":"too and as well go at the end."},
+     {"and":"Adds inside the sentence, between the clauses.","bakes":"The verb.","*":"Not the end-position word."})),
+  (PB, "Drag where each word goes and how it sounds.", None, PBX("Word | Where it goes | Sounds",
+    [("also", "before the main verb | everyday"), ("too", "at the end | everyday"), ("as well", "at the end | everyday"),
+     ("moreover", "at the start | formal"), ("in addition", "at the start | formal"), ("but", "between two clauses | everyday")])),
+  MCQ("Which one is correct?", [("She speaks also German.", False, "near: also goes before the main verb"), ("Also she speaks German too.", False, "near: one adding word"), ("She also speaks German.", True, "correct"), ("She speaks German also too.", False, "near")]),
+  MCQ("A: I love jazz. B: ___", [("Me too.", True, "correct"), ("Me also.", False, "near: rare; Me too is the natural reply"), ("I too also.", False, "near"), ("Me as well too.", False, "near: one is enough")]),
+  (GF, "___ it was freezing, we went swimming in the lake.", None, [("Although / Though / Even though", True, "")]),
+  MCQ("Tomatoes are botanically fruits, ___ most people treat them as vegetables.", [("so", False, "near: that's a result"), ("because", False, "near: that's a reason"), ("but", True, "correct"), ("and also", False, "near: that adds, it doesn't contrast")]),
+  MCQ("Which one is grammatical?", [("Even I'd seen it twice, I cried.", False, "near: even though"), ("Even though I'd seen it twice, but I cried.", False, "near: one linker per link"), ("I cried even though to see it twice.", False, "near"), ("Even though I'd seen it twice, I cried.", True, "correct")]),
+  (SB, "Put the words in order.", None, [("Even / though / she / was / tired, / she / finished.", None, "Even though she was tired, she finished.")]),
+ ]),
+ ("Linking 3. despite, however, whereas", [
+  (H, "Choose the preposition among the linkers.", None,
+   W("Despite the delay, the flight was smooth; however, my luggage went to Lisbon.", {"Despite":"A preposition: + a noun, the delay."},
+     {"however,":"A linking adverb.","to":"A preposition of movement, not a linker.","Lisbon.":"Where the luggage is having a better time.","*":"Not the preposition-linker."})),
+  (PB, "Drag the linker, then what follows it.", None, PBX("Sentence | Linker | What follows",
+    [("___ the rain, we played.", "Despite | a noun"), ("___ it rained, we played.", "Although | a clause"), ("It rained. ___, we played.", "However | a new sentence"),
+     ("I like tea, ___ my wife prefers coffee.", "whereas | a contrasting clause"), ("___ being tired, she finished.", "In spite of | an -ing form")])),
+  MCQ("___ feeling sick, she gave a great speech.", [("Although", False, "near: although needs a full clause"), ("However", False, "near"), ("Despite", True, "correct"), ("Whereas", False, "near: whereas compares two facts")]),
+  MCQ("Which one is grammatical?", [("Despite it rained, we went out.", False, "near: despite + noun"), ("Despite of the rain, we went out.", False, "near: no of after despite"), ("In spite the rain, we went out.", False, "near: in spite of"), ("Despite the fact that it rained, we went out.", True, "correct")]),
+  (GF, "It was expensive. ___, it was worth every penny.", None, [("However / Still / Nevertheless / Even so / Mind you", True, "")]),
+  MCQ("I'm a morning person, whereas my husband is a night owl. What does whereas show?", [("a simple difference", True, "correct"), ("a surprise", False, "near: that's although"), ("a reason", False, "near"), ("a time", False, "near: that's while, in its other job")]),
+  MCQ("Iceland is mostly green, ___ Greenland is mostly ice.", [("despite", False, "near: despite + noun"), ("however", False, "near: however needs a new sentence"), ("because", False, "near"), ("whereas", True, "correct")]),
+  (MP, "Match each linker to its pattern.", None, [("despite", None, "+ noun or -ing"), ("although", None, "+ clause"), ("however", None, "new sentence + comma"), ("whereas", None, "a difference, no surprise")]),
+ ]),
+ ("Linking 4. Reason and result: because, so, therefore", [
+  (H, "Choose the word for the result.", None,
+   W("Because the printer jammed, I was late, so I bought coffee for everyone.", {"so":"The result: inside the sentence."},
+     {"Because":"The reason.","jammed,":"The verb in the reason clause.","*":"Not the result word."})),
+  (PB, "Drag reason or result, then what follows.", None, PBX("Linker | Reason or result? | What follows",
+    [("because", "reason | a clause"), ("because of", "reason | a noun"), ("due to", "reason | a noun"), ("so", "result | a clause"), ("therefore", "result | a new sentence"), ("as a result", "result | a new sentence")])),
+  MCQ("The match was canceled ___ the storm.", [("because", False, "near: because + clause"), ("because of", True, "correct"), ("so", False, "near"), ("therefore", False, "near")]),
+  MCQ("I missed the bus. ___ I'm late.", [("Because", False, "near: that gives a reason, not a result"), ("Therefore of", False, "near"), ("Due to", False, "near: + noun"), ("That's why", True, "correct")]),
+  (GF, "___ you're here, can you help me move this sofa?", None, [("Since / As / Now that / Seeing as", True, "")]),
+  MCQ("Leaves are green ___ chlorophyll.", [("because of", True, "correct"), ("because", False, "near: + clause"), ("so", False, "near"), ("therefore", False, "near")]),
+  MCQ("Which one is grammatical?", [("The flight was canceled, as a result we missed the wedding.", False, "near: a comma splice"), ("As a result of the flight was canceled, we missed the wedding.", False, "near: as a result of + noun"), ("The flight was canceled. As a result, we missed the wedding.", True, "correct"), ("Due to the flight was canceled, we missed the wedding.", False, "near: due to + noun")]),
+  (SB, "Put the words in order.", None, [("because / stayed / We / in / of / rain. / the", None, "We stayed in because of the rain.")]),
+ ]),
+ ("Linking 5. Purpose: to, in order to, so that", [
+  (H, "Choose the words that give the purpose.", None,
+   T(["I left early","so that","I could get a good seat."], {"so that":"so that + a clause with a modal: the purpose."},
+     {"I left early":"The action.","I could get a good seat.":"The goal.","*":"Not the purpose words."})),
+  (PB, "Drag the linker, then what follows.", None, PBX("Sentence | Linker | What follows",
+    [("I left early ___ get a seat.", "to | a root"), ("I left early ___ I could get a seat.", "so that | a clause"), ("She whispered ___ wake the baby.", "so as not to | a root"),
+     ("We saved money ___ buy a house.", "in order to | a root"), ("Speak slowly ___ everyone understands.", "so that | a clause")])),
+  MCQ("I'm learning Spanish ___ I can talk to my in-laws.", [("in order to", False, "near: + root, not a clause"), ("for", False, "near"), ("to", False, "near: + root"), ("so that", True, "correct")]),
+  MCQ("Why are you going to the store? ___", [("To get milk.", True, "correct"), ("For get milk.", False, "near"), ("For to get milk.", False, "near: never right"), ("So that milk.", False, "near: so that needs a clause")]),
+  (GF, "She set two alarms so ___ she wouldn't oversleep.", None, [("that", True, "")]),
+  MCQ("Camels store fat in their humps ___ survive long trips without food.", [("so that", False, "near: + clause"), ("to", True, "correct"), ("for", False, "near"), ("because", False, "near")]),
+  MCQ("Which one is grammatical?", [("We left early for not missing the train.", False, "near"), ("We left early so that not to miss the train.", False, "near"), ("We left early in order not miss the train.", False, "near: in order not to"), ("We left early so as not to miss the train.", True, "correct")]),
+  (MP, "Match each pattern to its job.", None, [("to + root", None, "everyday purpose"), ("in order to", None, "formal purpose"), ("so that + clause", None, "purpose with a new subject"), ("so as not to", None, "negative purpose")]),
+ ]),
+ ("Linking 6. Hard edge and overview: the comma splice, one meaning, three grammars", [
+  (H, "Choose the word that needs a full stop or a semicolon before it.", None,
+   W("I was tired, but I went out; however, I came home early.", {"however,":"A linking adverb: it can't hang on a comma."},
+     {"but":"A conjunction: a comma is enough.","tired,":"An adjective.","*":"Not the one that needs a full stop."})),
+  (PB, "Drag correct or not, then the fix.", None, PBX("Sentence | Correct? | Fix",
+    [("It was late, however we stayed.", "no | It was late; however, we stayed."), ("It was late, but we stayed.", "yes | no change"), ("It was late. However, we stayed.", "yes | no change"),
+     ("Despite it was late, we stayed.", "no | Although it was late, we stayed."), ("It was late, therefore we left.", "no | It was late. Therefore, we left.")])),
+  MCQ("Which three say the same thing in three grammars?", [("but / however / despite", True, "correct: contrast"), ("but / because / so", False, "near"), ("despite / because of / so that", False, "near"), ("however / therefore / since", False, "near")]),
+  MCQ("Which one is grammatical?", [("The shop was closed, therefore we went home.", False, "near: a comma splice"), ("The shop was closed therefore, we went home.", False, "near"), ("Therefore the shop was closed, we went home.", False, "near"), ("The shop was closed; therefore, we went home.", True, "correct")]),
+  (GF, "It was raining; ___, we went for a walk.", None, [("however / nevertheless / still / even so", True, "")]),
+  MCQ("In a text message, which one sounds natural?", [("Running late, sorry! Traffic's crazy.", True, "correct"), ("I am running late; consequently, I apologize.", False, "near: correct, but stiff"), ("Despite traffic, so I'm late.", False, "near"), ("Because of I'm late, traffic.", False, "near")]),
+  (SB, "Put the words in order.", None, [("It / was / expensive; / however, / it / was / worth / it.", None, "It was expensive; however, it was worth it.")]),
+  (MP, "Match each term to its examples.", None, [("conjunction", None, "but, because, although"), ("linking adverb", None, "however, therefore, moreover"), ("preposition", None, "despite, because of, due to"), ("comma splice", None, "two sentences joined by only a comma")]),
+ ]),
+ ("Prepositions 1. Intro", [
+  (H, "Choose the prepositions.", None,
+   W("We met at a cafe in Rome on a rainy Tuesday.", {"at":"A point: at a cafe.","in":"Inside a space: in Rome.","on":"A day: on a Tuesday."},
+     {"met":"The verb.","rainy":"An adjective.","*":"Not a preposition."})),
+  (PB, "Drag the preposition, then the relation.", None, PBX("Phrase | Preposition | Relation",
+    [("under the table", "under | place"), ("after lunch", "after | time"), ("into the room", "into | movement"), ("the roof of the house", "of | belonging"), ("with a spoon", "with | instrument"), ("since Monday", "since | time")])),
+  MCQ("Which word is NOT a preposition?", [("between", False, "near"), ("during", False, "near"), ("without", False, "near"), ("quickly", True, "correct: an adverb")]),
+  MCQ("The remote fell into the gap between two cushions. It's ___ them.", [("among", False, "near: among is for a group"), ("between", True, "correct"), ("behind", False, "near"), ("across", False, "near")]),
+  (GF, "I can't live ___ coffee.", None, [("without", True, "")]),
+  MCQ("Paris is ___ France.", [("in", True, "correct"), ("on", False, "near"), ("at", False, "near"), ("to", False, "near")]),
+  MCQ("Which one is grammatical?", [("She's interested in learn Greek.", False, "near: preposition + -ing"), ("She's interested for learning Greek.", False, "near"), ("She's interested in learning Greek.", True, "correct"), ("She's interested to learning Greek.", False, "near")]),
+  (SB, "Put the words in order.", None, [("the / under / is / cat / bed. / The", None, "The cat is under the bed.")]),
+ ]),
+ ("Prepositions 2. Place: in, on, at and the rest", [
+  (H, "Choose the preposition for a point on the map.", None,
+   W("I'm at the station, the train is on platform 4, and my bag is in the car.", {"at":"A point: at the station."},
+     {"on":"A surface or a level: on platform 4.","in":"Inside a space: in the car.","*":"Not the point preposition."})),
+  (PB, "Drag in, on or at, then why.", None, PBX("Place | in, on or at? | Why",
+    [("___ the kitchen", "in | inside a space"), ("___ the wall", "on | touching a surface"), ("___ the bus stop", "at | a point"), ("___ Paris", "in | a city is a space"), ("___ the third floor", "on | a level"), ("___ the door", "at | a point")])),
+  MCQ("The bank is ___ the post office, across the street.", [("next", False, "near: next to"), ("between", False, "near: between needs two things"), ("opposite", True, "correct"), ("behind of", False, "near")]),
+  MCQ("A: Where are you? B: I'm ___ work.", [("in", False, "near"), ("on", False, "near"), ("to", False, "near: to is movement"), ("at", True, "correct")]),
+  (GF, "The picture is hanging ___ the wall.", None, [("on", True, "")]),
+  MCQ("The Statue of Liberty stands ___ an island in New York Harbor.", [("on", True, "correct"), ("in", False, "near"), ("at", False, "near"), ("into", False, "near")]),
+  MCQ("Which one is grammatical?", [("The cafe is next the bank.", False, "near: next to"), ("The cafe is next of the bank.", False, "near"), ("The cafe is near to of the bank.", False, "near"), ("The cafe is next to the bank.", True, "correct")]),
+  (MP, "Match each preposition to its meaning.", None, [("in front of", None, "facing the front of"), ("behind", None, "at the back of"), ("opposite", None, "across from, facing"), ("between", None, "in the middle of two things")]),
+ ]),
+ ("Prepositions 3. Time: in, on, at", [
+  (H, "Choose the preposition for a day.", None,
+   W("The party starts at nine on Friday in December.", {"on":"Days and dates: on Friday."},
+     {"at":"A point on the clock.","in":"A month: a longer stretch.","*":"Not the day preposition."})),
+  (PB, "Drag the preposition, then why.", None, PBX("Time | Preposition | Why",
+    [("___ 6 o'clock", "at | a point on the clock"), ("___ Monday", "on | a day"), ("___ June", "in | a month"), ("___ 2026", "in | a year"), ("___ night", "at | a fixed phrase"), ("___ my birthday", "on | a date")])),
+  MCQ("See you ___ Tuesday!", [("in", False, "near"), ("on", True, "correct"), ("at", False, "near"), ("by", False, "near: by is a deadline")]),
+  MCQ("Which one is correct?", [("I'll call you in next week.", False, "near: no preposition before next"), ("I'll call you on next week.", False, "near"), ("I'll call you at next week.", False, "near"), ("I'll call you next week.", True, "correct")]),
+  (GF, "I always drink coffee ___ the morning.", None, [("in", True, "")]),
+  MCQ("The Berlin Wall fell ___ 1989.", [("in", True, "correct"), ("on", False, "near: on is for days"), ("at", False, "near"), ("since", False, "near")]),
+  MCQ("A: When's your flight? B: ___", [("In 7:15, at Saturday.", False, "near"), ("On 7:15, in Saturday.", False, "near"), ("At 7:15, on Saturday.", True, "correct"), ("At 7:15, in Saturday.", False, "near")]),
+  (SB, "Put the words in order.", None, [("We / in / summer. / travel / the", None, "We travel in the summer.")]),
+ ]),
+ ("Prepositions 4. Movement: to, into, through, across", [
+  (H, "Choose the preposition for going inside.", None,
+   W("The cat ran across the street and into the bakery.", {"into":"into: entering a space."},
+     {"across":"Side to side.","ran":"The verb of movement.","*":"Not the going-inside preposition."})),
+  (PB, "Drag the preposition, then the path.", None, PBX("Sentence | Preposition | Path",
+    [("We walked ___ the bridge.", "across | side to side"), ("She ran ___ the house.", "into | inside"), ("The train went ___ the tunnel.", "through | in one side, out the other"),
+     ("He climbed ___ of the pool.", "out | from inside to outside"), ("I'm going ___ Madrid.", "to | the destination")])),
+  MCQ("I'm going ___ Tokyo next week.", [("at", False, "near: at is a point, not a destination"), ("in", False, "near"), ("to", True, "correct"), ("into", False, "near: into is entering an enclosed space")]),
+  MCQ("Get ___ of my room!", [("out", True, "correct"), ("off", False, "near"), ("away", False, "near"), ("outside", False, "near")]),
+  (GF, "We swam ___ the lake to the other shore.", None, [("across", True, "")]),
+  MCQ("The Danube flows ___ ten countries.", [("across", False, "near: it winds in and out"), ("to", False, "near"), ("through", True, "correct"), ("into", False, "near")]),
+  MCQ("Which one is grammatical?", [("She walked in the room into.", False, "near"), ("She walked to into the room.", False, "near"), ("She walked into the room.", True, "correct"), ("She into walked the room.", False, "near")]),
+  (MP, "Match each preposition to its path.", None, [("to", None, "the destination"), ("into", None, "entering"), ("through", None, "in one side, out the other"), ("across", None, "from side to side")]),
+ ]),
+ ("Prepositions 5. for / since, by / until, during / while", [
+  (H, "Choose the deadline word.", None,
+   W("I'll be in a meeting until four, but I'll reply by five.", {"by":"by: any time before five. A deadline."},
+     {"until":"The whole time up to four.","in":"A place: in a meeting.","*":"Not the deadline word."})),
+  (PB, "Drag the word, then what it measures.", None, PBX("Sentence | Word | Measures",
+    [("I've lived here ___ 2019.", "since | the starting point"), ("I've lived here ___ six years.", "for | the length"), ("Finish it ___ Friday.", "by | a deadline"),
+     ("Wait here ___ I come back.", "until | the whole time up to a point"), ("I fell asleep ___ the movie.", "during | + a noun"), ("I fell asleep ___ we were watching.", "while | + a clause")])),
+  MCQ("Please submit the form ___ March 1st.", [("until", False, "near: until is the whole time, not a deadline"), ("since", False, "near"), ("by", True, "correct"), ("during", False, "near")]),
+  MCQ("A: How long have you known Jo? B: ___ high school.", [("Since", True, "correct"), ("For", False, "near: for needs a length"), ("From", False, "near"), ("During", False, "near")]),
+  (GF, "My phone rang ___ the meeting. So embarrassing.", None, [("during / in / in the middle of", True, "")]),
+  MCQ("The Hundred Years' War actually lasted ___ 116 years.", [("since", False, "near"), ("during", False, "near"), ("by", False, "near"), ("for", True, "correct")]),
+  MCQ("Which one is grammatical?", [("While we were eating, it started to snow.", True, "correct"), ("During we were eating, it started to snow.", False, "near: during + noun"), ("While the dinner, it started to snow.", False, "near: while + clause"), ("During eating we were, it snowed.", False, "near")]),
+  (SB, "Put the words in order.", None, [("until / here / Wait / I / back. / come", None, "Wait here until I come back.")]),
+ ]),
+ ("Prepositions 6. Fixed pairs", [
+  (H, "Choose the prepositions that are part of fixed pairs.", None,
+   W("It depends on the weather, and I'm not good at driving in snow.", {"on":"depend on: a fixed pair.","at":"good at: a fixed pair."},
+     {"in":"A place: in snow. Not fixed.","driving":"The -ing after at.","*":"Not a fixed-pair preposition."})),
+  (PB, "Drag the preposition, then an example.", None, PBX("Word | Preposition | Example",
+    [("depend", "on | It depends on the weather."), ("interested", "in | I'm interested in art."), ("afraid", "of | She's afraid of spiders."), ("good", "at | He's good at math."), ("a reason", "for | There's a reason for this."), ("married", "to | She's married to a chef.")])),
+  MCQ("She's married ___ a chef.", [("with", False, "near: married to"), ("to", True, "correct"), ("at", False, "near"), ("for", False, "near")]),
+  MCQ("A: Can we go tomorrow? B: It depends ___ the weather.", [("of", False, "near"), ("from", False, "near"), ("on", True, "correct"), ("to", False, "near")]),
+  (GF, "I'm really looking forward ___ the holidays.", None, [("to", True, "")]),
+  MCQ("Bees are responsible ___ pollinating about a third of our crops.", [("for", True, "correct"), ("of", False, "near"), ("to", False, "near"), ("on", False, "near")]),
+  MCQ("Which one is grammatical?", [("Thanks for help me.", False, "near: preposition + -ing"), ("Thanks to helping me.", False, "near"), ("Thanks for to help me.", False, "near"), ("Thanks for helping me.", True, "correct")]),
+  (MP, "Match each word to its preposition.", None, [("rely", None, "on"), ("proud", None, "of"), ("different", None, "from"), ("apologize", None, "for")]),
+ ]),
+ ("Prepositions 7. Hard edge and overview: particle or preposition, and time as place", [
+  (H, "Choose the up that's a particle, not a preposition.", None,
+   WN("She looked up the address and walked up the hill.", "up", 1, "looked up the address: a particle. She looked the address up.", "walked up the hill: a preposition. A path, and it can't move.", {"*":"Not the particle."})),
+  (PB, "Drag the place meaning and the time meaning.", None, PBX("Word | Place | Time",
+    [("in", "in a room | in June"), ("at", "at the door | at noon"), ("on", "on the table | on Monday"), ("before", "before the gate | before lunch"), ("through", "through the tunnel | through the night"), ("behind", "behind the house | behind schedule")])),
+  MCQ("She looked the word up. Why can up move?", [("It's a particle.", True, "correct"), ("It's a preposition.", False, "near: a preposition can't move"), ("It's an adverb of time.", False, "near"), ("It's the main verb.", False, "near")]),
+  MCQ("A: Are we on time? B: No, we're two weeks behind ___.", [("lately", False, "near"), ("later", False, "near"), ("yesterday", False, "near"), ("schedule", True, "correct: behind, a place word, used for time")]),
+  (GF, "We're looking ___ to the summer.", None, [("forward", True, "")]),
+  MCQ("The meeting is at noon. Where does at come from?", [("the place meaning: a point", True, "correct"), ("the verb meet", False, "near"), ("a fixed phrase only", False, "near"), ("nowhere: it's random", False, "near")]),
+  MCQ("Which one is grammatical?", [("She looked up it.", False, "near: a pronoun goes in the middle"), ("She up looked it.", False, "near"), ("She looked it upon.", False, "near"), ("She looked it up.", True, "correct")]),
+  (SB, "Put the words in order.", None, [("the / look / to / forward / We / weekend.", None, "We look forward to the weekend.")]),
+ ]),
+]
+_k=0
+for _p,_qs in Q:
+    for _q in _qs:
+        if _q[0]==MC and len(_q[3])==4 and (_q[3][3][1] or _q[3][0][1]):
+            _k+=1
+            if _k%3==0:
+                i=0 if _q[3][0][1] else 3
+                _q[3][i],_q[3][1]=_q[3][1],_q[3][i]
+build('Group 2 premium questions: Linking and Prepositions', 'Eight per page. Roughly 40% everyday spoken English, 40% grammar, 20% general interest (science, geography, history). Multiple choice uses forms of one word, one slot with one change, grammatical traps, and meaning checks. Pop Boxes are grids. American spelling.', Q, '/mnt/user-data/outputs/Group2_premium_questions.docx', [0,0,0,0], premium=True)
