@@ -103,6 +103,12 @@ export const LESSONS = [
   { id: 'en-grammar-g4-conditionals', level: 'G4', slug: 'conditionals', title: 'Conditionals',
     layout: 'standard', premium: false, progress: { level: 'G4', topic: 'conditionals' },
     load: () => import('../data/grammar/G4/4Conditionals.json') },
+  { id: 'en-grammar-g4-reported-speech', level: 'G4', slug: 'reported-speech', title: 'Reported speech',
+    layout: 'standard', premium: false, progress: { level: 'G4', topic: 'reported-speech' },
+    load: () => import('../data/grammar/G4/5Reported.json') },
+  { id: 'en-grammar-g4-emphasis', level: 'G4', slug: 'emphasis', title: 'Emphasis',
+    layout: 'standard', premium: false, progress: { level: 'G4', topic: 'emphasis' },
+    load: () => import('../data/grammar/G4/6Emphasis.json') },
 
   // ── A1 ──────────────────────────────────────────────
   { id: 'en-grammar-a1-nouns', level: 'A1', slug: 'nouns', title: 'Nouns & Pronouns',

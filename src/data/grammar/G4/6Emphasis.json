@@ -1,0 +1,1179 @@
+{
+ "id": "en-grammar-g4-emphasis",
+ "title": "Emphasis",
+ "topic": "Emphasis",
+ "pages": [
+  {
+   "title": "Intro: stress and position",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro: stress and position",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "It's not you, it's me. (every breakup, ever)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "English word order is fixed, so emphasis has to come from somewhere else: stress in speech, special structures in writing. In speech, the stress moves to the word you want to contrast, and the same words change meaning. Writing loses this, which is why written English needs the structures in this topic. You've met two tools already: emphatic do and focusing adverbs like only and even.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word to stress if you mean someone else took it.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "feedback": "Stress I: someone else said it.",
+       "correct": false
+      },
+      {
+       "text": "didn't",
+       "feedback": "Not the word for that meaning.",
+       "correct": false
+      },
+      {
+       "text": "say",
+       "feedback": "Stress SAY: I only hinted.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Stress SHE: someone else took it.",
+       "correct": true
+      },
+      {
+       "text": "took",
+       "feedback": "Stress TOOK: she borrowed it.",
+       "correct": false
+      },
+      {
+       "text": "it.",
+       "feedback": "Stress IT: she took something else.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "she"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Stressed",
+      "Meaning"
+     ],
+     "rows": [
+      {
+       "header": "I didn't say she took it. (1)",
+       "blanks": [
+        "I",
+        "someone else said it"
+       ]
+      },
+      {
+       "header": "I didn't say she took it. (2)",
+       "blanks": [
+        "say",
+        "I only hinted"
+       ]
+      },
+      {
+       "header": "I didn't say she took it. (3)",
+       "blanks": [
+        "she",
+        "someone else took it"
+       ]
+      },
+      {
+       "header": "I didn't say she took it. (4)",
+       "blanks": [
+        "took",
+        "she borrowed it"
+       ]
+      }
+     ],
+     "tokens": [
+      "took",
+      "someone else said it",
+      "I only hinted",
+      "she borrowed it",
+      "someone else took it",
+      "she",
+      "say",
+      "I"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Tom broke the vase. Which version puts Tom in the spotlight?",
+     "options": [
+      "The vase was broken.",
+      "It was Tom who broke the vase.",
+      "What Tom broke was the vase.",
+      "Tom broke the vase."
+     ],
+     "correctAnswer": "It was Tom who broke the vase."
+    },
+    {
+     "type": "gapFill",
+     "template": "I _____ like it! I really do!",
+     "correctAnswers": [
+      "do",
+      "really do"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: You don't care. B: I ___ care!",
+     "options": [
+      "am",
+      "did",
+      "do",
+      "does"
+     ],
+     "correctAnswer": "do"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "only",
+       "right": "nothing else"
+      },
+      {
+       "left": "even",
+       "right": "surprisingly"
+      },
+      {
+       "left": "emphatic do",
+       "right": "contradicts a doubt"
+      },
+      {
+       "left": "stress",
+       "right": "moves the focus in speech"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In Hamlet, \"The lady doth protest too much\" uses doth, an old form of...",
+     "options": [
+      "does",
+      "did",
+      "do not",
+      "dost"
+     ],
+     "correctAnswer": "does"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "do",
+      "I",
+      "love",
+      "you!"
+     ],
+     "correctOrder": [
+      "I",
+      "do",
+      "love",
+      "you!"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clefts: It was Tom who..., What I need is...",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Clefts: It was Tom who..., What I need is...",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "What we've got here is failure to communicate. (Cool Hand Luke, 1967)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "A cleft splits one sentence in two to put one part in the spotlight. In an it-cleft, the part after it was is the new or contrasting information. In a what-cleft, the important part waits at the end, after is; with actions, use do.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the part in the spotlight.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "What I need",
+       "feedback": "The setup: treated as known.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "The hinge.",
+       "correct": false
+      },
+      {
+       "text": "a very long nap.",
+       "feedback": "The what-cleft saves the key part for the end.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "a very long nap."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Plain",
+      "It-cleft",
+      "What-cleft"
+     ],
+     "rows": [
+      {
+       "header": "Tom broke the vase.",
+       "blanks": [
+        "It was Tom who broke the vase.",
+        "What Tom broke was the vase."
+       ]
+      },
+      {
+       "header": "I need coffee.",
+       "blanks": [
+        "It's coffee that I need.",
+        "What I need is coffee."
+       ]
+      },
+      {
+       "header": "The noise annoys me.",
+       "blanks": [
+        "It's the noise that annoys me.",
+        "What annoys me is the noise."
+       ]
+      }
+     ],
+     "tokens": [
+      "It's coffee that I need.",
+      "What Tom broke was the vase.",
+      "What annoys me is the noise.",
+      "It was Tom who broke the vase.",
+      "It's the noise that annoys me.",
+      "What I need is coffee."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "___ she did was call the police.",
+     "options": [
+      "Which",
+      "That",
+      "It",
+      "What"
+     ],
+     "correctAnswer": "What"
+    },
+    {
+     "type": "gapFill",
+     "template": "It was my sister _____ told me the news.",
+     "correctAnswers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "It was Rosalind Franklin's X-ray photo ___ revealed DNA's double helix.",
+     "options": [
+      "who",
+      "that",
+      "what",
+      "where"
+     ],
+     "correctAnswer": "that"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Do you want to go out? B: Honestly, what I want ___ to sleep.",
+     "options": [
+      "are",
+      "was it",
+      "is",
+      "it's"
+     ],
+     "correctAnswer": "is"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "It was Tom who...",
+       "right": "spotlight on the person"
+      },
+      {
+       "left": "It was the vase that...",
+       "right": "spotlight on the thing"
+      },
+      {
+       "left": "What I need is...",
+       "right": "the key part comes last"
+      },
+      {
+       "left": "All I did was...",
+       "right": "makes it sound small"
+      }
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "All",
+      "I",
+      "did",
+      "was",
+      "ask."
+     ],
+     "correctOrder": [
+      "All",
+      "I",
+      "did",
+      "was",
+      "ask."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fronting and negative inversion",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Fronting and negative inversion",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Never have I ever. (party game)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Moving an object or adverb to the front gives it weight; it's rare in conversation and common in stories, speeches and headlines. After a negative or limiting word at the start of a sentence, English uses question order: the operator comes before the subject, and do steps in when there's no auxiliary.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that jumped ahead of the subject.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Never",
+       "feedback": "The negative word that triggers it.",
+       "correct": false
+      },
+      {
+       "text": "have",
+       "feedback": "The operator jumps in front of I: question order.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "seen",
+       "feedback": "The V3.",
+       "correct": false
+      },
+      {
+       "text": "such",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "mess.",
+       "feedback": "The reason for the drama.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "have"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Normal",
+      "Emphatic",
+      "Where you'd find it"
+     ],
+     "rows": [
+      {
+       "header": "I have never seen this.",
+       "blanks": [
+        "Never have I seen this.",
+        "a speech or a story"
+       ]
+      },
+      {
+       "header": "It rarely snows here.",
+       "blanks": [
+        "Rarely does it snow here.",
+        "formal writing"
+       ]
+      },
+      {
+       "header": "You shouldn't open it under any circumstances.",
+       "blanks": [
+        "Under no circumstances should you open it.",
+        "a warning sign"
+       ]
+      },
+      {
+       "header": "The rain came down.",
+       "blanks": [
+        "Down came the rain.",
+        "a story"
+       ]
+      }
+     ],
+     "tokens": [
+      "Rarely does it snow here.",
+      "a speech or a story",
+      "Under no circumstances should you open it.",
+      "Down came the rain.",
+      "a story",
+      "a warning sign",
+      "Never have I seen this.",
+      "formal writing"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Rarely ___ such talent.",
+     "options": [
+      "have I seen",
+      "I have seen",
+      "I seen",
+      "saw I"
+     ],
+     "correctAnswer": "have I seen"
+    },
+    {
+     "type": "gapFill",
+     "template": "Never _____ I been so embarrassed.",
+     "correctAnswers": [
+      "have"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Never before 1969 ___ a human walked on the Moon.",
+     "options": [
+      "was",
+      "has",
+      "did",
+      "had"
+     ],
+     "correctAnswer": "had"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one would you hear in everyday conversation?",
+     "options": [
+      "Never have I seen anything like it.",
+      "I've never seen anything like it.",
+      "Never I have seen anything like it.",
+      "Seen never have I anything like it."
+     ],
+     "correctAnswer": "I've never seen anything like it."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "Never have I...",
+       "right": "negative inversion"
+      },
+      {
+       "left": "This I can't accept.",
+       "right": "fronting an object"
+      },
+      {
+       "left": "Down came the rain.",
+       "right": "fronting a direction"
+      },
+      {
+       "left": "Under no circumstances should you...",
+       "right": "a formal warning"
+      }
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "does",
+      "Rarely",
+      "it",
+      "here.",
+      "snow"
+     ],
+     "correctOrder": [
+      "Rarely",
+      "does",
+      "it",
+      "snow",
+      "here."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Not only, hardly, no sooner, only then",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Not only, hardly, no sooner, only then",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Not only is the universe stranger than we think, it is stranger than we can think. (attributed to Werner Heisenberg)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When not only opens the sentence, the first clause inverts; in the middle of a sentence, it doesn't. Inversion also follows only + a time phrase and the hardly / no sooner pair. Watch the partner words: hardly... when, no sooner... than.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the operator that jumped in front.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "Not",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "only",
+       "feedback": "Part of the opener.",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "feedback": "Not only at the start: question order, is it.",
+       "correct": true
+      },
+      {
+       "text": "it",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "cheap,",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "it's",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      },
+      {
+       "text": "also",
+       "feedback": "The partner word.",
+       "correct": false
+      },
+      {
+       "text": "fast.",
+       "feedback": "Not the jumping operator.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "is"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Opener",
+      "Partner",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "Not only",
+       "blanks": [
+        "but also",
+        "Not only is it cheap, but it's also fast."
+       ]
+      },
+      {
+       "header": "Hardly",
+       "blanks": [
+        "when",
+        "Hardly had I sat down when the phone rang."
+       ]
+      },
+      {
+       "header": "No sooner",
+       "blanks": [
+        "than",
+        "No sooner had we left than it rained."
+       ]
+      },
+      {
+       "header": "Only then",
+       "blanks": [
+        "none",
+        "Only then did I understand."
+       ]
+      }
+     ],
+     "tokens": [
+      "Hardly had I sat down when the phone rang.",
+      "No sooner had we left than it rained.",
+      "but also",
+      "none",
+      "Not only is it cheap, but it's also fast.",
+      "Only then did I understand.",
+      "when",
+      "than"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "No sooner had we left ___ it started to rain.",
+     "options": [
+      "when",
+      "that",
+      "than",
+      "then"
+     ],
+     "correctAnswer": "than"
+    },
+    {
+     "type": "gapFill",
+     "template": "Hardly had I sat down _____ the phone rang.",
+     "correctAnswers": [
+      "when"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Only then ___ the truth.",
+     "options": [
+      "did I understand",
+      "understood I",
+      "I understood",
+      "I did understand"
+     ],
+     "correctAnswer": "did I understand"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Not only ___ light travel fast, but it also bends around massive objects.",
+     "options": [
+      "do",
+      "is",
+      "has",
+      "does"
+     ],
+     "correctAnswer": "does"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which sentence is more natural in conversation?",
+     "options": [
+      "No sooner had we left than it started raining.",
+      "As soon as we left, it started raining.",
+      "Sooner no had we left.",
+      "No sooner we left than it rained."
+     ],
+     "correctAnswer": "As soon as we left, it started raining."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "not only",
+       "right": "but also"
+      },
+      {
+       "left": "hardly",
+       "right": "when"
+      },
+      {
+       "left": "no sooner",
+       "right": "than"
+      },
+      {
+       "left": "only then",
+       "right": "inversion, no partner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Intensifiers: so, such, at all, ever",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intensifiers: so, such, at all, ever",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I'm so hungry I could eat a horse. (English idiom)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "So goes before an adjective or adverb; such goes before a noun phrase. At all strengthens negatives and questions. Ever adds surprise to question words.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that goes before a noun phrase.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "It",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "such",
+       "feedback": "such + a cold day: a noun phrase.",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "cold",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "day,",
+       "feedback": "The noun.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "I",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      },
+      {
+       "text": "so",
+       "feedback": "so + tired: an adjective.",
+       "correct": false
+      },
+      {
+       "text": "tired.",
+       "feedback": "Not the noun-phrase intensifier.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "such"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "so or such?",
+      "Next comes"
+     ],
+     "rows": [
+      {
+       "header": "It was ___ cold.",
+       "blanks": [
+        "so",
+        "an adjective"
+       ]
+      },
+      {
+       "header": "It was ___ a cold day.",
+       "blanks": [
+        "such",
+        "a noun phrase"
+       ]
+      },
+      {
+       "header": "She speaks ___ quickly.",
+       "blanks": [
+        "so",
+        "an adverb"
+       ]
+      },
+      {
+       "header": "They're ___ nice people.",
+       "blanks": [
+        "such",
+        "a noun phrase"
+       ]
+      },
+      {
+       "header": "I was ___ hungry I could eat a horse.",
+       "blanks": [
+        "so",
+        "an adjective"
+       ]
+      }
+     ],
+     "tokens": [
+      "so",
+      "an adjective",
+      "such",
+      "a noun phrase",
+      "so",
+      "an adverb",
+      "so",
+      "an adjective",
+      "such",
+      "a noun phrase"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "I don't like it ___ all.",
+     "options": [
+      "in",
+      "for",
+      "at",
+      "by"
+     ],
+     "correctAnswer": "at"
+    },
+    {
+     "type": "gapFill",
+     "template": "It was _____ a good movie that I watched it twice.",
+     "correctAnswers": [
+      "such"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: How was the party? B: It was ___ fun!",
+     "options": [
+      "so",
+      "such a",
+      "so a",
+      "such"
+     ],
+     "correctAnswer": "so"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Juliet's line \"Wherefore art thou Romeo?\" means...",
+     "options": [
+      "Who are you, Romeo?",
+      "Where are you, Romeo?",
+      "When are you coming, Romeo?",
+      "Why are you Romeo?"
+     ],
+     "correctAnswer": "Why are you Romeo?"
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "so",
+       "right": "+ adjective or adverb"
+      },
+      {
+       "left": "such",
+       "right": "+ noun phrase"
+      },
+      {
+       "left": "at all",
+       "right": "strengthens a negative"
+      },
+      {
+       "left": "ever, in why ever",
+       "right": "adds surprise"
+      }
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "such",
+      "It",
+      "was",
+      "a",
+      "view!",
+      "beautiful"
+     ],
+     "correctOrder": [
+      "It",
+      "was",
+      "such",
+      "a",
+      "beautiful",
+      "view!"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: end focus",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: end focus",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The medium is the message. (Marshall McLuhan, 1964)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "English puts known information first and new information last: that's end focus. Every structure in this topic moves something so the stress, or the surprise, lands where the speaker wants it. Clefts push the key part into the stressed position; fronting and inversion break the normal order so the listener notices. Emphasis in English is mostly a matter of position.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the new information.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "The meeting",
+       "feedback": "Known: we all know about it.",
+       "correct": false
+      },
+      {
+       "text": "has been moved",
+       "feedback": "The passive, keeping the meeting first.",
+       "correct": false
+      },
+      {
+       "text": "to Friday.",
+       "feedback": "The news: it lands at the end.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "to Friday."
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Structure",
+      "What it moves",
+      "Effect"
+     ],
+     "rows": [
+      {
+       "header": "It-cleft",
+       "blanks": [
+        "one part into the spotlight",
+        "contrast"
+       ]
+      },
+      {
+       "header": "What-cleft",
+       "blanks": [
+        "the key part to the end",
+        "suspense"
+       ]
+      },
+      {
+       "header": "Fronting",
+       "blanks": [
+        "an object or adverb to the front",
+        "weight"
+       ]
+      },
+      {
+       "header": "Negative inversion",
+       "blanks": [
+        "the operator before the subject",
+        "drama"
+       ]
+      },
+      {
+       "header": "Stress",
+       "blanks": [
+        "the focus, in speech",
+        "contrast"
+       ]
+      }
+     ],
+     "tokens": [
+      "contrast",
+      "the focus, in speech",
+      "an object or adverb to the front",
+      "suspense",
+      "one part into the spotlight",
+      "the key part to the end",
+      "contrast",
+      "the operator before the subject",
+      "drama",
+      "weight"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "End focus means...",
+     "options": [
+      "the verb comes last",
+      "new information comes last",
+      "the subject is stressed",
+      "sentences end with a preposition"
+     ],
+     "correctAnswer": "new information comes last"
+    },
+    {
+     "type": "gapFill",
+     "template": "Known information usually comes _____, new information last.",
+     "correctAnswers": [
+      "first"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Who ate my cake? B: ___",
+     "options": [
+      "Was it the dog that!",
+      "The dog it was!",
+      "It was the dog!",
+      "It was the dog who ate!"
+     ],
+     "correctAnswer": "It was the dog!"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is a what-cleft?",
+     "options": [
+      "What we need is more time.",
+      "More time, we need.",
+      "We need more time.",
+      "Never do we need time."
+     ],
+     "correctAnswer": "What we need is more time."
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "It was Tom who broke it.",
+       "right": "it-cleft"
+      },
+      {
+       "left": "What I need is sleep.",
+       "right": "what-cleft"
+      },
+      {
+       "left": "Never have I...",
+       "right": "negative inversion"
+      },
+      {
+       "left": "This I can't accept.",
+       "right": "fronting"
+      }
+     ]
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "need",
+      "What",
+      "is",
+      "I",
+      "coffee."
+     ],
+     "correctOrder": [
+      "What",
+      "I",
+      "need",
+      "is",
+      "coffee."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1554 @@
+{
+ "id": "en-grammar-g4-reported-speech",
+ "title": "Reported speech",
+ "topic": "Reported speech",
+ "pages": [
+  {
+   "title": "Intro",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Intro",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I said what I said. (internet meme)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "When you report what someone said, you can quote them, or you can report it in your own sentence. That second way is reported speech. The words move into your time and your point of view, so the verbs, pronouns and time words shift with them.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that moved into the past.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "said",
+       "feedback": "The reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "\"I'm tired\" became she was tired: backshift.",
+       "correct": true
+      },
+      {
+       "text": "tired,",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "she's",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "dancing",
+       "feedback": "Now, in the present. Suspicious.",
+       "correct": false
+      },
+      {
+       "text": "now.",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "was"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Direct speech",
+      "Reported speech",
+      "What changed"
+     ],
+     "rows": [
+      {
+       "header": "\"I'm tired.\"",
+       "blanks": [
+        "She said she was tired.",
+        "the tense"
+       ]
+      },
+      {
+       "header": "\"I like it here.\"",
+       "blanks": [
+        "He said he liked it there.",
+        "the tense and the place"
+       ]
+      },
+      {
+       "header": "\"We'll call you.\"",
+       "blanks": [
+        "They said they'd call me.",
+        "will to would"
+       ]
+      },
+      {
+       "header": "\"I can swim.\"",
+       "blanks": [
+        "She said she could swim.",
+        "can to could"
+       ]
+      },
+      {
+       "header": "\"I'm leaving tomorrow.\"",
+       "blanks": [
+        "He said he was leaving the next day.",
+        "the time word"
+       ]
+      }
+     ],
+     "tokens": [
+      "They said they'd call me.",
+      "the tense and the place",
+      "can to could",
+      "She said she could swim.",
+      "the time word",
+      "the tense",
+      "He said he liked it there.",
+      "She said she was tired.",
+      "He said he was leaving the next day.",
+      "will to would"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"I'm hungry,\" she said. > She said she ___ hungry.",
+     "options": [
+      "is",
+      "has been",
+      "was",
+      "were"
+     ],
+     "correctAnswer": "was"
+    },
+    {
+     "type": "gapFill",
+     "template": "He said _____ he'd be late.",
+     "correctAnswers": [
+      "that"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "am",
+       "right": "was"
+      },
+      {
+       "left": "will",
+       "right": "would"
+      },
+      {
+       "left": "can",
+       "right": "could"
+      },
+      {
+       "left": "have done",
+       "right": "had done"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "On the Moon in 1969, Neil Armstrong said that it ___ one small step for man.",
+     "options": [
+      "was",
+      "is",
+      "has been",
+      "will be"
+     ],
+     "correctAnswer": "was"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Is Tom hungry? B: No, he said he ___ already eaten.",
+     "options": [
+      "has",
+      "did",
+      "was",
+      "had"
+     ],
+     "correctAnswer": "had"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "said",
+      "She",
+      "she",
+      "was",
+      "tired."
+     ],
+     "correctOrder": [
+      "She",
+      "said",
+      "she",
+      "was",
+      "tired."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Backshift",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Backshift",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "The reports of my death are greatly exaggerated. (Mark Twain, popular version)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "To report, move each verb one step back: present becomes past, past becomes past perfect, will becomes would, can becomes could. The past perfect has nowhere further to go, so it stays.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that stepped back.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "He",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "told",
+       "feedback": "The reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "he'd",
+       "feedback": "he had finished: \"I've finished\" stepped back.",
+       "correct": true
+      },
+      {
+       "text": "finished",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "the",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "report,",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "he",
+       "feedback": "Not the backshifted verb.",
+       "correct": false
+      },
+      {
+       "text": "hadn't.",
+       "feedback": "The truth, in the past perfect too.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "he'd"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Direct",
+      "Reported",
+      "Step"
+     ],
+     "rows": [
+      {
+       "header": "present simple",
+       "blanks": [
+        "past simple",
+        "one step back"
+       ]
+      },
+      {
+       "header": "present continuous",
+       "blanks": [
+        "past continuous",
+        "one step back"
+       ]
+      },
+      {
+       "header": "past simple",
+       "blanks": [
+        "past perfect",
+        "one step back"
+       ]
+      },
+      {
+       "header": "present perfect",
+       "blanks": [
+        "past perfect",
+        "one step back"
+       ]
+      },
+      {
+       "header": "will",
+       "blanks": [
+        "would",
+        "one step back"
+       ]
+      },
+      {
+       "header": "past perfect",
+       "blanks": [
+        "past perfect",
+        "no change"
+       ]
+      }
+     ],
+     "tokens": [
+      "one step back",
+      "past perfect",
+      "past perfect",
+      "one step back",
+      "past continuous",
+      "past perfect",
+      "one step back",
+      "one step back",
+      "no change",
+      "one step back",
+      "would",
+      "past simple"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"I've lost my keys.\" > She said she ___ her keys.",
+     "options": [
+      "has lost",
+      "had lost",
+      "is losing",
+      "have lost"
+     ],
+     "correctAnswer": "had lost"
+    },
+    {
+     "type": "gapFill",
+     "template": "\"I can't come.\" > He said he _____ come.",
+     "correctAnswers": [
+      "couldn't",
+      "could not",
+      "wasn't able to"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "is going to",
+       "right": "was going to"
+      },
+      {
+       "left": "must",
+       "right": "had to"
+      },
+      {
+       "left": "may",
+       "right": "might"
+      },
+      {
+       "left": "are doing",
+       "right": "were doing"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"I'll be back,\" said the Terminator. > The Terminator said he ___ back.",
+     "options": [
+      "be",
+      "will be",
+      "would be",
+      "would"
+     ],
+     "correctAnswer": "would be"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "She said she had seen it before.",
+      "She said she had saw it before.",
+      "She said she has seen it before yesterday.",
+      "She said she seen it before."
+     ],
+     "correctAnswer": "She said she had seen it before."
+    },
+    {
+     "type": "gapFill",
+     "template": "\"We're moving to Spain.\" > They said they _____ moving to Spain.",
+     "correctAnswers": [
+      "were"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "say vs tell",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "say vs tell",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Tell me what you eat, and I will tell you what you are. (Jean Anthelme Brillat-Savarin, 1826)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Say takes no person; tell needs one. Say to + person works, but sounds formal. Tell also reports instructions.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that needs a person after it.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "said",
+       "feedback": "say: no person needed.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "busy",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "told",
+       "feedback": "tell + a person: told me.",
+       "correct": true
+      },
+      {
+       "text": "me",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the verb that needs a person.",
+       "correct": false
+      },
+      {
+       "text": "wait.",
+       "feedback": "The instruction.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "told"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "say or tell?",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "She ___ me she was hungry.",
+       "blanks": [
+        "told",
+        "a person follows"
+       ]
+      },
+      {
+       "header": "She ___ she was hungry.",
+       "blanks": [
+        "said",
+        "no person"
+       ]
+      },
+      {
+       "header": "He ___ to me that it was late.",
+       "blanks": [
+        "said",
+        "formal, with to"
+       ]
+      },
+      {
+       "header": "They ___ us to wait.",
+       "blanks": [
+        "told",
+        "an instruction"
+       ]
+      },
+      {
+       "header": "___ me the truth!",
+       "blanks": [
+        "Tell",
+        "a person follows"
+       ]
+      },
+      {
+       "header": "She ___ goodbye.",
+       "blanks": [
+        "said",
+        "words, no person"
+       ]
+      }
+     ],
+     "tokens": [
+      "a person follows",
+      "told",
+      "said",
+      "formal, with to",
+      "an instruction",
+      "words, no person",
+      "told",
+      "said",
+      "a person follows",
+      "Tell",
+      "no person",
+      "said"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He ___ me he was sorry.",
+     "options": [
+      "said",
+      "said me",
+      "told to me",
+      "told"
+     ],
+     "correctAnswer": "told"
+    },
+    {
+     "type": "gapFill",
+     "template": "Can you _____ me the time?",
+     "correctAnswers": [
+      "tell"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "say",
+       "right": "said"
+      },
+      {
+       "left": "tell",
+       "right": "told"
+      },
+      {
+       "left": "speak",
+       "right": "spoken"
+      },
+      {
+       "left": "understand",
+       "right": "understood"
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In the Grimm fairy tale, the wolf ___ Little Red Riding Hood to look at the flowers.",
+     "options": [
+      "said",
+      "told",
+      "said to",
+      "told to"
+     ],
+     "correctAnswer": "told"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She said me to wait.",
+      "She told to me wait.",
+      "She told me to wait.",
+      "She said to wait me."
+     ],
+     "correctAnswer": "She told me to wait."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: What did your boss say? B: He ___ I could leave early!",
+     "options": [
+      "said",
+      "told",
+      "said me",
+      "told that"
+     ],
+     "correctAnswer": "said"
+    }
+   ]
+  },
+  {
+   "title": "Reporting questions",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Reporting questions",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Ask me no questions, and I'll tell you no lies. (Oliver Goldsmith, She Stoops to Conquer, 1773)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Reported questions lose their question order: no do, and no question mark. Yes/no questions use if or whether.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the word that replaced the question.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not the question word.",
+       "correct": false
+      },
+      {
+       "text": "asked",
+       "feedback": "The reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not the question word.",
+       "correct": false
+      },
+      {
+       "text": "if",
+       "feedback": "A yes/no question turns into if.",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "feedback": "Not the question word.",
+       "correct": false
+      },
+      {
+       "text": "was",
+       "feedback": "Statement order: I was, not was I.",
+       "correct": false
+      },
+      {
+       "text": "ready.",
+       "feedback": "Not the question word.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "if"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Question",
+      "Reported",
+      "Pattern"
+     ],
+     "rows": [
+      {
+       "header": "\"Where do you live?\"",
+       "blanks": [
+        "He asked where I lived.",
+        "question word, no do"
+       ]
+      },
+      {
+       "header": "\"Are you ready?\"",
+       "blanks": [
+        "She asked if I was ready.",
+        "if"
+       ]
+      },
+      {
+       "header": "\"Do you like jazz?\"",
+       "blanks": [
+        "He asked whether I liked jazz.",
+        "whether"
+       ]
+      },
+      {
+       "header": "\"What time is it?\"",
+       "blanks": [
+        "She asked what time it was.",
+        "statement order"
+       ]
+      },
+      {
+       "header": "\"Can you help?\"",
+       "blanks": [
+        "They asked if I could help.",
+        "if + could"
+       ]
+      }
+     ],
+     "tokens": [
+      "He asked whether I liked jazz.",
+      "if",
+      "whether",
+      "statement order",
+      "She asked what time it was.",
+      "He asked where I lived.",
+      "She asked if I was ready.",
+      "question word, no do",
+      "They asked if I could help.",
+      "if + could"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "He asked me where I ___.",
+     "options": [
+      "did live",
+      "do live",
+      "did I live",
+      "lived"
+     ],
+     "correctAnswer": "lived"
+    },
+    {
+     "type": "gapFill",
+     "template": "She asked _____ I had a car.",
+     "correctAnswers": [
+      "if",
+      "whether"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "\"Is it far?\"",
+       "right": "She asked if it was far."
+      },
+      {
+       "left": "\"Where is it?\"",
+       "right": "She asked where it was."
+      },
+      {
+       "left": "\"Why are you late?\"",
+       "right": "She asked why I was late."
+      },
+      {
+       "left": "\"Who called?\"",
+       "right": "She asked who had called."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "The Sphinx asked travelers ___ walks on four legs in the morning, two at noon and three in the evening.",
+     "options": [
+      "if",
+      "what",
+      "whether",
+      "that"
+     ],
+     "correctAnswer": "what"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "She asked me what is my name.",
+      "She asked me what was my name?",
+      "She asked me what my name was.",
+      "She asked me my name was what."
+     ],
+     "correctAnswer": "She asked me what my name was."
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "asked",
+      "He",
+      "was.",
+      "me",
+      "what",
+      "time",
+      "it"
+     ],
+     "correctOrder": [
+      "He",
+      "asked",
+      "me",
+      "what",
+      "time",
+      "it",
+      "was."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reporting verbs",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Reporting verbs",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "I'm gonna make him an offer he can't refuse. (The Godfather, 1972)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Verbs like advise, warn, promise, refuse, offer and suggest report the intention, not the words. Each verb has its own pattern, so learn the verb with what follows it.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verb that reports a refusal.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "He",
+       "feedback": "Not the refusal.",
+       "correct": false
+      },
+      {
+       "text": "refused",
+       "feedback": "refuse + to: \"I won't help.\"",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "feedback": "Not the refusal.",
+       "correct": false
+      },
+      {
+       "text": "help,",
+       "feedback": "The root after to.",
+       "correct": false
+      },
+      {
+       "text": "but",
+       "feedback": "Not the refusal.",
+       "correct": false
+      },
+      {
+       "text": "promised",
+       "feedback": "promise + to: \"I'll call.\"",
+       "correct": false
+      },
+      {
+       "text": "to",
+       "feedback": "Not the refusal.",
+       "correct": false
+      },
+      {
+       "text": "call",
+       "feedback": "Not the refusal.",
+       "correct": false
+      },
+      {
+       "text": "later.",
+       "feedback": "Not the refusal.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "refused"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Verb",
+      "Pattern",
+      "Example"
+     ],
+     "rows": [
+      {
+       "header": "advise",
+       "blanks": [
+        "someone + to",
+        "She advised me to rest."
+       ]
+      },
+      {
+       "header": "promise",
+       "blanks": [
+        "to + root",
+        "He promised to call."
+       ]
+      },
+      {
+       "header": "suggest",
+       "blanks": [
+        "-ing",
+        "She suggested going out."
+       ]
+      },
+      {
+       "header": "refuse",
+       "blanks": [
+        "to + root",
+        "He refused to pay."
+       ]
+      },
+      {
+       "header": "warn",
+       "blanks": [
+        "someone + not to",
+        "They warned us not to swim."
+       ]
+      },
+      {
+       "header": "offer",
+       "blanks": [
+        "to + root",
+        "She offered to drive."
+       ]
+      }
+     ],
+     "tokens": [
+      "someone + not to",
+      "He refused to pay.",
+      "to + root",
+      "He promised to call.",
+      "She offered to drive.",
+      "someone + to",
+      "to + root",
+      "She suggested going out.",
+      "to + root",
+      "-ing",
+      "They warned us not to swim.",
+      "She advised me to rest."
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "\"You should rest.\" > The doctor ___ me to rest.",
+     "options": [
+      "advised",
+      "said",
+      "told that",
+      "suggested"
+     ],
+     "correctAnswer": "advised"
+    },
+    {
+     "type": "gapFill",
+     "template": "She suggested _____ (go) for a walk.",
+     "correctAnswers": [
+      "going"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "\"I won't do it.\"",
+       "right": "He refused to do it."
+      },
+      {
+       "left": "\"I'll call you.\"",
+       "right": "He promised to call."
+      },
+      {
+       "left": "\"Shall I drive?\"",
+       "right": "She offered to drive."
+      },
+      {
+       "left": "\"Don't swim here.\"",
+       "right": "They warned us not to swim there."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "In The Godfather, Don Corleone makes an offer that can't be ___.",
+     "options": [
+      "refusing",
+      "to refuse",
+      "refuse",
+      "refused"
+     ],
+     "correctAnswer": "refused"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is grammatical?",
+     "options": [
+      "She suggested us to leave early.",
+      "She suggested that we leave early.",
+      "She suggested to leave us early.",
+      "She suggested leave early."
+     ],
+     "correctAnswer": "She suggested that we leave early."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Did he say sorry? B: Yeah, he ___ for being late.",
+     "options": [
+      "said sorry that",
+      "apologized to",
+      "apologized",
+      "promised"
+     ],
+     "correctAnswer": "apologized"
+    }
+   ]
+  },
+  {
+   "title": "Hard edge: optional backshift",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Hard edge: optional backshift",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "And yet it moves. (attributed to Galileo, 1633)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "If something is still true, natives often don't backshift. Backshifting it would suggest it's no longer true, or that you don't believe it. The same goes for general truths.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the verbs that stayed present because they're still true.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "told",
+       "feedback": "The reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "lives",
+       "feedback": "Still true: no backshift needed.",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "Paris",
+       "feedback": "Still there.",
+       "correct": false
+      },
+      {
+       "text": "and",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "works",
+       "feedback": "Still true.",
+       "correct": true
+      },
+      {
+       "text": "for",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      },
+      {
+       "text": "bank.",
+       "feedback": "Not a still-true verb.",
+       "correct": false
+      }
+     ],
+     "keyWords": [
+      "lives",
+      "works"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Sentence",
+      "Backshifted?",
+      "Why"
+     ],
+     "rows": [
+      {
+       "header": "She said she lives in Paris.",
+       "blanks": [
+        "no",
+        "still true"
+       ]
+      },
+      {
+       "header": "She said she lived in Paris.",
+       "blanks": [
+        "yes",
+        "maybe not anymore"
+       ]
+      },
+      {
+       "header": "The teacher said the Earth goes around the Sun.",
+       "blanks": [
+        "no",
+        "a general truth"
+       ]
+      },
+      {
+       "header": "He said the shop opens at nine.",
+       "blanks": [
+        "no",
+        "still true"
+       ]
+      },
+      {
+       "header": "He said he was tired.",
+       "blanks": [
+        "yes",
+        "a feeling back then"
+       ]
+      }
+     ],
+     "tokens": [
+      "a feeling back then",
+      "yes",
+      "no",
+      "maybe not anymore",
+      "no",
+      "yes",
+      "still true",
+      "no",
+      "still true",
+      "a general truth"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which version shows Galileo's point is still true today? Galileo insisted that the Earth ___ around the Sun.",
+     "options": [
+      "moves",
+      "moved",
+      "has moved",
+      "will move"
+     ],
+     "correctAnswer": "moves"
+    },
+    {
+     "type": "gapFill",
+     "template": "My teacher said that water _____ at 100 degrees Celsius.",
+     "correctAnswers": [
+      "boils"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "\"I live in Rome.\" (still true)",
+       "right": "She said she lives in Rome."
+      },
+      {
+       "left": "\"I'm tired.\" (yesterday)",
+       "right": "She said she was tired."
+      },
+      {
+       "left": "\"I'm 30.\" (last year)",
+       "right": "She said she was 30."
+      },
+      {
+       "left": "\"Paris is beautiful.\" (always)",
+       "right": "She said Paris is beautiful."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Newton showed that what goes up ___ come down.",
+     "options": [
+      "must to",
+      "musted",
+      "musts",
+      "must"
+     ],
+     "correctAnswer": "must"
+    },
+    {
+     "type": "multipleChoice",
+     "question": "A: Where does Ana work now? B: She told me she ___ at a hospital.",
+     "options": [
+      "work",
+      "works",
+      "working",
+      "is work"
+     ],
+     "correctAnswer": "works"
+    },
+    {
+     "type": "sentenceBuilder",
+     "tokens": [
+      "He",
+      "said",
+      "he",
+      "loves",
+      "sushi."
+     ],
+     "correctOrder": [
+      "He",
+      "said",
+      "he",
+      "loves",
+      "sushi."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Overview: words that shift with the speaker",
+   "questions": [
+    {
+     "type": "click",
+     "layout": "horizontal",
+     "instructions": [
+      {
+       "text": "Overview: words that shift with the speaker",
+       "textStyle": "bold",
+       "newParagraph": true
+      },
+      {
+       "text": "Here and now, boys. (Aldous Huxley, Island, 1962)",
+       "textStyle": "italic",
+       "newParagraph": true
+      },
+      {
+       "text": "Reported speech is a change of standpoint. Everything that points from the original speaker's place and time moves to yours: people, places, time words, and the tense steps back. The past form here is a distance in time, the same move English uses for distance from reality and from the listener.",
+       "textStyle": "text",
+       "newParagraph": true
+      },
+      {
+       "text": "Choose the words that moved to the reporter's place and time.",
+       "textStyle": "italic",
+       "newParagraph": true
+      }
+     ],
+     "words": [
+      {
+       "text": "She",
+       "feedback": "Not a place or time word.",
+       "correct": false
+      },
+      {
+       "text": "said",
+       "feedback": "The reporting verb.",
+       "correct": false
+      },
+      {
+       "text": "she",
+       "feedback": "Not a place or time word.",
+       "correct": false
+      },
+      {
+       "text": "would",
+       "feedback": "will stepped back.",
+       "correct": false
+      },
+      {
+       "text": "meet",
+       "feedback": "Not a place or time word.",
+       "correct": false
+      },
+      {
+       "text": "me",
+       "feedback": "Not a place or time word.",
+       "correct": false
+      },
+      {
+       "text": "there",
+       "feedback": "here > there.",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "feedback": "Not a place or time word.",
+       "correct": false
+      },
+      {
+       "text": "next",
+       "feedback": "tomorrow > the next day.",
+       "correct": true
+      },
+      {
+       "text": "day.",
+       "feedback": "tomorrow > the next day.",
+       "correct": true
+      }
+     ],
+     "keyWords": [
+      "day.",
+      "next",
+      "there"
+     ]
+    },
+    {
+     "type": "popBox",
+     "columns": [
+      "Speaker's word",
+      "Reporter's word",
+      "Type"
+     ],
+     "rows": [
+      {
+       "header": "I",
+       "blanks": [
+        "she",
+        "person"
+       ]
+      },
+      {
+       "header": "now",
+       "blanks": [
+        "then",
+        "time"
+       ]
+      },
+      {
+       "header": "here",
+       "blanks": [
+        "there",
+        "place"
+       ]
+      },
+      {
+       "header": "tomorrow",
+       "blanks": [
+        "the next day",
+        "time"
+       ]
+      },
+      {
+       "header": "yesterday",
+       "blanks": [
+        "the day before",
+        "time"
+       ]
+      },
+      {
+       "header": "this",
+       "blanks": [
+        "that",
+        "pointing"
+       ]
+      }
+     ],
+     "tokens": [
+      "she",
+      "the day before",
+      "pointing",
+      "there",
+      "time",
+      "place",
+      "time",
+      "the next day",
+      "that",
+      "then",
+      "time",
+      "person"
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Last week he said, \"I'll see you tomorrow.\" > Last week he said he'd see me ___.",
+     "options": [
+      "tomorrow",
+      "yesterday",
+      "the next day",
+      "the day before"
+     ],
+     "correctAnswer": "the next day"
+    },
+    {
+     "type": "gapFill",
+     "template": "\"I'm here.\" > She said she was _____.",
+     "correctAnswers": [
+      "there"
+     ]
+    },
+    {
+     "type": "matchingPairs",
+     "pairs": [
+      {
+       "left": "distance in time",
+       "right": "She said she was tired."
+      },
+      {
+       "left": "distance from reality",
+       "right": "If I were rich..."
+      },
+      {
+       "left": "distance from the listener",
+       "right": "I was wondering if..."
+      },
+      {
+       "left": "distance in a wish",
+       "right": "I wish I knew."
+      }
+     ]
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is correct?",
+     "options": [
+      "She said she would call the next day.",
+      "She said she would calls the next day.",
+      "She said she will call the next day before.",
+      "She said she would to call tomorrow."
+     ],
+     "correctAnswer": "She said she would call the next day."
+    },
+    {
+     "type": "multipleChoice",
+     "question": "Which one is the most polite?",
+     "options": [
+      "Can you help me?",
+      "Help me.",
+      "You help me now.",
+      "I was wondering if you could help me."
+     ],
+     "correctAnswer": "I was wondering if you could help me."
+    },
+    {
+     "type": "gapFill",
+     "template": "I was wondering _____ you had a minute.",
+     "correctAnswers": [
+      "if",
+      "whether"
+     ]
+    }
+   ]
+  }
+ ]
+}
