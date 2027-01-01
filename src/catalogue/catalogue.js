@@ -10,10 +10,10 @@
 // matches. They will be replaced when progress moves to Firestore.
 
 export const LEVELS = [
-  { id: 'G1', label: 'Group 1 - Nouns to Adjectives' },
-  { id: 'G2', label: 'Group 2 - Auxiliaries to Adverbs' },
-  { id: 'G3', label: 'Group 3 - Future to the Perfect Aspect' },
-  { id: 'G4', label: 'Group 4 - Participles to Conditionals' },
+  { id: 'G1', label: 'Group 1 - Nouns to Agreement' },
+  { id: 'G2', label: 'Group 2 - Auxiliaries to Comparatives' },
+  { id: 'G3', label: 'Group 3 - Future to Relative clauses' },
+  { id: 'G4', label: 'Group 4 - Participles to Emphasis' },
   { id: 'A1', label: 'A1 - Beginner' },
   { id: 'A2', label: 'A2 - Elementary' },
   { id: 'B1', label: 'B1 - Pre-Intermediate' },

@@ -1,0 +1,606 @@
+{
+ "version": 1,
+ "perGroup": 10,
+ "questions": [
+  {
+   "group": "G1",
+   "topic": "nouns",
+   "topicTitle": "Nouns & Pronouns",
+   "page": 14,
+   "question": "Help ___ to some cake, everyone!",
+   "options": [
+    "yourselves",
+    "yourself",
+    "themselves",
+    "you"
+   ],
+   "correctAnswer": "yourselves",
+   "id": "G1-01"
+  },
+  {
+   "group": "G1",
+   "topic": "determiners",
+   "topicTitle": "Determiners",
+   "page": 10,
+   "question": "Is there ___ in your car for my suitcase?",
+   "options": [
+    "a room",
+    "rooms",
+    "room",
+    "the room"
+   ],
+   "correctAnswer": "room",
+   "id": "G1-02"
+  },
+  {
+   "group": "G1",
+   "topic": "possessives",
+   "topicTitle": "Possessives",
+   "page": 6,
+   "question": "Tom and Anna share a flat. It's ___ flat.",
+   "options": [
+    "Tom's and Anna's",
+    "Tom and Anna's",
+    "Tom's and Anna",
+    "Tom and Annas'"
+   ],
+   "correctAnswer": "Tom and Anna's",
+   "id": "G1-03"
+  },
+  {
+   "group": "G1",
+   "topic": "adjectives",
+   "topicTitle": "Adjectives",
+   "page": 6,
+   "question": "After the marathon, I was absolutely ___.",
+   "options": [
+    "exhausted",
+    "tired",
+    "sleepy",
+    "very tired"
+   ],
+   "correctAnswer": "exhausted",
+   "id": "G1-04"
+  },
+  {
+   "group": "G1",
+   "topic": "here-there",
+   "topicTitle": "Here, There & Anywhere",
+   "page": 5,
+   "question": "There's ___ cat in the garden.",
+   "options": [
+    "a",
+    "an",
+    "some",
+    "many"
+   ],
+   "correctAnswer": "a",
+   "id": "G1-05"
+  },
+  {
+   "group": "G1",
+   "topic": "verbs",
+   "topicTitle": "Verbs",
+   "page": 9,
+   "question": "Did you ___ the movie?",
+   "options": [
+    "saw",
+    "seen",
+    "seeing",
+    "see"
+   ],
+   "correctAnswer": "see",
+   "id": "G1-06"
+  },
+  {
+   "group": "G1",
+   "topic": "agreement",
+   "topicTitle": "Agreement",
+   "page": 9,
+   "question": "A lot of my friends ___ vegan.",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "correctAnswer": "are",
+   "id": "G1-07"
+  },
+  {
+   "group": "G1",
+   "topic": "nouns",
+   "topicTitle": "Nouns & Pronouns",
+   "page": 9,
+   "question": "Photographers used to develop their film in a ___.",
+   "options": [
+    "darkroom",
+    "dark room",
+    "room of dark",
+    "darkened room"
+   ],
+   "correctAnswer": "darkroom",
+   "id": "G1-08"
+  },
+  {
+   "group": "G1",
+   "topic": "determiners",
+   "topicTitle": "Determiners",
+   "page": 6,
+   "question": "Sorry, I don't have ___ cash on me. Can I pay by card?",
+   "options": [
+    "some",
+    "no",
+    "any",
+    "a few"
+   ],
+   "correctAnswer": "any",
+   "id": "G1-09"
+  },
+  {
+   "group": "G1",
+   "topic": "possessives",
+   "topicTitle": "Possessives",
+   "page": 4,
+   "question": "\"___ phone is ringing?\" \"I think it's ___.\"",
+   "options": [
+    "Who's / your",
+    "Whose / you're",
+    "Whose / yours",
+    "Who / you"
+   ],
+   "correctAnswer": "Whose / yours",
+   "id": "G1-10"
+  },
+  {
+   "group": "G2",
+   "topic": "auxiliaries",
+   "topicTitle": "Auxiliaries",
+   "page": 10,
+   "question": "A: You didn't call me! B: I ___ call you! Check your phone.",
+   "options": [
+    "do",
+    "called",
+    "did called",
+    "did"
+   ],
+   "correctAnswer": "did",
+   "id": "G2-01"
+  },
+  {
+   "group": "G2",
+   "topic": "continuous",
+   "topicTitle": "The Continuous Aspect",
+   "page": 13,
+   "question": "Please don't call at nine. I ___ a talk at the conference.",
+   "options": [
+    "will taking",
+    "will be giving",
+    "will be give",
+    "am will be giving"
+   ],
+   "correctAnswer": "will be giving",
+   "id": "G2-02"
+  },
+  {
+   "group": "G2",
+   "topic": "clauses",
+   "topicTitle": "Clauses",
+   "page": 5,
+   "question": "I'll call you when I ___ home tonight.",
+   "options": [
+    "will get",
+    "got",
+    "am getting",
+    "get"
+   ],
+   "correctAnswer": "get",
+   "id": "G2-03"
+  },
+  {
+   "group": "G2",
+   "topic": "adverbs",
+   "topicTitle": "Adverbs",
+   "page": 8,
+   "question": "Everyone danced at the wedding, ___ my grandad, and he's ninety!",
+   "options": [
+    "only",
+    "even",
+    "just",
+    "also"
+   ],
+   "correctAnswer": "even",
+   "id": "G2-04"
+  },
+  {
+   "group": "G2",
+   "topic": "linking",
+   "topicTitle": "Linking",
+   "page": 5,
+   "question": "I'm learning Spanish ___ I can talk to my in-laws.",
+   "options": [
+    "in order to",
+    "for",
+    "to",
+    "so that"
+   ],
+   "correctAnswer": "so that",
+   "id": "G2-05"
+  },
+  {
+   "group": "G2",
+   "topic": "prepositions",
+   "topicTitle": "Prepositions",
+   "page": 6,
+   "question": "Bees are responsible ___ pollinating about a third of our crops.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "on"
+   ],
+   "correctAnswer": "for",
+   "id": "G2-06"
+  },
+  {
+   "group": "G2",
+   "topic": "comparatives",
+   "topicTitle": "Comparatives & superlatives",
+   "page": 7,
+   "question": "A: You're a better cook than me! B: No way, you're better than ___! Which sounds most natural?",
+   "options": [
+    "me",
+    "I",
+    "my",
+    "mine"
+   ],
+   "correctAnswer": "me",
+   "id": "G2-07"
+  },
+  {
+   "group": "G2",
+   "topic": "auxiliaries",
+   "topicTitle": "Auxiliaries",
+   "page": 11,
+   "question": "A: Haven't you finished yet? B: ___ I need ten more minutes.",
+   "options": [
+    "Yes, I haven't.",
+    "Yes, I have.",
+    "No, I haven't.",
+    "No, I have."
+   ],
+   "correctAnswer": "No, I haven't.",
+   "id": "G2-08"
+  },
+  {
+   "group": "G2",
+   "topic": "continuous",
+   "topicTitle": "The Continuous Aspect",
+   "page": 12,
+   "question": "I was thinking we ___ go to the coast this weekend.",
+   "options": [
+    "could",
+    "can",
+    "will",
+    "are"
+   ],
+   "correctAnswer": "could",
+   "id": "G2-09"
+  },
+  {
+   "group": "G2",
+   "topic": "clauses",
+   "topicTitle": "Clauses",
+   "page": 8,
+   "question": "I don't know what ___.",
+   "options": [
+    "did she say",
+    "said she",
+    "does she say",
+    "she said"
+   ],
+   "correctAnswer": "she said",
+   "id": "G2-10"
+  },
+  {
+   "group": "G3",
+   "topic": "future",
+   "topicTitle": "Future",
+   "page": 10,
+   "question": "The flight ___ land at 6:40.",
+   "options": [
+    "is due",
+    "due to",
+    "is due to",
+    "is due landing"
+   ],
+   "correctAnswer": "is due to",
+   "id": "G3-01"
+  },
+  {
+   "group": "G3",
+   "topic": "modals",
+   "topicTitle": "Modal verbs",
+   "page": 10,
+   "question": "The door was jammed, but we ___ get out.",
+   "options": [
+    "could",
+    "can",
+    "might",
+    "were able to"
+   ],
+   "correctAnswer": "were able to",
+   "id": "G3-02"
+  },
+  {
+   "group": "G3",
+   "topic": "semi-modals",
+   "topicTitle": "Semi-modals",
+   "page": 11,
+   "question": "I'm used to ___ up early.",
+   "options": [
+    "get",
+    "got",
+    "getting",
+    "gets"
+   ],
+   "correctAnswer": "getting",
+   "id": "G3-03"
+  },
+  {
+   "group": "G3",
+   "topic": "perfect",
+   "topicTitle": "The Perfect Aspect",
+   "page": 17,
+   "question": "When I got to the party, everyone ___ home. I missed it all.",
+   "options": [
+    "went",
+    "goes",
+    "had gone",
+    "has gone"
+   ],
+   "correctAnswer": "had gone",
+   "id": "G3-04"
+  },
+  {
+   "group": "G3",
+   "topic": "passive",
+   "topicTitle": "Passive voice",
+   "page": 6,
+   "question": "A: Is the new cafe any good? B: ___ it's amazing.",
+   "options": [
+    "Apparently,",
+    "It is said that",
+    "Said,",
+    "They are said"
+   ],
+   "correctAnswer": "Apparently,",
+   "id": "G3-05"
+  },
+  {
+   "group": "G3",
+   "topic": "causatives",
+   "topicTitle": "Causatives",
+   "page": 6,
+   "question": "A: Why are you on foot? B: I had my bike ___ last night.",
+   "options": [
+    "steal",
+    "stolen",
+    "stole",
+    "stealing"
+   ],
+   "correctAnswer": "stolen",
+   "id": "G3-06"
+  },
+  {
+   "group": "G3",
+   "topic": "relative-clauses",
+   "topicTitle": "Relative clauses",
+   "page": 8,
+   "question": "A: What's that thing ___? B: A garlic press.",
+   "options": [
+    "you're holding",
+    "you're holding it",
+    "that holding",
+    "who you're holding"
+   ],
+   "correctAnswer": "you're holding",
+   "id": "G3-07"
+  },
+  {
+   "group": "G3",
+   "topic": "future",
+   "topicTitle": "Future",
+   "page": 11,
+   "question": "Call me when you ___ home.",
+   "options": [
+    "will get",
+    "get",
+    "got",
+    "getting"
+   ],
+   "correctAnswer": "get",
+   "id": "G3-08"
+  },
+  {
+   "group": "G3",
+   "topic": "modals",
+   "topicTitle": "Modal verbs",
+   "page": 10,
+   "question": "I hope I ___ come to your wedding.",
+   "options": [
+    "will can",
+    "'ll be able to",
+    "can will",
+    "'ll can"
+   ],
+   "correctAnswer": "'ll be able to",
+   "id": "G3-09"
+  },
+  {
+   "group": "G3",
+   "topic": "semi-modals",
+   "topicTitle": "Semi-modals",
+   "page": 12,
+   "question": "The new phone is ___ to sell out by Friday.",
+   "options": [
+    "bounded",
+    "bind",
+    "bounds",
+    "bound"
+   ],
+   "correctAnswer": "bound",
+   "id": "G3-10"
+  },
+  {
+   "group": "G4",
+   "topic": "participles",
+   "topicTitle": "Participles",
+   "page": 2,
+   "question": "The phone ___ in the taxi was never seen again.",
+   "options": [
+    "leaving",
+    "was left",
+    "that left",
+    "left"
+   ],
+   "correctAnswer": "left",
+   "id": "G4-01"
+  },
+  {
+   "group": "G4",
+   "topic": "gerunds-infinitives",
+   "topicTitle": "Gerunds & infinitives",
+   "page": 9,
+   "question": "He denied ___ the money.",
+   "options": [
+    "having taken",
+    "to have taken",
+    "to take",
+    "have taken"
+   ],
+   "correctAnswer": "having taken",
+   "id": "G4-02"
+  },
+  {
+   "group": "G4",
+   "topic": "phrasal-verbs",
+   "topicTitle": "Phrasal verbs",
+   "page": 18,
+   "question": "Check-___ closes 40 minutes before departure.",
+   "options": [
+    "in",
+    "up",
+    "on",
+    "over"
+   ],
+   "correctAnswer": "in",
+   "id": "G4-03"
+  },
+  {
+   "group": "G4",
+   "topic": "conditionals",
+   "topicTitle": "Conditionals",
+   "page": 20,
+   "question": "If it ___ tomorrow, we'll cancel.",
+   "options": [
+    "rained",
+    "had rained",
+    "would rain",
+    "rains"
+   ],
+   "correctAnswer": "rains",
+   "id": "G4-04"
+  },
+  {
+   "group": "G4",
+   "topic": "reported-speech",
+   "topicTitle": "Reported speech",
+   "page": 6,
+   "question": "A: Where does Ana work now? B: She told me she ___ at a hospital.",
+   "options": [
+    "work",
+    "works",
+    "working",
+    "is work"
+   ],
+   "correctAnswer": "works",
+   "id": "G4-05"
+  },
+  {
+   "group": "G4",
+   "topic": "emphasis",
+   "topicTitle": "Emphasis",
+   "page": 5,
+   "question": "A: How was the party? B: It was ___ fun!",
+   "options": [
+    "so",
+    "such a",
+    "so a",
+    "such"
+   ],
+   "correctAnswer": "so",
+   "id": "G4-06"
+  },
+  {
+   "group": "G4",
+   "topic": "gerunds-infinitives",
+   "topicTitle": "Gerunds & infinitives",
+   "page": 10,
+   "question": "I'm not used to ___ on the left side of the road.",
+   "options": [
+    "driving",
+    "drive",
+    "drove",
+    "be driving"
+   ],
+   "correctAnswer": "driving",
+   "id": "G4-07"
+  },
+  {
+   "group": "G4",
+   "topic": "phrasal-verbs",
+   "topicTitle": "Phrasal verbs",
+   "page": 20,
+   "question": "Drink ___, it's last call!",
+   "options": [
+    "in",
+    "off",
+    "over",
+    "up"
+   ],
+   "correctAnswer": "up",
+   "id": "G4-08"
+  },
+  {
+   "group": "G4",
+   "topic": "conditionals",
+   "topicTitle": "Conditionals",
+   "page": 18,
+   "question": "___ you have any questions, please contact us.",
+   "options": [
+    "Would",
+    "Will",
+    "Should",
+    "Had"
+   ],
+   "correctAnswer": "Should",
+   "id": "G4-09"
+  },
+  {
+   "group": "G4",
+   "topic": "reported-speech",
+   "topicTitle": "Reported speech",
+   "page": 7,
+   "question": "Last week he said, \"I'll see you tomorrow.\" > Last week he said he'd see me ___.",
+   "options": [
+    "tomorrow",
+    "yesterday",
+    "the next day",
+    "the day before"
+   ],
+   "correctAnswer": "the next day",
+   "id": "G4-10"
+  }
+ ]
+}

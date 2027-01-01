@@ -24,6 +24,7 @@ import ExamsHomePage from './views/ExamsHomePage';
 import ExamTypePage from './views/ExamTypePage';
 import SessionPage from './views/SessionPage';
 import InstallPage from './views/InstallPage';
+import LevelTestPage from './views/LevelTestPage';
 
 // First open of the installed app: go where /install?go=… said (e.g. the student's class session)
 function AfterInstallLanding() {
@@ -62,7 +63,8 @@ function App() {
             <Routes>
               <Route path="/login" element={<LoginPage />} />
               <Route path="/install" element={<InstallPage />} />
-              <Route path="/" element={<ProtectedRoute><HomePage /></ProtectedRoute>} />
+              <Route path="/" element={<ProtectedRoute><HomePage progressManager={progressManager} /></ProtectedRoute>} />
+              <Route path="/level-test" element={<ProtectedRoute><LevelTestPage /></ProtectedRoute>} />
 
               {/* Exams — static paths outrank the :level routes below */}
               <Route path="/exams" element={<ProtectedRoute><ExamsHomePage /></ProtectedRoute>} />

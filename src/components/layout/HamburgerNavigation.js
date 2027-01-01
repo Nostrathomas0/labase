@@ -90,6 +90,14 @@ useEffect(() => {
           </Link>
 
           <Link
+            to="/level-test"
+            className={`nav-item ${isActiveRoute('/level-test') ? 'active' : ''}`}
+            onClick={handleLinkClick}
+          >
+            🪜 Level test
+          </Link>
+
+          <Link
             to="/glossary"
             className={`nav-item ${isActiveRoute('/glossary') ? 'active' : ''}`}
             onClick={handleLinkClick}

@@ -1,0 +1,191 @@
+[
+ {
+  "group": "G1",
+  "slug": "nouns",
+  "title": "Nouns & Pronouns",
+  "pages": 14,
+  "progressTopic": "nouns"
+ },
+ {
+  "group": "G1",
+  "slug": "determiners",
+  "title": "Determiners",
+  "pages": 11,
+  "progressTopic": "determiners"
+ },
+ {
+  "group": "G1",
+  "slug": "possessives",
+  "title": "Possessives",
+  "pages": 7,
+  "progressTopic": "possessives"
+ },
+ {
+  "group": "G1",
+  "slug": "adjectives",
+  "title": "Adjectives",
+  "pages": 7,
+  "progressTopic": "adjectives"
+ },
+ {
+  "group": "G1",
+  "slug": "here-there",
+  "title": "Here, There & Anywhere",
+  "pages": 6,
+  "progressTopic": "here-there"
+ },
+ {
+  "group": "G1",
+  "slug": "verbs",
+  "title": "Verbs",
+  "pages": 11,
+  "progressTopic": "verbs"
+ },
+ {
+  "group": "G1",
+  "slug": "agreement",
+  "title": "Agreement",
+  "pages": 10,
+  "progressTopic": "agreement"
+ },
+ {
+  "group": "G2",
+  "slug": "auxiliaries",
+  "title": "Auxiliaries",
+  "pages": 13,
+  "progressTopic": "auxiliaries"
+ },
+ {
+  "group": "G2",
+  "slug": "continuous",
+  "title": "The Continuous Aspect",
+  "pages": 14,
+  "progressTopic": "continuous"
+ },
+ {
+  "group": "G2",
+  "slug": "clauses",
+  "title": "Clauses",
+  "pages": 10,
+  "progressTopic": "clauses"
+ },
+ {
+  "group": "G2",
+  "slug": "adverbs",
+  "title": "Adverbs",
+  "pages": 11,
+  "progressTopic": "adverbs"
+ },
+ {
+  "group": "G2",
+  "slug": "linking",
+  "title": "Linking",
+  "pages": 6,
+  "progressTopic": "linking"
+ },
+ {
+  "group": "G2",
+  "slug": "prepositions",
+  "title": "Prepositions",
+  "pages": 7,
+  "progressTopic": "prepositions"
+ },
+ {
+  "group": "G2",
+  "slug": "comparatives",
+  "title": "Comparatives & superlatives",
+  "pages": 8,
+  "progressTopic": "comparatives"
+ },
+ {
+  "group": "G3",
+  "slug": "future",
+  "title": "Future",
+  "pages": 12,
+  "progressTopic": "future"
+ },
+ {
+  "group": "G3",
+  "slug": "modals",
+  "title": "Modal verbs",
+  "pages": 12,
+  "progressTopic": "modals"
+ },
+ {
+  "group": "G3",
+  "slug": "semi-modals",
+  "title": "Semi-modals",
+  "pages": 14,
+  "progressTopic": "semi-modals"
+ },
+ {
+  "group": "G3",
+  "slug": "perfect",
+  "title": "The Perfect Aspect",
+  "pages": 20,
+  "progressTopic": "perfect"
+ },
+ {
+  "group": "G3",
+  "slug": "passive",
+  "title": "Passive voice",
+  "pages": 7,
+  "progressTopic": "passive"
+ },
+ {
+  "group": "G3",
+  "slug": "causatives",
+  "title": "Causatives",
+  "pages": 7,
+  "progressTopic": "causatives"
+ },
+ {
+  "group": "G3",
+  "slug": "relative-clauses",
+  "title": "Relative clauses",
+  "pages": 8,
+  "progressTopic": "relative-clauses"
+ },
+ {
+  "group": "G4",
+  "slug": "participles",
+  "title": "Participles",
+  "pages": 5,
+  "progressTopic": "participles"
+ },
+ {
+  "group": "G4",
+  "slug": "gerunds-infinitives",
+  "title": "Gerunds & infinitives",
+  "pages": 11,
+  "progressTopic": "gerunds-infinitives"
+ },
+ {
+  "group": "G4",
+  "slug": "phrasal-verbs",
+  "title": "Phrasal verbs",
+  "pages": 20,
+  "progressTopic": "phrasal-verbs"
+ },
+ {
+  "group": "G4",
+  "slug": "conditionals",
+  "title": "Conditionals",
+  "pages": 20,
+  "progressTopic": "conditionals"
+ },
+ {
+  "group": "G4",
+  "slug": "reported-speech",
+  "title": "Reported speech",
+  "pages": 7,
+  "progressTopic": "reported-speech"
+ },
+ {
+  "group": "G4",
+  "slug": "emphasis",
+  "title": "Emphasis",
+  "pages": 6,
+  "progressTopic": "emphasis"
+ }
+]
