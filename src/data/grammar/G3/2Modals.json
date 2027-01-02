@@ -1878,14 +1878,14 @@
     },
     {
      "type": "multipleChoice",
-     "question": "The door was jammed, but we ___ get out.",
+     "question": "I've ___ work late every night this week.",
      "options": [
-      "could",
-      "can",
-      "might",
-      "were able to"
+      "must",
+      "had to",
+      "have to",
+      "must to"
      ],
-     "correctAnswer": "were able to"
+     "correctAnswer": "had to"
     },
     {
      "type": "gapFill",

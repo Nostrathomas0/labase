@@ -13,6 +13,14 @@ REPLACE={
   "The door was jammed, but we ___ get out.": dict(
     question="The door is jammed. We won't ___ get out until someone comes.",
     options=['could','can','might','be able to'], correctAnswer='be able to'),
+  "I've ___ work late every night this week.": dict(
+    question="The door is jammed. We won't ___ get out until someone comes.",
+    options=['could','can','might','be able to'], correctAnswer='be able to'),
+  # past modals (judging the past): modal + have + V3
+  "I hope I ___ come to your wedding.": dict(
+    question="She ___ seen us. She waved.",
+    options=['must have','must','had to','must had'], correctAnswer='must have',
+    topic='perfect', topicTitle='The Perfect Aspect', page=14),
 }
 out=[]
 for g in ['G1','G2','G3','G4']:
