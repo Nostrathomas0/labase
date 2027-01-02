@@ -8,6 +8,12 @@ cat=open(f'{root}/src/catalogue/catalogue.js').read()
 topics=[]
 for m in re.finditer(r"level: '(G\d)', slug: '([^']+)', title: '((?:[^'\\]|\\.)*)'.*?import\('../data/grammar/(G\d/[^']+)\.json'\)",cat,re.S):
     topics.append(dict(group=m.group(1),slug=m.group(2),title=m.group(3).replace("\\'","'"),file=m.group(4)))
+# Teacher's replacements: book question -> level-test version (kept through rebuilds)
+REPLACE={
+  "The door was jammed, but we ___ get out.": dict(
+    question="The door is jammed. We won't ___ get out until someone comes.",
+    options=['could','can','might','be able to'], correctAnswer='be able to'),
+}
 out=[]
 for g in ['G1','G2','G3','G4']:
     ts=[t for t in topics if t['group']==g]
@@ -33,7 +39,9 @@ for g in ['G1','G2','G3','G4']:
         p=pools[i%len(pools)]
         if p: picked.append(p.pop(random.randrange(min(3,len(p)))))
         i+=1
-    for k,q in enumerate(picked): q['id']=f"{g}-{k+1:02d}"
+    for k,q in enumerate(picked):
+        q['id']=f"{g}-{k+1:02d}"
+        q.update(REPLACE.get(q['question'],{}))
     out+=picked
 json.dump({"version":1,"perGroup":10,"questions":out},open(f'{root}/src/data/placement/levelTest.json','w'),indent=1,ensure_ascii=False)
 from collections import Counter
